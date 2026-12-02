@@ -18,6 +18,26 @@ export default defineType({
       validation: (Rule) => Rule.required(),
     }),
     defineField({
+      name: 'displayType',
+      title: 'Art des Pop-ups',
+      type: 'string',
+      initialValue: 'standard',
+      options: {
+        list: [
+          {title: 'Standard (Text, Bild, Button)', value: 'standard'},
+          {title: 'Nur Bild', value: 'image'},
+          {title: 'Nur PDF', value: 'pdf'},
+        ],
+        layout: 'radio',
+      },
+    }),
+    defineField({
+      name: 'pdfUrl',
+      title: 'PDF (bei „Nur PDF“)',
+      type: 'url',
+      hidden: ({parent}) => parent?.displayType !== 'pdf',
+    }),
+    defineField({
       name: 'heading',
       title: 'Überschrift',
       type: 'string',
@@ -83,6 +103,18 @@ export default defineType({
       description: 'Wie lange ein Besucher das Pop-up nach dem Schliessen nicht mehr sieht.',
       initialValue: 30,
       validation: (Rule) => Rule.min(0).max(365),
+    }),
+    defineField({
+      name: 'startAt',
+      title: 'Anzeigen ab (Datum & Uhrzeit)',
+      type: 'datetime',
+      description: 'Leer = sofort.',
+    }),
+    defineField({
+      name: 'endAt',
+      title: 'Anzeigen bis (Datum & Uhrzeit)',
+      type: 'datetime',
+      description: 'Leer = unbegrenzt.',
     }),
     defineField({
       name: 'isActive',

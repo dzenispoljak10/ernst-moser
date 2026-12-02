@@ -15,7 +15,6 @@ export const BRAND_CATEGORY: Record<string, 'fahrzeuge' | 'zubehoer'> = {
   wabco: 'zubehoer',       // Bremssysteme / Teile
   dhollandia: 'zubehoer',  // Hubladebühnen
   hilltip: 'zubehoer',     // Streu- & Winterdienstgeräte
-  sortimo: 'zubehoer',     // Fahrzeugeinrichtung (externer Link, www.sortimo.ch)
 
   // ── Kommunalcenter ──────────────────────────────────────────────
   alk: 'fahrzeuge',                 // Alkè – E-Nutzfahrzeuge
@@ -48,25 +47,16 @@ export const BRAND_ORDER: string[] = ['scania', 'fiat', 'isuzu', 'piaggio']
 /**
  * Externe „Zubehör"-Einträge pro Center, die zusätzlich zu den Sanity-Marken im
  * Zubehör-Bereich erscheinen. Sie verlinken direkt nach aussen (kein interner
- * Marken-Unterseite), z. B. Sortimo → www.sortimo.ch.
+ * Marken-Unterseite).
  */
 export interface ExternalBrandLink {
   slug: string
   name: string
   externalUrl: string
-  /** Optionales Logo (öffentlicher Pfad), z. B. '/images/brands/sortimo/logo.svg'. */
+  /** Optionales Logo (öffentlicher Pfad), z. B. '/images/brands/<slug>/logo.svg'. */
   logo?: string
 }
-export const EXTERNAL_ZUBEHOER_BY_CENTER: Record<string, ExternalBrandLink[]> = {
-  nutzfahrzeugcenter: [
-    {
-      slug: 'sortimo',
-      name: 'Sortimo',
-      externalUrl: 'https://www.sortimo.ch',
-      logo: '/images/brands/sortimo/logo.svg',
-    },
-  ],
-}
+export const EXTERNAL_ZUBEHOER_BY_CENTER: Record<string, ExternalBrandLink[]> = {}
 
 /** Liefert die externen Zubehör-Links eines Centers (leer, wenn keine). */
 export function externalZubehoerForCenter(centerSlug: string): ExternalBrandLink[] {

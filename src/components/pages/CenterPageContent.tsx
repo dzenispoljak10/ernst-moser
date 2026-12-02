@@ -60,7 +60,7 @@ const CENTER_WHY: Record<string, WhyItem[]> = {
 }
 
 const STATS = [
-  { value: 50, suffix: '+', label: 'Jahre Erfahrung' },
+  { value: 50, suffix: '', label: 'Jahre Erfahrung' },
   { value: 33, suffix: '',  label: 'Marken im Sortiment' },
   { value: 3,  suffix: '',  label: 'Spezialbereiche' },
   { value: 500, suffix: '+', label: 'Zufriedene Kunden' },
@@ -251,9 +251,9 @@ export default async function CenterPageContent({ centerSlug }: { centerSlug: st
                       <span className="brand-item-name">{ext.name}</span>
                     )}
                   </div>
-                  <p className="brand-item-desc">Fahrzeugeinrichtung &amp; Ordnungssysteme – direkt auf sortimo.ch.</p>
+                  <p className="brand-item-desc">Direkt beim Hersteller ansehen.</p>
                   <div className="brand-item-arrow" style={{ color: center.color }}>
-                    Zu Sortimo <ArrowRight size={12} />
+                    Zu {ext.name} <ArrowRight size={12} />
                   </div>
                 </a>
               ))}

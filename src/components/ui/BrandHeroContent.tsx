@@ -29,6 +29,8 @@ interface Props {
   stats?: SanityStat[]
   /** true → animierte Laser-Beams im Hero-Hintergrund (z. B. Roboter-Marken) */
   laserBg?: boolean
+  /** Optionales externes Ziel für „Produkte entdecken“ (z. B. Online-Shop) — öffnet in neuem Tab */
+  primaryHref?: string | null
 }
 
 const EASE = [0.4, 0, 0.2, 1] as [number, number, number, number]
@@ -55,6 +57,7 @@ export default function BrandHeroContent({
   videoBackground,
   stats = [],
   laserBg,
+  primaryHref,
 }: Props) {
   const sectionRef = useRef<HTMLElement>(null)
 
@@ -257,7 +260,8 @@ export default function BrandHeroContent({
             transition={{ duration: 0.6, delay: 0.7, ease: EASE }}
           >
             <a
-              href="#produkte"
+              href={primaryHref || '#produkte'}
+              {...(primaryHref ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
               className="brand-hero-btn brand-hero-btn--primary"
               style={{ background: centerColor, borderColor: centerColor } as React.CSSProperties}
             >

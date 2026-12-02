@@ -57,7 +57,7 @@ const VALUES = [
 ]
 
 const STATS = [
-  { value: 48, suffix: '+', label: 'Jahre Erfahrung' },
+  { value: 50, suffix: '', label: 'Jahre Erfahrung' },
   { value: 30, suffix: '+', label: 'Markenpartner' },
   { value: 16, suffix: '', label: 'Mitarbeitende' },
   { value: 3, suffix: '', label: 'Spezialbereiche' },

@@ -10,7 +10,7 @@ async function getPopups(): Promise<PopupRow[]> {
   try {
     return await readClient.fetch<PopupRow[]>(
       `*[_type == "popup"] | order(order asc, _createdAt desc) {
-        _id, title, heading, target, delaySeconds, autoCloseSeconds, isActive
+        _id, title, heading, displayType, startAt, endAt, target, delaySeconds, autoCloseSeconds, isActive
       }`
     )
   } catch {
@@ -28,7 +28,7 @@ export default async function AdminPopupsPage() {
       <div className="px-4 sm:px-8 py-6">
         <div className="mb-5 max-w-2xl">
           <p className="text-[13px] text-gray-500">
-            Hinweis-Fenster auf der Website. Neue Pop-ups sind zuerst inaktiv – erst nach dem Aktivieren sichtbar.
+            Hinweis-Fenster auf der Website. Neue Pop-ups sind zuerst inaktiv – erst nach dem Aktivieren sichtbar. Mit einem Zeitraum erscheinen aktive Pop-ups nur zwischen Start und Ende.
           </p>
         </div>
         <PopupsClient popups={popups} />

@@ -3,11 +3,19 @@
 import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import Image from 'next/image'
-import { X } from 'lucide-react'
+import dynamic from 'next/dynamic'
+import { X, ExternalLink } from 'lucide-react'
+import { scheduleState, type PopupDisplayType } from '@/lib/popup-shared'
+
+const PdfPages = dynamic(() => import('./PdfPages'), { ssr: false })
 
 interface Popup {
   id: string
   rev: string
+  displayType: PopupDisplayType
+  pdfUrl: string | null
+  startAt: string | null
+  endAt: string | null
   heading: string
   body: string
   imageUrl: string | null
@@ -61,7 +69,14 @@ export default function PopupManager() {
         if (!res.ok) return
         const popups: Popup[] = await res.json()
         if (cancelled) return
-        const eligible = popups.find((p) => matchesPath(p.target, pathname) && !isSuppressed(p))
+        const eligible = popups.find(
+          (p) =>
+            matchesPath(p.target, pathname) &&
+            scheduleState(p.startAt, p.endAt) === 'running' &&
+            (p.displayType !== 'pdf' || !!p.pdfUrl) &&
+            (p.displayType !== 'image' || !!p.imageUrl) &&
+            !isSuppressed(p),
+        )
         if (!eligible) return
         showTimer = setTimeout(() => {
           if (!cancelled) {
@@ -86,6 +101,15 @@ export default function PopupManager() {
     const t = setTimeout(() => close(), active.autoCloseSeconds * 1000)
     return () => clearTimeout(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [visible, active])
+
+  // Zeitfenster endet, während das Pop-up offen ist → ausblenden
+  useEffect(() => {
+    if (!visible || !active?.endAt) return
+    const ms = new Date(active.endAt).getTime() - Date.now()
+    if (ms > 2_147_000_000) return
+    const t = setTimeout(() => { setVisible(false); setActive(null) }, Math.max(0, ms))
+    return () => clearTimeout(t)
   }, [visible, active])
 
   function remember(p: Popup) {
@@ -116,14 +140,16 @@ export default function PopupManager() {
         padding: 16, animation: 'emPopupFade 0.25s ease',
       }}
     >
-      <div
-        onClick={(e) => e.stopPropagation()}
-        style={{
-          position: 'relative', background: '#fff', borderRadius: 18,
-          maxWidth: 440, width: '100%', overflow: 'hidden',
-          boxShadow: '0 24px 60px rgba(0,0,0,0.30)', animation: 'emPopupPop 0.28s cubic-bezier(0.2,0.8,0.2,1)',
-        }}
-      >
+      {active.displayType === 'pdf' && active.pdfUrl ? (
+        <div
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            position: 'relative', background: '#eef0f4', borderRadius: 18,
+            maxWidth: 820, width: '100%', maxHeight: 'calc(100dvh - 32px)',
+            display: 'flex', flexDirection: 'column', overflow: 'hidden',
+            boxShadow: '0 24px 60px rgba(0,0,0,0.30)', animation: 'emPopupPop 0.28s cubic-bezier(0.2,0.8,0.2,1)',
+          }}
+        >
         <button
           onClick={close}
           aria-label="Schliessen"
@@ -136,38 +162,111 @@ export default function PopupManager() {
         >
           <X size={16} color="#333" />
         </button>
-
-        {active.imageUrl && (
-          <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: '#f3f4f6' }}>
-            <Image src={active.imageUrl} alt={active.heading || ''} fill style={{ objectFit: 'cover' }} unoptimized sizes="440px" />
+          <a
+            href={active.pdfUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => active && remember(active)}
+            aria-label="PDF in neuem Tab öffnen"
+            title="PDF öffnen"
+            style={{
+              position: 'absolute', top: 12, right: 52, zIndex: 2,
+              width: 32, height: 32, borderRadius: 999,
+              background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center',
+              boxShadow: '0 2px 8px rgba(0,0,0,0.15)',
+            }}
+          >
+            <ExternalLink size={15} color="#333" />
+          </a>
+          <div style={{ overflowY: 'auto', padding: 'clamp(10px, 2.5vw, 22px)', WebkitOverflowScrolling: 'touch' }}>
+            <PdfPages url={active.pdfUrl} />
           </div>
-        )}
-
-        <div style={{ padding: '24px 24px 26px' }}>
-          {active.heading && (
-            <h3 style={{ margin: 0, fontSize: 20, fontWeight: 700, color: '#1B2D5B', fontFamily: 'var(--font-heading, sans-serif)' }}>
-              {active.heading}
-            </h3>
-          )}
-          {active.body && (
-            <p style={{ margin: active.heading ? '10px 0 0' : 0, fontSize: 14.5, lineHeight: 1.55, color: '#444', whiteSpace: 'pre-line' }}>
-              {active.body}
-            </p>
-          )}
-          {active.ctaLabel && active.ctaUrl && (
-            <a
-              href={active.ctaUrl}
-              onClick={() => active && remember(active)}
-              style={{
-                display: 'inline-block', marginTop: 18, padding: '11px 22px', borderRadius: 12,
-                background: '#1B2D5B', color: '#fff', fontSize: 14, fontWeight: 600, textDecoration: 'none',
-              }}
-            >
-              {active.ctaLabel}
+        </div>
+      ) : active.displayType === 'image' && active.imageUrl ? (
+        <div
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            position: 'relative', borderRadius: 14, overflow: 'hidden', lineHeight: 0,
+            maxWidth: 'min(900px, 100%)', boxShadow: '0 24px 60px rgba(0,0,0,0.35)',
+            animation: 'emPopupPop 0.28s cubic-bezier(0.2,0.8,0.2,1)', background: '#fff',
+          }}
+        >
+        <button
+          onClick={close}
+          aria-label="Schliessen"
+          style={{
+            position: 'absolute', top: 12, right: 12, zIndex: 2,
+            width: 32, height: 32, borderRadius: 999, border: 'none', cursor: 'pointer',
+            background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center',
+            boxShadow: '0 2px 8px rgba(0,0,0,0.15)',
+          }}
+        >
+          <X size={16} color="#333" />
+        </button>
+          {active.ctaUrl ? (
+            <a href={active.ctaUrl} onClick={() => active && remember(active)} style={{ display: 'block' }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={active.imageUrl} alt={active.heading || 'Hinweis'} style={{ display: 'block', maxWidth: '100%', maxHeight: 'calc(100dvh - 32px)', width: 'auto', height: 'auto' }} />
             </a>
+          ) : (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={active.imageUrl} alt={active.heading || 'Hinweis'} style={{ display: 'block', maxWidth: '100%', maxHeight: 'calc(100dvh - 32px)', width: 'auto', height: 'auto' }} />
           )}
         </div>
-      </div>
+      ) : (
+        <div
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            position: 'relative', background: '#fff', borderRadius: 18,
+            maxWidth: 440, width: '100%', overflow: 'hidden',
+            boxShadow: '0 24px 60px rgba(0,0,0,0.30)', animation: 'emPopupPop 0.28s cubic-bezier(0.2,0.8,0.2,1)',
+          }}
+        >
+          <button
+            onClick={close}
+            aria-label="Schliessen"
+            style={{
+              position: 'absolute', top: 12, right: 12, zIndex: 2,
+              width: 32, height: 32, borderRadius: 999, border: 'none', cursor: 'pointer',
+              background: 'rgba(255,255,255,0.9)', display: 'flex', alignItems: 'center', justifyContent: 'center',
+              boxShadow: '0 2px 8px rgba(0,0,0,0.15)',
+            }}
+          >
+            <X size={16} color="#333" />
+          </button>
+
+          {active.imageUrl && (
+            <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', background: '#f3f4f6' }}>
+              <Image src={active.imageUrl} alt={active.heading || ''} fill style={{ objectFit: 'cover' }} unoptimized sizes="440px" />
+            </div>
+          )}
+
+          <div style={{ padding: '24px 24px 26px' }}>
+            {active.heading && (
+              <h3 style={{ margin: 0, fontSize: 20, fontWeight: 700, color: '#1B2D5B', fontFamily: 'var(--font-heading, sans-serif)' }}>
+                {active.heading}
+              </h3>
+            )}
+            {active.body && (
+              <p style={{ margin: active.heading ? '10px 0 0' : 0, fontSize: 14.5, lineHeight: 1.55, color: '#444', whiteSpace: 'pre-line' }}>
+                {active.body}
+              </p>
+            )}
+            {active.ctaLabel && active.ctaUrl && (
+              <a
+                href={active.ctaUrl}
+                onClick={() => active && remember(active)}
+                style={{
+                  display: 'inline-block', marginTop: 18, padding: '11px 22px', borderRadius: 12,
+                  background: '#1B2D5B', color: '#fff', fontSize: 14, fontWeight: 600, textDecoration: 'none',
+                }}
+              >
+                {active.ctaLabel}
+              </a>
+            )}
+          </div>
+        </div>
+      )}
 
       <style>{`
         @keyframes emPopupFade { from { opacity: 0 } to { opacity: 1 } }

@@ -3,6 +3,7 @@ import { revalidatePath } from 'next/cache'
 import { auth } from '@/auth'
 import { client } from '@/lib/sanity'
 import { imageFromAssetId } from '@/lib/admin/product-helpers'
+import { normalizeDisplayType, normalizeIso } from '@/lib/popup-shared'
 
 export const dynamic = 'force-dynamic'
 
@@ -18,7 +19,7 @@ export async function GET() {
   try {
     const popups = await client.fetch(
       `*[_type == "popup"] | order(order asc, _createdAt desc) {
-        _id, title, heading, target, delaySeconds, autoCloseSeconds, reappearDays, isActive, order
+        _id, title, heading, displayType, startAt, endAt, target, delaySeconds, autoCloseSeconds, reappearDays, isActive, order
       }`
     )
     return NextResponse.json(popups)
@@ -33,12 +34,23 @@ export async function POST(req: NextRequest) {
   try {
     const b = await req.json()
     if (!b.title?.trim()) return NextResponse.json({ error: 'Interner Name fehlt' }, { status: 400 })
+    const displayType = normalizeDisplayType(b.displayType)
+    const startAt = normalizeIso(b.startAt)
+    const endAt = normalizeIso(b.endAt)
+    const pdfUrl = typeof b.pdfUrl === 'string' ? b.pdfUrl.trim() : ''
+    if (displayType === 'pdf' && !pdfUrl) return NextResponse.json({ error: 'Bitte ein PDF hochladen.' }, { status: 400 })
+    if (startAt && endAt && endAt <= startAt) return NextResponse.json({ error: 'Das Ende muss nach dem Start liegen.' }, { status: 400 })
+    if (displayType === 'image' && !b.imageAssetId) return NextResponse.json({ error: 'Bitte ein Bild hochladen.' }, { status: 400 })
     const doc = await client.create({
       _type: 'popup',
       title: b.title.trim(),
+      displayType,
+      pdfUrl: displayType === 'pdf' ? pdfUrl : undefined,
+      startAt,
+      endAt,
       heading: b.heading?.trim() || undefined,
       body: b.body?.trim() || undefined,
-      image: imageFromAssetId(b.imageAssetId),
+      image: displayType === 'pdf' ? undefined : imageFromAssetId(b.imageAssetId),
       ctaLabel: b.ctaLabel?.trim() || undefined,
       ctaUrl: b.ctaUrl?.trim() || undefined,
       target: TARGETS.includes(b.target) ? b.target : 'all',

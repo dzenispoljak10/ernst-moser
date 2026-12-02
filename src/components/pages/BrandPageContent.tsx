@@ -317,6 +317,7 @@ export default async function BrandPageContent({
         logoUrl={logoUrl}
         secondLogoUrl={brandSlug === 'segway' ? '/images/brands/segway/navimow-logo.webp' : null}
         secondLogoAlt={brandSlug === 'segway' ? 'Navimow Logo' : null}
+        primaryHref={brandSlug === 'segway' ? 'https://shop.ernst-moser.ch/?s=segway&post_type=product' : null}
         tagline={brand.tagline}
         heroImgUrl={heroImgUrl}
         videoBackground={

@@ -302,7 +302,7 @@ const BRAND_EXTRAS = {
 
   segway: {
     stats: [
-      stat(1999, '', 'Gegründet'),
+      stat(2022, '', 'Gegründet'),
       stat(25, '+', 'Jahre Mobilität'),
       stat(80, '+', 'Länder'),
       stat(100, '', '% Elektrisch'),

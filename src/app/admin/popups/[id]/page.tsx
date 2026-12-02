@@ -5,12 +5,17 @@ import { ArrowLeft } from 'lucide-react'
 import { client as readClient, imageUrl } from '@/lib/sanity'
 import PageWrapper from '@/components/admin/PageWrapper'
 import PopupForm, { PopupFormData } from '../PopupForm'
+import { normalizeDisplayType } from '@/lib/popup-shared'
 
 export const dynamic = 'force-dynamic'
 
 interface PopupDoc {
   _id: string
   title: string
+  displayType?: string
+  pdfUrl?: string
+  startAt?: string
+  endAt?: string
   heading?: string
   body?: string
   image?: { asset: { _ref: string } }
@@ -28,13 +33,17 @@ async function getPopup(id: string): Promise<Partial<PopupFormData> | null> {
   try {
     const p = await readClient.fetch<PopupDoc | null>(
       `*[_type == "popup" && _id == $id][0]{
-        _id, title, heading, body, image, ctaLabel, ctaUrl, target, delaySeconds, autoCloseSeconds, reappearDays, isActive, order
+        _id, title, displayType, pdfUrl, startAt, endAt, heading, body, image, ctaLabel, ctaUrl, target, delaySeconds, autoCloseSeconds, reappearDays, isActive, order
       }`,
       { id }
     )
     if (!p) return null
     return {
       title: p.title,
+      displayType: normalizeDisplayType(p.displayType),
+      pdfUrl: p.pdfUrl ?? '',
+      startAt: p.startAt ?? '',
+      endAt: p.endAt ?? '',
       heading: p.heading ?? '',
       body: p.body ?? '',
       ctaLabel: p.ctaLabel ?? '',

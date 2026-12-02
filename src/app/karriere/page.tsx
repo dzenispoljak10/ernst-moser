@@ -94,7 +94,7 @@ export default async function KarrierePage() {
             Werden Sie Teil<br />unseres Teams
           </h1>
           <p className="karriere-hero-sub">
-            Ein familiengeführtes Unternehmen mit 45&nbsp;Jahren Geschichte –
+            Ein familiengeführtes Unternehmen mit 50&nbsp;Jahren Geschichte –
             bei Ernst Moser GmbH arbeiten Sie mit Leidenschaft, Fachkompetenz
             und einem Team, das zusammenhält.
           </p>

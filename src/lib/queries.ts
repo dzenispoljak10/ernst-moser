@@ -30,7 +30,7 @@ export interface SanityBrand {
     color: string
   }
   order?: number
-  /** Gesetzt bei synthetischen externen Einträgen (z. B. Sortimo) — verlinkt nach aussen. */
+  /** Gesetzt bei synthetischen externen Einträgen — verlinkt nach aussen. */
   externalUrl?: string
 }
 

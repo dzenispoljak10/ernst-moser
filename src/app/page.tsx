@@ -22,7 +22,7 @@ import { ArrowRight } from 'lucide-react'
 export const revalidate = 86400
 
 const STATS = [
-  { value: 48, suffix: '+', label: 'Jahre Erfahrung' },
+  { value: 50, suffix: '', label: 'Jahre Erfahrung' },
   { value: 30, suffix: '+', label: 'Markenpartner' },
   { value: 3, suffix: '', label: 'Spezialbereiche' },
   { value: 20, suffix: '+', label: 'Fachleute im Team' },

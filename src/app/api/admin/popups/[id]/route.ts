@@ -3,6 +3,7 @@ import { revalidatePath } from 'next/cache'
 import { auth } from '@/auth'
 import { client, imageUrl } from '@/lib/sanity'
 import { imageFromAssetId } from '@/lib/admin/product-helpers'
+import { normalizeDisplayType, normalizeIso } from '@/lib/popup-shared'
 
 export const dynamic = 'force-dynamic'
 
@@ -15,6 +16,10 @@ function num(v: unknown, fallback: number): number {
 interface PopupDoc {
   _id: string
   title: string
+  displayType?: string
+  pdfUrl?: string
+  startAt?: string
+  endAt?: string
   heading?: string
   body?: string
   image?: { asset: { _ref: string } }
@@ -35,7 +40,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
   try {
     const p = await client.fetch<PopupDoc | null>(
       `*[_type == "popup" && _id == $id][0]{
-        _id, title, heading, body, image, ctaLabel, ctaUrl, target, delaySeconds, autoCloseSeconds, reappearDays, isActive, order
+        _id, title, displayType, pdfUrl, startAt, endAt, heading, body, image, ctaLabel, ctaUrl, target, delaySeconds, autoCloseSeconds, reappearDays, isActive, order
       }`,
       { id }
     )
@@ -43,6 +48,10 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
     return NextResponse.json({
       id: p._id,
       title: p.title,
+      displayType: normalizeDisplayType(p.displayType),
+      pdfUrl: p.pdfUrl ?? '',
+      startAt: p.startAt ?? '',
+      endAt: p.endAt ?? '',
       heading: p.heading ?? '',
       body: p.body ?? '',
       imageUrl: p.image ? imageUrl(p.image) : '',
@@ -67,8 +76,15 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
   try {
     const b = await req.json()
     if (!b.title?.trim()) return NextResponse.json({ error: 'Interner Name fehlt' }, { status: 400 })
+    const displayType = normalizeDisplayType(b.displayType)
+    const startAt = normalizeIso(b.startAt)
+    const endAt = normalizeIso(b.endAt)
+    const pdfUrl = typeof b.pdfUrl === 'string' ? b.pdfUrl.trim() : ''
+    if (displayType === 'pdf' && !pdfUrl) return NextResponse.json({ error: 'Bitte ein PDF hochladen.' }, { status: 400 })
+    if (startAt && endAt && endAt <= startAt) return NextResponse.json({ error: 'Das Ende muss nach dem Start liegen.' }, { status: 400 })
     const set: Record<string, unknown> = {
       title: b.title.trim(),
+      displayType,
       heading: b.heading?.trim() || undefined,
       body: b.body?.trim() || undefined,
       ctaLabel: b.ctaLabel?.trim() || undefined,
@@ -84,7 +100,22 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
     const newImage = imageFromAssetId(b.imageAssetId)
     if (newImage) set.image = newImage
 
-    await client.patch(id).set(set).commit()
+    const unset: string[] = []
+    if (displayType === 'pdf') set.pdfUrl = pdfUrl
+    else unset.push('pdfUrl')
+    if (startAt) set.startAt = startAt
+    else unset.push('startAt')
+    if (endAt) set.endAt = endAt
+    else unset.push('endAt')
+    // Bild entfernt (im Formular oder beim Wechsel auf „Nur PDF“)
+    if (!newImage && (b.removeImage || displayType === 'pdf')) unset.push('image')
+
+    if (displayType === 'image' && !newImage) {
+      const hasImage = !b.removeImage && (await client.fetch<boolean>(`defined(*[_id == $id][0].image.asset)`, { id }))
+      if (!hasImage) return NextResponse.json({ error: 'Bitte ein Bild hochladen.' }, { status: 400 })
+    }
+
+    await client.patch(id).set(set).unset(unset).commit()
     revalidatePath('/api/popups')
     return NextResponse.json({ success: true })
   } catch {
