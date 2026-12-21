@@ -356,7 +356,7 @@ function PuduStage() {
               <span
                 key={i}
                 className="va-radar-pt"
-                style={{ left: `${50 + Math.cos(i * 2.4) * (18 + (i % 5) * 7)}%`, top: `${50 + Math.sin(i * 2.4) * (18 + (i % 5) * 7)}%`, animationDelay: `${(i % 8) * 0.5}s` }}
+                style={{ left: `${(50 + Math.cos(i * 2.4) * (18 + (i % 5) * 7)).toFixed(2)}%`, top: `${(50 + Math.sin(i * 2.4) * (18 + (i % 5) * 7)).toFixed(2)}%`, animationDelay: `${(i % 8) * 0.5}s` }}
               />
             ))}
           </div>
