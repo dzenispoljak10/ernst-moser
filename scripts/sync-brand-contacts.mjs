@@ -30,11 +30,11 @@ if (!process.env.SANITY_TOKEN) {
 }
 
 const ROLAND = 'salesperson-roland-burkhalter'
-const MICHAEL = 'salesperson-michael-peter'
+const ADRIAN = 'salesperson-adrian-moser'
 
 const SP_LABEL = {
   [ROLAND]: 'Roland Burkhalter',
-  [MICHAEL]: 'Michael Peter',
+  [ADRIAN]: 'Adrian Moser',
 }
 
 const ASSIGNMENTS = {
@@ -42,16 +42,16 @@ const ASSIGNMENTS = {
   dhollandia: ROLAND,
   ut: ROLAND,
   wabco: ROLAND,
-  fiat: MICHAEL,
-  piaggio: MICHAEL,
-  isuzu: MICHAEL,
-  hilltip: MICHAEL,
+  fiat: ADRIAN,
+  piaggio: ADRIAN,
+  isuzu: ADRIAN,
+  hilltip: ADRIAN,
 }
 
 async function main() {
   const slugs = Object.keys(ASSIGNMENTS)
 
-  const [brands, michael, nfcCenter] = await Promise.all([
+  const [brands, adrian, nfcCenter] = await Promise.all([
     client.fetch(
       `*[_type=="brand" && slug.current in $slugs]{
         _id, "slug": slug.current,
@@ -61,12 +61,12 @@ async function main() {
     ),
     client.fetch(
       `*[_id==$id][0]{_id, centers[]->{_id, "slug": slug.current}}`,
-      { id: MICHAEL },
+      { id: ADRIAN },
     ),
     client.fetch(`*[_type=="center" && slug.current=="nutzfahrzeugcenter"][0]{_id}`),
   ])
 
-  if (!michael) throw new Error(`Salesperson ${MICHAEL} not found`)
+  if (!adrian) throw new Error(`Salesperson ${ADRIAN} not found`)
   if (!nfcCenter) throw new Error('Center "nutzfahrzeugcenter" not found')
 
   const foundSlugs = new Set(brands.map((b) => b.slug))
@@ -99,21 +99,21 @@ async function main() {
     }
   }
 
-  // 2. Michael Peter centers[] — ensure nutzfahrzeugcenter is included
-  const currentCenters = (michael.centers ?? []).filter((c) => c && c.slug)
+  // 2. Adrian Moser centers[] — ensure nutzfahrzeugcenter is included
+  const currentCenters = (adrian.centers ?? []).filter((c) => c && c.slug)
   const currentCenterSlugs = currentCenters.map((c) => c.slug)
   const fmt = (arr) => `[${arr.map((s) => `'${s}'`).join(', ')}]`
 
   if (currentCenterSlugs.includes('nutzfahrzeugcenter')) {
     console.log(
-      `${LABEL}michael-peter.centers: ${fmt(currentCenterSlugs)} (unchanged — already includes nutzfahrzeugcenter)`,
+      `${LABEL}adrian-peter.centers: ${fmt(currentCenterSlugs)} (unchanged — already includes nutzfahrzeugcenter)`,
     )
   } else {
     const next = [...currentCenterSlugs, 'nutzfahrzeugcenter']
-    console.log(`${LABEL}michael-peter.centers: ${fmt(currentCenterSlugs)} → ${fmt(next)}`)
+    console.log(`${LABEL}adrian-peter.centers: ${fmt(currentCenterSlugs)} → ${fmt(next)}`)
     if (!DRY) {
       await client
-        .patch(MICHAEL)
+        .patch(ADRIAN)
         .setIfMissing({ centers: [] })
         .append('centers', [
           {

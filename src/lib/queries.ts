@@ -159,10 +159,10 @@ export async function getSalespersonsByCenter(centerId: string): Promise<SanityS
 }
 
 // Fester Hauptansprechpartner pro Center (überstimmt die zufällige Reihenfolge
-// der Center-Zuordnung). Kommunalcenter: seit Dez. 2026 Adrian Moser – die
-// bisherige Kommunal-Telefonnummer bleibt laut Kunde unverändert.
+// der Center-Zuordnung). Kommunalcenter: seit Dez. 2026 Adrian Moser (mit seiner
+// eigenen Nummer aus Sanity). Optional kann pro Center eine Nummer erzwungen werden.
 export const CENTER_PRIMARY_CONTACT: Record<string, { salespersonId: string; phone?: string }> = {
-  'center-kommunal': { salespersonId: 'salesperson-adrian-moser', phone: '+41 79 485 89 12' },
+  'center-kommunal': { salespersonId: 'salesperson-adrian-moser' },
 }
 
 /** Telefonnummer-Override für einen Ansprechpartner in einem Center anwenden. */

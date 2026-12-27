@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 const COLOR = '#1B2D5B'
 const ALPHA = `${COLOR}1a`
-const CONTACT_EMAIL = 'michael.peter@ernst-moser.ch'
+const CONTACT_EMAIL = 'adrian.moser@ernst-moser.ch'
 
 interface Section {
   id: string
@@ -273,19 +273,19 @@ export default function NfzKaufenPage() {
         )
       })}
 
-      {/* ─── Ansprechpartner: Michael Peter ─────────────────── */}
+      {/* ─── Ansprechpartner: Adrian Moser ─────────────────── */}
       <BrandSalespersonSection
         sp={{
-          firstName: 'Michael',
-          lastName: 'Peter',
-          title: 'Verkauf / Aussendienst',
-          phone: '+41 79 485 89 12',
+          firstName: 'Adrian',
+          lastName: 'Moser',
+          title: 'Geschäftsführer / Leitung Verkauf',
+          phone: '+41 32 675 58 05',
           email: CONTACT_EMAIL,
         }}
         brandName="Ihren Fahrzeugkauf"
         center={{ name: 'Nutzfahrzeugcenter', color: COLOR }}
         centerSlug="nutzfahrzeugcenter"
-        photoUrl="/images/team/michael-peter.webp"
+        photoUrl="/images/team/adrian-moser.webp"
         emailSubject="Anfrage Kaufberatung"
         backHref="/nutzfahrzeugcenter"
         backLabel="Zurück zum Nutzfahrzeugcenter"

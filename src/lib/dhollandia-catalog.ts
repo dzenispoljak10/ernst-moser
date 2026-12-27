@@ -2,7 +2,7 @@
  * Dhollandia Hebebühnen-Katalog für /nutzfahrzeugcenter/dhollandia/*.
  *
  * 6 Kategorien (nur Nutzfahrzeug-Hebebühnen, KEINE Personenlifte):
- *  1. Kastenwagen Hebebühnen   (light → Michael)
+ *  1. Kastenwagen Hebebühnen   (light)
  *  2. Standard Hebebühnen       (heavy → Roland)
  *  3. Unterfahrbare Hebebühnen  (heavy → Roland)
  *  4. Vertikallifte             (heavy → Roland)

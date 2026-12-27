@@ -8,7 +8,7 @@
  * nicht im Frontend überschrieben.
  */
 
-export type BrandContactKey = 'roland' | 'michael'
+export type BrandContactKey = 'roland' | 'adrian'
 
 export const BRAND_CONTACTS: Record<string, BrandContactKey> = {
   // Roland Burkhalter – Betriebsleiter Nutzfahrzeuge
@@ -17,16 +17,16 @@ export const BRAND_CONTACTS: Record<string, BrandContactKey> = {
   'ut': 'roland',
   'wabco': 'roland',
 
-  // Michael Peter – Verkauf / Aussendienst
-  'fiat': 'michael',
-  'piaggio': 'michael',
-  'isuzu': 'michael',
-  'hilltip': 'michael',
+  // Adrian Moser – Geschäftsführer / Leitung Verkauf
+  'fiat': 'adrian',
+  'piaggio': 'adrian',
+  'isuzu': 'adrian',
+  'hilltip': 'adrian',
 }
 
 export const CONTACT_SANITY_IDS: Record<BrandContactKey, string> = {
   roland: 'salesperson-roland-burkhalter',
-  michael: 'salesperson-michael-peter',
+  adrian: 'salesperson-adrian-moser',
 }
 
 export function getBrandContactKey(brandSlug: string): BrandContactKey | null {

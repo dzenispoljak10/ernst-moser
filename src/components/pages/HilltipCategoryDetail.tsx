@@ -28,7 +28,7 @@ export default function HilltipCategoryDetail({
   centerColor,
 }: Props) {
   const mailtoHref =
-    getHilltipAnfrageMailto(category.slug, category.title) ?? `mailto:michael.peter@ernst-moser.ch`
+    getHilltipAnfrageMailto(category.slug, category.title) ?? `mailto:adrian.moser@ernst-moser.ch`
   const accentAlpha = `${centerColor}1a`
 
   return (

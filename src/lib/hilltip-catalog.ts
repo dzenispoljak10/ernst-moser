@@ -6,7 +6,7 @@
  *  2. Leichte LKW                 (3,5–7,5 t)
  *  3. Schwere LKW                 (7,5–26 t)
  *
- * Anfragen für ALLE Klassen → Michael Peter (Hilltip-Spezialist).
+ * Anfragen für ALLE Klassen → Adrian Moser.
  */
 
 export type HilltipCategoryKey = 'pickup' | 'light' | 'heavy'
@@ -269,7 +269,7 @@ export function getHilltipExternalUrl(productSlug: string): string | null {
   return BY_SLUG[productSlug]?.externalUrl ?? null
 }
 
-const HILLTIP_CONTACT_EMAIL = 'michael.peter@ernst-moser.ch'
+const HILLTIP_CONTACT_EMAIL = 'adrian.moser@ernst-moser.ch'
 
 export function getHilltipAnfrageMailto(
   productSlug: string,

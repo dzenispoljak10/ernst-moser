@@ -64,7 +64,7 @@ const rules: Rule[] = [
     chips: ['Scania', 'Fiat Professional', 'Reparatur'],
   },
   {
-    keywords: ['kommunal', 'municipal', 'kommunalcenter', 'michael', 'peter', 'kehrmaschine', 'kommunalfahrzeug'],
+    keywords: ['kommunal', 'municipal', 'kommunalcenter', 'kehrmaschine', 'kommunalfahrzeug'],
     answer: 'Unser Kommunalcenter bietet kommunale Maschinen und Fahrzeuge:\n🔴 Marken: Kubota, Reform, Zaugg, Greentec, Baoli, Alkè u.v.m.\nIhr Ansprechpartner: Adrian Moser',
     links: [{ label: 'Zum Kommunalcenter', href: '/kommunalcenter' }],
     chips: ['Kubota', 'Baoli', 'Mieten'],
@@ -195,7 +195,7 @@ const rules: Rule[] = [
   },
   {
     keywords: ['team', 'mitarbeiter', 'ansprechpartner', 'mitarbeitende', 'kontaktperson'],
-    answer: 'Unser erfahrenes Team steht Ihnen gerne zur Verfügung:\n👤 Adrian Moser – Geschäftsführer, Leitung Verkauf & Kommunal\n👤 Roland Burkhalter – Nutzfahrzeuge\n👤 Michael Peter – Leichtnutzfahrzeuge\n👤 Raphael Maurer – Robotertechnik & Motorgeräte',
+    answer: 'Unser erfahrenes Team steht Ihnen gerne zur Verfügung:\n👤 Adrian Moser – Geschäftsführer, Leitung Verkauf\n👤 Roland Burkhalter – Nutzfahrzeuge\n👤 Raphael Maurer – Robotertechnik & Motorgeräte',
     links: [{ label: 'Unser Team', href: '/unternehmen#team' }],
     chips: ['Kontakt', 'Über uns', 'Karriere'],
   },

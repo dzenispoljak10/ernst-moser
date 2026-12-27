@@ -25,7 +25,7 @@ export default function HilltipSnowplowsDetail({
 }: Props) {
   const mailtoHref =
     getHilltipAnfrageMailto('hilltip-schneepfluege', 'Schneepflüge') ??
-    'mailto:michael.peter@ernst-moser.ch'
+    'mailto:adrian.moser@ernst-moser.ch'
 
   return (
     <section className="hilltip-detail-section">
