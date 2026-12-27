@@ -71,7 +71,7 @@ export const MENU_CONFIG: CenterMenuConfig[] = [
         links: [
           { label: 'Ambrogio', href: '/motorgeraetecenter/roboter' },
           { label: 'Pudu Robotics', href: '/motorgeraetecenter/roboter' },
-          { label: 'Segway', href: '/motorgeraetecenter/roboter' },
+          { label: 'Segway Navimow', href: '/motorgeraetecenter/roboter' },
         ],
       },
       {

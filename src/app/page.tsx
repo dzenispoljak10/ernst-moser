@@ -178,9 +178,9 @@ export default async function HomePage() {
                     <Image
                       src={imageUrl(brand.logo)}
                       alt={brand.name}
-                      width={90}
-                      height={40}
-                      style={{ maxHeight: 40, width: 'auto', objectFit: 'contain' }}
+                      width={150}
+                      height={56}
+                      style={{ maxHeight: 56, width: 'auto', objectFit: 'contain' }}
                       unoptimized
                     />
                   ) : (

@@ -359,7 +359,7 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtras> = {
         type: 'applications',
         eyebrow: 'Einsatzbereiche',
         heading: 'Wofür die Navimow H-Serie gebaut ist',
-        intro: 'Die H-Serie ist Segways Mähroboter ohne Begrenzungsdraht — RTK-präzise für mittlere bis grosse Privatgärten.',
+        intro: 'Die H-Serie ist der Segway-Navimow-Mähroboter ohne Begrenzungsdraht — RTK-präzise für mittlere bis grosse Privatgärten.',
         items: [
           { icon: 'Trees', label: 'Privatgärten', text: 'Hausgärten von 800 m² bis 5 000 m² — mit RTK auf den Zentimeter genau gemäht.' },
           { icon: 'Building2', label: 'Mehrfamilien-Anlagen', text: 'Gemeinschaftsflächen, Innenhöfe und Vorgärten — wartungsfrei automatisiert.' },
@@ -390,7 +390,7 @@ export const PRODUCT_EXTRAS: Record<string, ProductExtras> = {
         type: 'highlights',
         eyebrow: 'Navimow X Highlights',
         heading: 'Was die X-Serie als Profi-Modell auszeichnet',
-        intro: 'Die X-Serie ist Segways Top-Modell für sehr grosse, anspruchsvolle Flächen.',
+        intro: 'Die X-Serie ist das Segway-Navimow-Topmodell für sehr grosse, anspruchsvolle Flächen.',
         items: [
           { icon: 'Radar', title: '360°-Vision', body: 'Vision-Kamera mit KI-Hinderniserkennung — erkennt Tiere, Spielzeug und Gartenmöbel zuverlässig.' },
           { icon: 'Mountain', title: 'Steigfähigkeit', body: 'Bis 45 % Steigung — auch hügelige Grundstücke werden zuverlässig gemäht.' },
@@ -1080,6 +1080,307 @@ for (const [kubotaSlug, ytId] of Object.entries(KUBOTA_VIDEOS)) {
     sections: [],
     video: { youtubeId: ytId, title: 'Kubota im Einsatz', caption: 'Kubota Profi-Technik im praktischen Einsatz.' },
   }
+}
+
+// STIGA PRO — Grünflächenpflege (Quellen: adbachmannag.ch, stiga.com/de)
+PRODUCT_EXTRAS['stiga-pro-epark-pro'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'STIGA Pro',
+      heading: 'Technische Daten ePark Pro',
+      intro: 'Vollelektrischer Akku-Frontmäher der professionellen Linie STIGA Pro – Grünflächenpflege.',
+      rows: [
+        { label: 'Antrieb', value: 'Vollelektrischer Allradantrieb' },
+        { label: 'Lenkung', value: '50/50-Knicklenkung, elektrische Servolenkung' },
+        { label: 'Akkusystem', value: '4 bis 6 × ePower Pro 40 Ah, 56 V (nicht im Lieferumfang)' },
+        { label: 'Flächenleistung', value: "bis 18'000 m² (4 Akkus) / bis 27'000 m² (6 Akkus), Mulchmodus" },
+        { label: 'Mähwerk', value: 'Combi ePro 110 Q Plus, 110 cm, Mulchen oder Heckauswurf' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['stiga-pro-apx-pro'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'STIGA Pro',
+      heading: 'Technische Daten APX Pro',
+      intro: 'Autonomer Grossflächenmäher der professionellen Linie STIGA Pro – Grünflächenpflege.',
+      rows: [
+        { label: 'Navigation', value: 'Kamera mit KI, LIDAR und Ultraschallsensoren – ohne Begrenzungskabel' },
+        { label: 'Akkusystem', value: '4 bis 6 × ePower Pro 40 Ah, 56 V (separat erhältlich)' },
+        { label: 'Laufzeit', value: 'bis 6 Stunden (mit 6 Akkus)' },
+        { label: 'Flächenleistung', value: "bis 27'000 m² (mit 6 Akkus)" },
+        { label: 'Mähwerk', value: 'Combi ePro 110 Q Plus, 110 cm (separat erhältlich)' },
+        { label: 'Schnitthöhe', value: '20–95 mm, elektrisch verstellbar' },
+        { label: 'Lieferumfang', value: 'Pro-Ladegerät 30A immer enthalten' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['stiga-pro-epower-pro-akku'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'STIGA Pro',
+      heading: 'Technische Daten ePower Pro 40Ah',
+      intro: 'Wechselakku für STIGA ePark Pro und APX Pro.',
+      rows: [
+        { label: 'Spannung', value: '56 V, Lithium-Ionen' },
+        { label: 'Kapazität', value: '40 Ah' },
+        { label: 'Schutzart', value: 'IP65 – vollständig abgedichtet' },
+        { label: 'Kompatibel mit', value: 'STIGA ePark Pro, STIGA APX Pro' },
+      ],
+    },
+  ],
+}
+
+// ERCO + MOWRATOR — technische Daten (Quelle: tamag.ch, CH-Importeur)
+PRODUCT_EXTRAS['erco-es-622'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO ES-622 Laubsauger',
+      rows: [
+        { label: 'Motor', value: 'Honda GP160, 4-Takt' },
+        { label: 'Leistung', value: '3,6 kW (4,8 PS) bei 3600 U/min' },
+        { label: 'Antrieb', value: '1-Gang-Fahrantrieb' },
+        { label: 'Max. Luftvolumen', value: '2760 m³/h' },
+        { label: 'Saugbreite', value: '75 cm' },
+        { label: 'Saughöhe', value: '0–10 cm stufenlos' },
+        { label: 'Fangsack', value: '260 l' },
+        { label: 'Schalldruck / Schallleistung', value: '88 / 102 dB(A)' },
+        { label: 'Gewicht', value: '85 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-es-641pia'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO ES-641PIA Laubsauger',
+      rows: [
+        { label: 'Motor', value: 'Honda GX160' },
+        { label: 'Leistung', value: '3,6 kW (4,8 PS) bei 3600 U/min' },
+        { label: 'Getriebe', value: '6 Vorwärts-, 1 Rückwärtsgang' },
+        { label: 'Max. Luftvolumen', value: '3270 m³/h' },
+        { label: 'Saugbreite', value: '75 cm' },
+        { label: 'Saughöhe', value: '0–15 cm stufenlos' },
+        { label: 'Fangsack', value: '260 l' },
+        { label: 'Schalldruck am Ohr / Schallleistung', value: '79 / 94 dB(A)' },
+        { label: 'Gewicht', value: '99 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-es-643p'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO ES-643P Akku-Laubsauger',
+      rows: [
+        { label: 'Antrieb', value: 'Akku, asynchroner 43,6-V-E-Motor, 1,5 kW' },
+        { label: 'Akku', value: 'bis 2 × PELLENC ULiB 1200/1500 (Schnellwechsel), nicht im Lieferumfang' },
+        { label: 'Laufzeit', value: 'ca. 75 min pro ULiB 1500 (je nach Einsatz)' },
+        { label: 'Getriebe', value: '6 Vorwärts-, 1 Rückwärtsgang (ca. 4 km/h)' },
+        { label: 'Max. Luftvolumen', value: '3270 m³/h' },
+        { label: 'Saugbreite', value: '75 cm' },
+        { label: 'Saughöhe', value: '0–15 cm stufenlos' },
+        { label: 'Fangsack', value: '260 l' },
+        { label: 'Schalldruck am Ohr / Schallleistung', value: '76,5 / 90,4 dB(A)' },
+        { label: 'Gewicht', value: '95 kg ohne Akku' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-es-650pia'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO ES-650PIA Laubsauger mit Rolling Bag',
+      rows: [
+        { label: 'Motor', value: 'Honda GX160' },
+        { label: 'Leistung', value: '3,6 kW (4,8 PS) bei 3600 U/min' },
+        { label: 'Getriebe', value: '6 Vorwärts-, 1 Rückwärtsgang' },
+        { label: 'Max. Luftvolumen', value: '3270 m³/h' },
+        { label: 'Saugbreite', value: '75 cm' },
+        { label: 'Saughöhe', value: '0–15 cm stufenlos' },
+        { label: 'Fangsack', value: 'Rolling Bag 120 l' },
+        { label: 'Schalldruck am Ohr / Schallleistung', value: '77 / 92 dB(A)' },
+        { label: 'Gewicht', value: '125 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-es-660pia'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO ES-660PIA Hydrostat-Laubsauger mit Rolling Bag',
+      rows: [
+        { label: 'Motor', value: 'Honda GX160' },
+        { label: 'Leistung', value: '3,6 kW (4,8 PS) bei 3600 U/min' },
+        { label: 'Getriebe', value: 'Hydrostat mit Rückwärtsgang und Scheibenbremse' },
+        { label: 'Max. Luftvolumen', value: '3270 m³/h' },
+        { label: 'Saugbreite', value: '75 cm' },
+        { label: 'Saughöhe', value: '0–15 cm stufenlos' },
+        { label: 'Fangsack', value: 'Rolling Bag 120 l' },
+        { label: 'Schalldruck am Ohr / Schallleistung', value: '77 / 92 dB(A)' },
+        { label: 'Gewicht', value: '125 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-lg-900ho'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO LG-900HO Laublader',
+      rows: [
+        { label: 'Motor', value: 'Honda GX390, 4-Takt' },
+        { label: 'Max. Luftmenge', value: '4700 m³/h' },
+        { label: 'Saugschlauch', value: '4 m, Ø 20 cm' },
+        { label: 'Bordwandaufnahme', value: 'Breite 100 cm' },
+        { label: 'Gewicht', value: '163 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-eb-9060'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO EB-9060 Grossflächenbläser',
+      rows: [
+        { label: 'Motor', value: 'Honda GX160' },
+        { label: 'Leistung', value: '3,6 kW (4,8 PS) bei 3600 U/min' },
+        { label: 'Max. Luftvolumen', value: '3100 m³/h' },
+        { label: 'Max. Luftgeschwindigkeit', value: '204 km/h' },
+        { label: 'Schallleistung', value: '98 dB(A)' },
+        { label: 'Gewicht', value: '60 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-eb-9013'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO EB-9013 Grossflächenbläser',
+      rows: [
+        { label: 'Motor', value: 'Honda GX390' },
+        { label: 'Leistung', value: '8,7 kW (11,7 PS) bei 3600 U/min' },
+        { label: 'Max. Luftvolumen', value: '5100 m³/h' },
+        { label: 'Max. Luftgeschwindigkeit', value: '316 km/h' },
+        { label: 'Schallleistung', value: '103 dB(A)' },
+        { label: 'Gewicht', value: '99 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-eb-9013a'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO EB-9013A Grossflächenbläser mit Fahrantrieb',
+      rows: [
+        { label: 'Motor', value: 'Honda GX390' },
+        { label: 'Leistung', value: '8,7 kW (11,7 PS) bei 3600 U/min' },
+        { label: 'Getriebe', value: '1 Vorwärtsgang, ca. 3,6 km/h' },
+        { label: 'Max. Luftvolumen', value: '5100 m³/h' },
+        { label: 'Max. Luftgeschwindigkeit', value: '316 km/h' },
+        { label: 'Schallleistung', value: '103 dB(A)' },
+        { label: 'Gewicht', value: '105 kg' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['erco-eb-9043p'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'ERCO',
+      heading: 'Technische Daten',
+      intro: 'ERCO EB-9043P Akku-Grossflächenbläser',
+      rows: [
+        { label: 'Antrieb', value: 'Akku, asynchroner 43,6-V-E-Motor, 1,5 kW' },
+        { label: 'Akku', value: 'bis 2 × PELLENC ULiB 1200/1500 (einer aktiv), nicht im Lieferumfang' },
+        { label: 'Laufzeit', value: 'ca. 60 min pro ULiB 1500 (je nach Einsatz)' },
+        { label: 'Max. Luftvolumen', value: '2800 m³/h' },
+        { label: 'Schalldruck am Ohr / Schallleistung', value: '72 / 92 dB(A)' },
+        { label: 'Gebläsegehäuse', value: 'werkzeuglos drehbar' },
+        { label: 'Gewicht', value: '60 kg ohne Akku' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['mowrator-s1-2wd'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'Mowrator',
+      heading: 'Technische Daten',
+      intro: 'Mowrator S1 2WD',
+      rows: [
+        { label: 'Antrieb', value: '2WD, Zero-Turn-Lenksystem' },
+        { label: 'Akku', value: 'LiFePO4 56 V / 12 Ah, >1500 Ladezyklen, Smart BMS' },
+        { label: 'Laufzeit', value: 'bis 1,5 h' },
+        { label: 'Ladezeit', value: '90 min (Ladegerät 600 W)' },
+        { label: 'Flächenleistung', value: 'bis 2000 m²/h' },
+        { label: 'Schnitthöhe', value: '45–117 mm' },
+        { label: 'Geschwindigkeit', value: '0–5 km/h' },
+        { label: 'Max. Hangneigung', value: '45 % (24°)' },
+        { label: 'Fangsack', value: '70 l' },
+        { label: 'Schutzklasse', value: 'IP54' },
+        { label: 'Gewicht', value: '45 kg ohne Akku' },
+        { label: 'Masse ohne/mit Fangsack', value: '96/152,4 × 65,5/66,5 × 43,2/52 cm' },
+      ],
+    },
+  ],
+}
+PRODUCT_EXTRAS['mowrator-s1-4wd-breitrad'] = {
+  sections: [
+    {
+      type: 'techDetail',
+      eyebrow: 'Mowrator',
+      heading: 'Technische Daten',
+      intro: 'Mowrator S1 4WD Breitrad-Edition',
+      rows: [
+        { label: 'Antrieb', value: '4WD (Beast™-Antriebssystem), FOC-Steuerung, elektronische Bremse, Zero-Turn-Lenksystem' },
+        { label: 'Akku', value: 'LiFePO4 56 V / 18 Ah, >1500 Ladezyklen, Smart BMS' },
+        { label: 'Laufzeit', value: 'bis 2,25 h (18 Ah)' },
+        { label: 'Ladezeit', value: '90 min (Ladegerät 600 W)' },
+        { label: 'Flächenleistung', value: 'bis 2000 m²/h' },
+        { label: 'Schnitthöhe', value: '38–109 mm' },
+        { label: 'Geschwindigkeit', value: '0–5 km/h' },
+        { label: 'Max. Hangneigung', value: '85 % (40°)' },
+        { label: 'Fangsack', value: 'optional' },
+        { label: 'Schutzklasse', value: 'IP54' },
+        { label: 'Gewicht', value: '52 kg ohne Akku' },
+        { label: 'Masse ohne/mit Fangsack', value: '96/153,4 × 65,5/66,5 × 42,4/51,6 cm' },
+      ],
+    },
+  ],
 }
 
 export function getProductExtras(slug: string): ProductExtras | null {

@@ -757,35 +757,9 @@ export const BRAND_EXTRA_SECTIONS: Record<string, BrandSection[]> = {
     },
   ],
 
-  erco: [
-    {
-      type: 'innovation',
-      badge: 'Spindelmäher',
-      headline: 'Erco Spindelmäher — Für den perfekten Rasen',
-      body: 'Erco Spindelmäher sind die Wahl professioneller Rasenpfleger für höchste Ansprüche. Die Spindel-Schertechnik schneidet jeden Grashalm sauber und gleichmässig wie eine Schere — das Resultat ist ein dichter, gleichmässiger Rasen von Turnier-Qualität.',
-      image: '/images/brand-sections/erco/reel-mower.jpg',
-      imageAlt: 'Professioneller Spindelmäher auf Sportanlage',
-      imageRight: false,
-      features: [
-        { icon: 'Settings', title: 'Spindel-Schertechnik', text: 'Jeder Grashalm wird wie mit einer Schere geschnitten — kein Reissen, kein Verdichten.' },
-        { icon: 'Leaf', title: 'Rasen-Turnier-Qualität', text: 'Verwendet auf Golfplätzen, Bowling Greens und Sportrasen für höchste Schnittqualität.' },
-        { icon: 'Wrench', title: 'Professionelle Bauweise', text: 'Robuste Metallkonstruktion für den täglichen professionellen Dauerbetrieb.' },
-      ],
-    },
-    {
-      type: 'tech',
-      badge: 'Schnitttechnik',
-      headline: 'Warum Spindelmähen den Unterschied macht',
-      body: 'Konventionelle Schlegelmäher reissen Grashalme und verursachen braune Spitzen. Spindelmäher schneiden sauber und präzise — das Gras wächst gleichmässiger, dichter und gesünder. Erco-Spindelmäher sind die Profi-Lösung für anspruchsvollste Rasenpflege.',
-      specs: [
-        { label: 'Schnitttechnik', value: 'Cylinder / Spindel' },
-        { label: 'Schnitthöhe', value: '4 – 30 mm einstellbar' },
-        { label: 'Schneidqualität', value: 'Turnier-Standard' },
-        { label: 'Anwendung', value: 'Golf, Sport, Profi-Rasen' },
-      ],
-      features: [],
-    },
-  ],
+  // ERCO: frühere Texte (Spindelmäher) waren falsch – ERCO baut Laubsauger &
+  // Grossflächenbläser. Inhalte kommen aus Sanity (brand-erco).
+  erco: [],
 
   timan: [
     {

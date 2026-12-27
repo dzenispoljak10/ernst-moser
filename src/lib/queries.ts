@@ -158,17 +158,33 @@ export async function getSalespersonsByCenter(centerId: string): Promise<SanityS
   )
 }
 
+// Fester Hauptansprechpartner pro Center (überstimmt die zufällige Reihenfolge
+// der Center-Zuordnung). Kommunalcenter: seit Dez. 2026 Adrian Moser – die
+// bisherige Kommunal-Telefonnummer bleibt laut Kunde unverändert.
+export const CENTER_PRIMARY_CONTACT: Record<string, { salespersonId: string; phone?: string }> = {
+  'center-kommunal': { salespersonId: 'salesperson-adrian-moser', phone: '+41 79 485 89 12' },
+}
+
+/** Telefonnummer-Override für einen Ansprechpartner in einem Center anwenden. */
+export function withCenterPhone<T extends { _id?: string; phone?: string }>(sp: T | null, centerId: string): T | null {
+  const primary = CENTER_PRIMARY_CONTACT[centerId]
+  if (!sp || !primary?.phone || sp._id !== primary.salespersonId) return sp
+  return { ...sp, phone: primary.phone }
+}
+
 export async function getSalespersonByBrand(brandId: string, centerId: string): Promise<SanitySalesperson | null> {
   // First try brand-specific salesperson
   const brandSp = await client.fetch<SanitySalesperson | null>(
     `*[_type == "brand" && _id == $brandId][0].salesperson->{ _id, firstName, lastName, title, phone, email, photo, photoFromAdmin }`,
     { brandId }
   )
-  if (brandSp?._id) return brandSp
+  if (brandSp?._id) return withCenterPhone(brandSp, centerId)
 
-  // Fallback to center salesperson
+  // Fallback to center salesperson (fester Hauptansprechpartner zuerst)
   const centerSps = await getSalespersonsByCenter(centerId)
-  return centerSps[0] ?? null
+  const primaryId = CENTER_PRIMARY_CONTACT[centerId]?.salespersonId
+  const primary = primaryId ? centerSps.find((s) => s._id === primaryId) : undefined
+  return withCenterPhone(primary ?? centerSps[0] ?? null, centerId)
 }
 
 // Team Member

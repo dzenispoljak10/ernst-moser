@@ -13,8 +13,8 @@ import {
   useMotionValue,
   type MotionValue,
 } from 'framer-motion'
-import { ArrowRight, ArrowDown, Phone, Satellite, Eye, Unplug, Smartphone, ScanLine, Cpu, Building2, Sparkles } from 'lucide-react'
-import { MOWERS, PUDU_GROUPS, IMG, PHONE, PHONE_HREF, measureHeader } from '../_shared/data'
+import { ArrowRight, ArrowDown, Phone, Satellite, Eye, Scissors, Smartphone, ScanLine, Cpu, Building2, Mountain, Wrench, Settings, Leaf } from 'lucide-react'
+import { MOWERS, NEW_2027, PUDU_GROUPS, IMG, PHONE, PHONE_HREF, measureHeader } from './_shared/data'
 
 const GREEN = '#7dff9b'
 const ORANGE = '#ff6a1a'
@@ -70,17 +70,17 @@ function Hero() {
       }}
     >
       <motion.div className="va-hero-img" style={{ scale }}>
-        <div className="va-hero-pic va-hero-dim" style={{ backgroundImage: `url(${IMG.lawn1})` }} />
+        <div className="va-hero-pic va-hero-dim" style={{ backgroundImage: `url(${IMG.h5Keyvisual})` }} />
       </motion.div>
       <motion.div className="va-hero-img va-hero-lit" style={{ scale }}>
-        <div className="va-hero-pic" style={{ backgroundImage: `url(${IMG.lawn1})` }} />
+        <div className="va-hero-pic" style={{ backgroundImage: `url(${IMG.h5Keyvisual})` }} />
       </motion.div>
       <div className="va-hero-grain" />
       <div className="va-hero-vignette" />
 
       <motion.div className="va-hero-inner" style={{ y: textY, opacity: fade }}>
         <motion.div className="va-eyebrow" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }}>
-          <span className="va-dot" /> Segway Navimow &nbsp;×&nbsp; Pudu Robotics
+          <span className="va-dot" /> Neu 2027 &nbsp;·&nbsp; Segway Navimow H5 Pro
         </motion.div>
         <h1 className="va-h1">
           {['Die', 'Zukunft'].map((w, i) => (
@@ -103,15 +103,15 @@ function Hero() {
           </span>
         </h1>
         <motion.p className="va-lead" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 1.1 }}>
-          Mähroboter, die zentimetergenau per Satellit navigieren. Serviceroboter, die selbstständig servieren, reinigen und
-          transportieren. Geliefert, installiert und gewartet von Ernst Moser.
+          Segway Navimow mäht ohne Begrenzungsdraht bis zur letzten Kante. Pudu Robotics reinigt, liefert, transportiert und
+          mäht vollautonom. Geliefert, eingerichtet und gewartet von Ernst Moser.
         </motion.p>
         <motion.div className="va-cta-row" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 1.25 }}>
           <a href="#navimow" className="va-btn va-btn-green">
-            Navimow entdecken <ArrowRight size={16} />
+            Segway Navimow <ArrowRight size={16} />
           </a>
           <a href="#pudu" className="va-btn va-btn-ghost">
-            Pudu entdecken <ArrowRight size={16} />
+            Pudu Robotics <ArrowRight size={16} />
           </a>
         </motion.div>
       </motion.div>
@@ -155,9 +155,9 @@ const STRIPES = (() => {
 })()
 
 const NAV_STEPS = [
-  { icon: Satellite, k: '01', title: 'RTK-Satellitennavigation', big: '±2 cm', text: 'Navimow kennt seine Position auf wenige Zentimeter genau – Bahn für Bahn, in perfekt geraden Streifen.' },
-  { icon: Unplug, k: '02', title: 'Kein Begrenzungsdraht', big: '0 m Kabel', text: 'Kein Graben, kein Verlegen, kein Kabelbruch. Grenzen werden einfach in der App gezeichnet.' },
-  { icon: Eye, k: '03', title: 'VisionFence KI-Kamera', big: '360° KI', text: 'Die KI-Kamera erkennt Igel, Spielzeug und Gartenmöbel – und weicht ihnen selbstständig aus.' },
+  { icon: Scissors, k: '01', title: 'Ausfahrbarer Mäharm', big: '+7,7 cm', text: 'Das Mähwerk sitzt an einem ausfahrbaren Roboterarm und bewegt sich um bis zu 7,7 cm nach aussen – für echtes Zero-Kantenmähen ohne Nacharbeit.' },
+  { icon: Mountain, k: '02', title: 'Allradantrieb (4WD)', big: '4WD', text: 'Rasenfreundlicher Allradantrieb, der jedes Gelände meistert – auch Hänge und unebene Flächen.' },
+  { icon: Eye, k: '03', title: 'Infrarot-Wärmesensor', big: '360°', text: '360°-KI-Kamera, LiDAR und Infrarot-Wärmesensor erkennen Hindernisse rundum – für verbesserte Tiersicherheit.' },
 ]
 
 function StepText({ p, i, step }: { p: MotionValue<number>; i: number; step: (typeof NAV_STEPS)[number] }) {
@@ -183,8 +183,8 @@ function NavimowStory() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end end'] })
   const p = useSpring(scrollYProgress, { stiffness: 120, damping: 30 })
   const path = useTransform(p, [0.02, 0.95], [0, 1])
-  const scale = useTransform(p, [0, 0.5, 1], [0.7, 1.05, 0.95])
-  const rotate = useTransform(p, [0, 1], [-14, 10])
+  const scale = useTransform(p, [0, 0.5, 1], [0.8, 1.08, 1])
+  const rotate = useTransform(p, [0, 1], [-6, 4])
   const x = useTransform(p, [0, 0.5, 1], ['-6%', '4%', '0%'])
   const glow = useTransform(p, [0, 1], [0.15, 0.55])
   const bar = useTransform(p, [0, 1], ['0%', '100%'])
@@ -211,9 +211,9 @@ function NavimowStory() {
           <div className="va-story-left">
             <img src={IMG.navimowLogo} alt="Segway Navimow" className="va-logo-white" style={{ height: 26 }} />
             <h2 className="va-h2">
-              Mähen, so präzise
+              Mähen bis zur
               <br />
-              wie <span style={{ color: GREEN }}>ein Satellit.</span>
+              <span style={{ color: GREEN }}>letzten Kante.</span>
             </h2>
             <div className="va-steps">
               {NAV_STEPS.map((s, i) => (
@@ -223,16 +223,17 @@ function NavimowStory() {
             <div className="va-progress">
               <motion.span style={{ width: bar }} />
             </div>
+            <div className="va-avail">Navimow H5 Pro · Erhältlich ab Anfang 2027</div>
           </div>
 
           <div className="va-story-right">
             <motion.div className="va-mower-glow" style={{ opacity: glow }} />
-            <motion.img src={IMG.x330} alt="Segway Navimow X330E" className="va-mower" style={{ scale, rotate, x }} />
+            <motion.img src={IMG.h5Arm} alt="Segway Navimow H5 Pro mit ausfahrbarem Mäharm" className="va-mower va-mower-blend" style={{ scale, rotate, x }} />
             <div className="va-hud va-hud-1">
-              <b>RTK FIX</b> 47.1702° N · 7.5703° E
+              <b>TRI-FUSION</b> LiDAR · NRTK · Vision
             </div>
             <div className="va-hud va-hud-2">
-              <b>VISIONFENCE</b> Hindernis erkannt
+              <b>INFRAROT</b> Tiersicherheit aktiv
             </div>
           </div>
         </div>
@@ -262,7 +263,7 @@ function NavimowLineup() {
       <div className="va-sticky va-lineup-sticky">
         <div className="container va-lineup-head">
           <div>
-            <div className="va-kicker" style={{ color: ORANGE }}>Das Navimow-Sortiment</div>
+            <div className="va-kicker" style={{ color: ORANGE }}>Das aktuelle Segway-Navimow-Sortiment</div>
             <h2 className="va-h2">Für jeden Rasen. Von 800 m² bis 2.4 Hektar.</h2>
           </div>
           <Link href="/motorgeraetecenter/segway" className="va-btn va-btn-ghost">
@@ -318,32 +319,116 @@ function Transition() {
   )
 }
 
-/* ═════════════════════════ PUDU – LiDAR-Bühne ═════════════════════════ */
+/* ═════════════════════════ PM1400 – Silhouette ═════════════════════════ */
+function Pm1400() {
+  const ref = useRef<HTMLElement>(null)
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
+  const bright = useTransform(scrollYProgress, [0.15, 0.55], [0.25, 1])
+  const filter = useTransform(bright, (v) => `brightness(${v})`)
+  const scale = useTransform(scrollYProgress, [0, 1], [1.12, 1])
+  const sweep = useTransform(scrollYProgress, [0.2, 0.7], ['-30%', '130%'])
+  return (
+    <section ref={ref} className="va-pm">
+      <motion.picture className="va-pm-img" style={{ filter, scale }}>
+        <source media="(max-width: 760px)" srcSet={IMG.pm1400LineupMobile} />
+        <img src={IMG.pm1400Lineup} alt="Silhouette des Segway Navimow Terranox PM1400" />
+      </motion.picture>
+      <motion.div className="va-pm-sweep" style={{ left: sweep }} />
+      <div className="va-pm-fade" />
+      <div className="container va-pm-text">
+        <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-15% 0px' }} transition={{ duration: 1, ease: EASE }}>
+          <div className="va-kicker" style={{ color: ORANGE }}>Neu 2027 · Grossflächen-Mähroboter</div>
+          <h2 className="va-h2">
+            Navimow Terranox
+            <br />
+            <span className="va-grad-orange">PM1400.</span>
+          </h2>
+          <p className="va-sub" style={{ maxWidth: 520 }}>
+            Konstruiert für grosse Rasenflächen: Der neue Grossflächen-Mähroboter von Segway Navimow ist eines der grossen
+            Highlights für 2027. Marktstart voraussichtlich Anfang 2027 – sichern Sie sich jetzt eine Beratung.
+          </p>
+          <a href={PHONE_HREF} className="va-btn va-btn-ghost" style={{ marginTop: 28 }}>
+            <Phone size={16} /> Vormerken lassen
+          </a>
+        </motion.div>
+      </div>
+    </section>
+  )
+}
+
+/* ═════════════════════════ NEU 2027 ═════════════════════════ */
+function NewModels() {
+  return (
+    <section className="va-new">
+      <div className="container">
+        <div className="va-new-head">
+          <div className="va-kicker" style={{ color: GREEN }}>Neu im Sortiment</div>
+          <h2 className="va-h2">Die Segway-Navimow-Neuheiten 2027.</h2>
+        </div>
+        <div className="va-new-grid">
+          {NEW_2027.map((m, i) => (
+            <motion.article
+              key={m.name}
+              className={`va-new-card ${i === 0 ? 'big' : ''} ${m.imgDark ? 'dark' : 'light'}`}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-10% 0px' }}
+              transition={{ duration: 0.8, delay: (i % 3) * 0.08, ease: EASE }}
+            >
+              <div className="va-new-img">
+                <img src={m.img} alt={m.name} loading="lazy" />
+              </div>
+              <div className="va-new-body">
+                <span className="va-new-series">{m.series}</span>
+                <h3>{m.name}</h3>
+                <p>{m.text}</p>
+                <div className="va-new-facts">
+                  {m.facts.map((f) => (
+                    <span key={f}>{f}</span>
+                  ))}
+                </div>
+                <div className="va-new-status">{m.status}</div>
+              </div>
+            </motion.article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/* ═════════════════════════ PUDU – Bühne ═════════════════════════ */
 const PUDU_TAGS = [
-  { t: 'LiDAR-SLAM', s: 'Kartiert jeden Raum', x: '6%', y: '20%', icon: ScanLine },
-  { t: '3D-Hinderniserkennung', s: 'Stoppt in Millisekunden', x: '70%', y: '14%', icon: Eye },
-  { t: 'Emotions-Display', s: 'Gäste lieben es', x: '2%', y: '68%', icon: Sparkles },
-  { t: 'Lift & Türen', s: 'Fährt über Etagen', x: '72%', y: '72%', icon: Building2 },
+  { t: 'LiDAR-SLAM', s: 'Kartiert jeden Raum', x: '3%', y: '6%', icon: ScanLine },
+  { t: 'Lift-Anbindung', s: 'FlashBot Max fährt über Etagen', x: '73%', y: '4%', icon: Building2 },
+  { t: 'RTK ±2,5 cm', s: 'GT7 mäht exakte Streifen', x: '0%', y: '28%', icon: Leaf },
+  { t: 'Bis 2000 kg', s: 'MP2000 bewegt Paletten', x: '76%', y: '27%', icon: Settings },
 ]
 
 function PuduStage() {
   const ref = useRef<HTMLDivElement>(null)
   const inView = useInView(ref, { once: true, margin: '-20% 0px' })
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
-  const y = useTransform(scrollYProgress, [0, 1], [80, -80])
+  const y1 = useTransform(scrollYProgress, [0, 1], [90, -60])
+  const y2 = useTransform(scrollYProgress, [0, 1], [40, -110])
+  const y3 = useTransform(scrollYProgress, [0, 1], [120, -40])
+  const total = new Set(PUDU_GROUPS.flatMap((g) => g.bots.map((b) => b.slug))).size
   return (
     <section id="pudu" className="va-pudu">
       <div className="va-pudu-bg" />
       <div className="container">
         <div className="va-pudu-head">
-          <img src={IMG.puduLogo} alt="Pudu Robotics" className="va-logo-white" style={{ height: 34 }} />
-          <h2 className="va-h2">
+          <img src={IMG.puduLogo} alt="Pudu Robotics" className="va-logo-white" style={{ height: 40 }} />
+          <h2 className="va-h2 va-pudu-h2">
             Roboter, die <span style={{ color: CYAN }}>mitdenken.</span>
           </h2>
           <p className="va-sub">
-            Weltmarktführer für Serviceroboter – über 100&apos;000 Einheiten im Einsatz in Restaurants, Hotels, Spitälern und
-            Industrie. Bei uns in der Schweiz erhältlich, inklusive Einrichtung und Service.
+            Reinigen, liefern, transportieren, mähen: Pudu Robotics deckt mit autonomen Robotern jeden gewerblichen Einsatzbereich
+            ab – vom Restaurant über Spital und Lager bis zur Sportanlage. Bei uns erhältlich, inklusive Einrichtung und Service.
           </p>
+          <div className="va-pudu-count">
+            <b>{total}</b> Roboter <i /> <b>{PUDU_GROUPS.length}</b> Einsatzbereiche
+          </div>
         </div>
 
         <div ref={ref} className="va-stage">
@@ -360,8 +445,23 @@ function PuduStage() {
               />
             ))}
           </div>
-          <div className="va-bella-wrap">
-            <motion.img src={IMG.bella} alt="Pudu BellaBot" className="va-bella" style={{ y }} initial={{ opacity: 0, scale: 0.85 }} animate={inView ? { opacity: 1, scale: 1 } : {}} transition={{ duration: 1.2, ease: EASE }} />
+          <div className="va-trio">
+            {[
+              { src: IMG.cc1Disc, alt: 'Pudu CC1 Pro Disc', y: y1, cls: 'side' },
+              { src: IMG.bella, alt: 'Pudu BellaBot Pro', y: y2, cls: 'mid' },
+              { src: IMG.gt5, alt: 'Pudu GT5', y: y3, cls: 'side' },
+            ].map((r, i) => (
+              <motion.img
+                key={r.alt}
+                src={r.src}
+                alt={r.alt}
+                className={`va-trio-img ${r.cls}`}
+                style={{ y: r.y }}
+                initial={{ opacity: 0, scale: 0.85 }}
+                animate={inView ? { opacity: 1, scale: 1 } : {}}
+                transition={{ duration: 1.2, delay: i * 0.15, ease: EASE }}
+              />
+            ))}
           </div>
           {PUDU_TAGS.map((t, i) => {
             const Icon = t.icon
@@ -381,27 +481,34 @@ function PuduStage() {
   )
 }
 
-/* ═════════════════════════ PUDU – Kategorien ═════════════════════════ */
+/* ═════════════════════════ PUDU – Einsatzbereiche ═════════════════════════ */
 function PuduRange() {
   const [tab, setTab] = useState(0)
   const g = PUDU_GROUPS[tab]
   return (
     <section className="va-range">
       <div className="container">
-        <div className="va-tabs">
+        <div className="va-cats">
           {PUDU_GROUPS.map((gr, i) => (
-            <button key={gr.key} onClick={() => setTab(i)} className={i === tab ? 'on' : ''}>
-              {i === tab && <motion.span layoutId="va-tab" className="va-tab-pill" transition={{ type: 'spring', stiffness: 400, damping: 34 }} />}
-              <span className="va-tab-label">{gr.label}</span>
+            <button key={gr.key} onClick={() => setTab(i)} className={`va-cat ${i === tab ? 'on' : ''}`}>
+              {i === tab && <motion.span layoutId="va-cat" className="va-cat-glow" transition={{ type: 'spring', stiffness: 380, damping: 34 }} />}
+              <span className="va-cat-img">
+                <img src={gr.bots[0].img} alt="" />
+              </span>
+              <span className="va-cat-label">{gr.label}</span>
+              <span className="va-cat-sub">{gr.bots.length} {gr.bots.length === 1 ? 'Modell' : 'Modelle'}</span>
             </button>
           ))}
         </div>
         <AnimatePresence mode="wait">
           <motion.div key={g.key} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.45, ease: EASE }}>
-            <h3 className="va-range-claim">{g.claim}</h3>
+            <div className="va-range-head">
+              <span>{g.sub}</span>
+              <h3 className="va-range-claim">{g.claim}</h3>
+            </div>
             <div className="va-bots">
               {g.bots.map((b, i) => (
-                <motion.div key={b.slug} initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: i * 0.07, ease: EASE }}>
+                <motion.div key={b.slug} initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: i * 0.06, ease: EASE }}>
                   <Link href={b.href} className="va-bot">
                     <div className="va-bot-img">
                       <img src={b.img} alt={b.name} loading="lazy" />
@@ -409,7 +516,7 @@ function PuduRange() {
                     <h4>{b.name}</h4>
                     <p>{b.desc}</p>
                     <span className="va-bot-link">
-                      Ansehen <ArrowRight size={14} />
+                      Zum Roboter <ArrowRight size={14} />
                     </span>
                   </Link>
                 </motion.div>
@@ -417,6 +524,49 @@ function PuduRange() {
             </div>
           </motion.div>
         </AnimatePresence>
+        <div style={{ textAlign: 'center', marginTop: 48 }}>
+          <Link href="/motorgeraetecenter/pudu-robotics" className="va-btn va-btn-cyan">
+            Alle Pudu-Roboter ansehen <ArrowRight size={16} />
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/* ═════════════════════════ AMBROGIO + ABLAUF ═════════════════════════ */
+const ABLAUF = [
+  { icon: Phone, step: '01', title: 'Beratung & Demo', desc: 'Wir analysieren Ihren Bedarf und zeigen Ihnen den passenden Roboter vor Ort.' },
+  { icon: Settings, step: '02', title: 'Installation & Setup', desc: 'Wir richten Karte, Zonen und App ein – einsatzbereit ab Tag 1.' },
+  { icon: Wrench, step: '03', title: 'Service & Support', desc: 'Wartung, Updates und schneller Support aus unserer Werkstatt in Gerlafingen.' },
+]
+
+function Ablauf() {
+  return (
+    <section className="va-ablauf">
+      <div className="container">
+        <div className="va-ablauf-grid">
+          {ABLAUF.map((a, i) => {
+            const Icon = a.icon
+            return (
+              <motion.div key={a.step} className="va-ablauf-item" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7, delay: i * 0.1, ease: EASE }}>
+                <span className="va-ablauf-step">{a.step}</span>
+                <Icon size={22} color={GREEN} />
+                <h3>{a.title}</h3>
+                <p>{a.desc}</p>
+              </motion.div>
+            )
+          })}
+        </div>
+        <Link href="/motorgeraetecenter/ambrogio" className="va-ambrogio">
+          <img src={IMG.ambrogio} alt="Ambrogio Mähroboter" />
+          <div>
+            <span>Ebenfalls bei uns</span>
+            <b>Ambrogio Mähroboter</b>
+            <p>Italienische Mähroboter für die autonome Rasenpflege.</p>
+          </div>
+          <ArrowRight size={20} />
+        </Link>
       </div>
     </section>
   )
@@ -449,10 +599,10 @@ function Counter({ to, suffix = '', dur = 1.6 }: { to: number; suffix?: string; 
 
 function Stats() {
   const items = [
-    { n: 24000, s: ' m²', l: 'Mähfläche mit einem Terranox' },
-    { n: 2, s: ' cm', l: 'RTK-Genauigkeit', pre: '±' },
-    { n: 100000, s: '+', l: 'Pudu-Roboter weltweit' },
-    { n: 24, s: '/7', l: 'Autonomer Betrieb' },
+    { n: 24000, s: ' m²', l: 'Mähfläche mit dem Navimow Terranox CM240' },
+    { n: 70000, s: ' m²', l: 'pro Akkuladung mit dem Pudu GT7' },
+    { n: 40, s: '+', l: 'Länder mit Segway Navimow' },
+    { n: 200, s: '+', l: 'erteilte Navimow-Patente' },
   ]
   return (
     <section className="va-stats">
@@ -460,7 +610,6 @@ function Stats() {
         {items.map((it) => (
           <div key={it.l} className="va-stat">
             <div className="va-stat-n">
-              {it.pre}
               <Counter to={it.n} suffix={it.s} />
             </div>
             <div className="va-stat-l">{it.l}</div>
@@ -535,19 +684,22 @@ function Cta() {
 }
 
 /* ═════════════════════════ PAGE ═════════════════════════ */
-export default function VarianteA() {
+export default function RoboterPage() {
   useEffect(() => measureHeader(), [])
   return (
     <div className="va">
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
       <Hero />
-      <Marquee words={['RTK-Navigation', 'Kein Begrenzungsdraht', 'VisionFence KI', 'Allradantrieb', 'App-Steuerung', '4G-Ortung']} color={GREEN} />
+      <Marquee words={['Ausfahrbarer Mäharm', 'Allradantrieb', 'Infrarot-Wärmesensor', 'LiDAR + NRTK + Vision', 'Ohne Begrenzungsdraht', 'App-Steuerung']} color={GREEN} />
       <NavimowStory />
+      <Pm1400 />
+      <NewModels />
       <NavimowLineup />
       <Transition />
       <PuduStage />
       <PuduRange />
-      <Marquee words={['Servieren', 'Reinigen', 'Transportieren', 'Begrüssen', 'LiDAR-SLAM', 'PuduCloud']} color={CYAN} reverse />
+      <Marquee words={['Reinigen', 'Liefern', 'Transportieren', 'Werben', 'Mähen', 'LiDAR-SLAM']} color={CYAN} reverse />
+      <Ablauf />
       <Stats />
       <Cta />
     </div>
@@ -563,9 +715,10 @@ const CSS = `
 /* HERO */
 .va-hero{position:relative;height:calc(100svh - var(--hh,0px));min-height:620px;overflow:hidden;display:flex;align-items:center;--mx:62%;--my:55%;cursor:crosshair}
 .va-hero-img{position:absolute;inset:0;will-change:transform}
-.va-hero-pic{position:absolute;inset:0 -32% 0 0;background-size:cover;background-position:center 80%;transform:scaleX(-1)}
-.va-hero-dim{filter:brightness(.2) saturate(.5) contrast(1.1)}
-.va-hero-lit{filter:saturate(1.15) contrast(1.05);-webkit-mask-image:radial-gradient(circle 340px at var(--mx) var(--my),#000 0%,rgba(0,0,0,.65) 40%,transparent 75%);mask-image:radial-gradient(circle 340px at var(--mx) var(--my),#000 0%,rgba(0,0,0,.65) 40%,transparent 75%)}
+.va-hero-pic{position:absolute;inset:0;background-color:#050605;background-repeat:no-repeat;background-size:auto 108%;background-position:right 2% center}
+@media(max-width:900px){.va-hero-pic{background-size:cover;background-position:70% center}}
+.va-hero-dim{filter:brightness(.32) saturate(.6) contrast(1.1)}
+.va-hero-lit{filter:saturate(1.15) contrast(1.05);-webkit-mask-image:radial-gradient(circle 380px at var(--mx) var(--my),#000 0%,rgba(0,0,0,.65) 40%,transparent 75%);mask-image:radial-gradient(circle 380px at var(--mx) var(--my),#000 0%,rgba(0,0,0,.65) 40%,transparent 75%)}
 .va-hero-grain{position:absolute;inset:0;opacity:.09;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .va-hero-vignette{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(5,6,5,.85) 0%,rgba(5,6,5,.3) 50%,transparent 75%),linear-gradient(0deg,#050605 0%,transparent 30%)}
 .va-hero-inner{position:relative;z-index:2;width:100%;max-width:1280px;margin:0 auto;padding:0 24px;pointer-events:none}
@@ -614,7 +767,7 @@ const CSS = `
 .va-story-grid{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:40px}
 .va-h2{font-size:clamp(36px,5.2vw,76px);font-weight:700;line-height:1;letter-spacing:-.04em}
 .va-logo-white{filter:brightness(0) invert(1);opacity:.9;display:block;margin-bottom:22px}
-.va-steps{position:relative;height:250px;margin-top:40px}
+.va-steps{position:relative;height:300px;margin-top:36px}
 .va-step{position:absolute;inset:0}
 .va-step-k{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;color:${GREEN};font-weight:700}
 .va-step-big{font-family:var(--font-heading);font-size:clamp(48px,6vw,88px);font-weight:700;letter-spacing:-.04em;line-height:1.05;margin:10px 0 6px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.35));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -731,5 +884,108 @@ const CSS = `
   .va-tag{max-width:170px;padding:10px 12px}
   .va-tag span{display:none}
   .va-stage{height:560px}
+}
+
+/* H5 Pro render (dunkler Hintergrund) nahtlos einblenden */
+.va-mower-blend{mix-blend-mode:lighten;filter:none;width:min(720px,110%);-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 55%,transparent 100%)}
+.va-avail{display:inline-flex;margin-top:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:${ORANGE};padding:8px 14px;border:1px solid rgba(255,106,26,.4);border-radius:100px;background:rgba(255,106,26,.08)}
+
+/* PM1400 */
+.va-pm{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden;background:#000}
+.va-pm-img{position:absolute;inset:0;display:block;will-change:transform,filter}
+.va-pm-img img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.va-pm-sweep{position:absolute;top:0;bottom:0;width:22%;background:linear-gradient(90deg,transparent,rgba(255,170,90,.18),transparent);mix-blend-mode:screen;pointer-events:none}
+.va-pm-fade{position:absolute;inset:0;background:linear-gradient(0deg,#050605 0%,rgba(5,6,5,.55) 35%,transparent 65%),linear-gradient(180deg,#050605 0%,transparent 18%)}
+.va-pm-text{position:relative;z-index:2;padding-bottom:9vh}
+.va-pm-text .va-kicker{display:inline-block;padding:7px 14px;border-radius:100px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);color:#ffb26b!important}
+.va-pm-text .va-sub{color:rgba(255,255,255,.78);text-shadow:0 2px 18px rgba(0,0,0,.8)}
+.va-grad-orange{background:linear-gradient(100deg,#ffb26b,${ORANGE} 60%,#ff3d00);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* NEU 2027 */
+.va-new{background:#050605;padding:120px 0 60px}
+.va-new-head{max-width:760px;margin-bottom:46px}
+.va-new-head .va-h2{font-size:clamp(32px,4.4vw,60px)}
+.va-new-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.va-new-card{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:#0b0d0b;display:flex;flex-direction:column;transition:border-color .4s,transform .4s}
+.va-new-card:hover{border-color:rgba(125,255,155,.4);transform:translateY(-6px)}
+.va-new-card.big{grid-column:span 2;grid-row:span 2}
+.va-new-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#000}
+.va-new-card.light .va-new-img{background:radial-gradient(circle at 50% 60%,#26302a,#0b0d0b 70%)}
+.va-new-card.big{min-height:560px}
+.va-new-card:nth-child(4){grid-column:span 2;flex-direction:row}
+.va-new-card:nth-child(4) .va-new-img{flex:1;aspect-ratio:auto;min-height:260px}
+.va-new-card:nth-child(4) .va-new-body{flex:1;justify-content:center}
+.va-new-card.big .va-new-img{position:absolute;inset:0;aspect-ratio:auto}
+.va-new-card.big .va-new-img img{object-position:62% 40%}
+.va-new-card.big .va-new-body{position:relative;margin-top:auto;padding:120px 34px 32px;background:linear-gradient(0deg,rgba(5,6,5,.96) 0%,rgba(5,6,5,.75) 55%,transparent 100%)}
+.va-new-card.big .va-new-body p{max-width:520px;font-size:15px}
+.va-new-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.va-new-card.light .va-new-img img{object-fit:contain;padding:22px}
+.va-new-card:hover .va-new-img img{transform:scale(1.05)}
+.va-new-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px}
+.va-new-series{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:${GREEN};font-weight:700}
+.va-new-body h3{font-size:22px;font-weight:700;letter-spacing:-.02em}
+.va-new-card.big .va-new-body h3{font-size:34px}
+.va-new-body p{margin:0;color:rgba(255,255,255,.6);font-size:14px;line-height:1.6}
+.va-new-facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.va-new-facts span{font-size:12px;padding:5px 10px;border-radius:100px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.85)}
+.va-new-status{margin-top:6px;font-size:12px;font-weight:700;color:${ORANGE}}
+
+/* PUDU gross */
+.va-pudu-h2{font-size:clamp(44px,7vw,104px)!important}
+.va-pudu-count{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:10px 20px;border-radius:100px;border:1px solid rgba(79,216,255,.3);background:rgba(79,216,255,.08);color:rgba(255,255,255,.8);font-size:14px}
+.va-pudu-count b{color:${CYAN};font-size:18px}
+.va-pudu-count i{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.4)}
+.va-trio{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:2%;z-index:2;pointer-events:none;padding-bottom:6%}
+.va-trio-img{object-fit:contain;filter:drop-shadow(0 40px 50px rgba(0,0,0,.7)) drop-shadow(0 0 50px rgba(79,216,255,.18))}
+.va-trio-img.mid{height:86%}
+.va-trio-img.side{height:58%}
+.va-btn-cyan{background:${CYAN};color:#021018;box-shadow:0 0 30px rgba(79,216,255,.35)}
+.va-btn-cyan:hover{box-shadow:0 0 50px rgba(79,216,255,.6)}
+.va-cats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:54px}
+.va-cat{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 12px 16px;border-radius:22px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);color:#fff;cursor:pointer;font-family:inherit;overflow:hidden;transition:border-color .3s}
+.va-cat:hover{border-color:rgba(79,216,255,.35)}
+.va-cat.on{border-color:rgba(79,216,255,.7)}
+.va-cat-glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,rgba(79,216,255,.28),rgba(79,216,255,.05) 70%)}
+.va-cat-img{position:relative;height:110px;display:flex;align-items:center}
+.va-cat-img img{max-height:100%;max-width:150px;object-fit:contain;transition:transform .5s}
+.va-cat:hover .va-cat-img img,.va-cat.on .va-cat-img img{transform:scale(1.08)}
+.va-cat-label{position:relative;font-weight:700;font-size:15px;text-align:center;line-height:1.25}
+.va-cat-sub{position:relative;font-size:12px;color:${CYAN}}
+.va-range-head{text-align:center;margin-bottom:40px}
+.va-range-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:${CYAN};font-weight:700}
+.va-range-head .va-range-claim{margin:10px 0 0!important}
+
+/* ABLAUF */
+.va-ablauf{background:#050605;padding:110px 0 40px}
+.va-ablauf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.va-ablauf-item{position:relative;padding:30px 28px;border-radius:22px;background:linear-gradient(160deg,#111611,#080a08);border:1px solid rgba(255,255,255,.08)}
+.va-ablauf-step{position:absolute;top:22px;right:26px;font-family:var(--font-heading);font-size:44px;font-weight:700;color:rgba(255,255,255,.07)}
+.va-ablauf-item h3{font-size:20px;font-weight:700;margin:14px 0 6px!important}
+.va-ablauf-item p{margin:0;font-size:14px;line-height:1.6;color:rgba(255,255,255,.55)}
+.va-ambrogio{display:flex;align-items:center;gap:22px;margin-top:18px;padding:18px 26px 18px 18px;border-radius:22px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);color:#fff;text-decoration:none;transition:border-color .3s}
+.va-ambrogio:hover{border-color:rgba(125,255,155,.4)}
+.va-ambrogio img{width:110px;height:80px;object-fit:contain}
+.va-ambrogio div{flex:1}
+.va-ambrogio span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:${GREEN};font-weight:700}
+.va-ambrogio b{display:block;font-family:var(--font-heading);font-size:20px}
+.va-ambrogio p{margin:2px 0 0;font-size:13px;color:rgba(255,255,255,.55)}
+
+@media(max-width:1000px){
+  .va-new-grid{grid-template-columns:1fr 1fr}
+  .va-cats{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:700px){
+  .va-new-grid{grid-template-columns:1fr}
+  .va-new-card.big{grid-column:auto;grid-row:auto}
+  .va-new-card.big{min-height:460px}
+  .va-new-card:nth-child(4){grid-column:auto;flex-direction:column}
+  .va-cats{grid-template-columns:1fr 1fr}
+  .va-cat-img{height:80px}
+  .va-ablauf-grid{grid-template-columns:1fr}
+  .va-pm{min-height:80svh}
+  .va-trio-img.side{height:44%}
+  .va-trio-img.mid{height:70%}
+  .va-ambrogio img{width:70px}
 }
 `

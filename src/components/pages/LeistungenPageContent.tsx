@@ -3,6 +3,7 @@ import AnimatedSection from '@/components/ui/AnimatedSection'
 import BrandSalespersonSection from '@/components/ui/BrandSalespersonSection'
 import { readClient as client } from '@/lib/sanity'
 import { salespersonPhotoUrl } from '@/lib/serverImages'
+import { withCenterPhone } from '@/lib/queries'
 import {
   Truck, Wrench, ShieldCheck, Clock,
   Leaf, Award, Settings, Users,
@@ -62,7 +63,7 @@ const LEISTUNGEN: Record<string, ServiceItem[]> = {
     {
       icon: Zap, title: 'Elektro & Roboter',
       desc: 'Modernste Akku- und Elektrogeräte sowie autonome Roboter für den Profi.',
-      bullets: ['Mähroboter (Ambrogio, Segway)', 'Akkusägen und -freischneider', 'Reinigungsgeräte (Nilfisk)', 'Pudu Serviceroboter'],
+      bullets: ['Mähroboter (Ambrogio, Segway Navimow)', 'Akkusägen und -freischneider', 'Reinigungsgeräte (Nilfisk)', 'Pudu Serviceroboter'],
     },
     {
       icon: Wrench, title: 'Reparatur & Service',
@@ -90,11 +91,11 @@ const CENTER_META: Record<string, { name: string; color: string; slug: string }>
 
 const CENTER_CONTACT_EMAIL: Record<string, string> = {
   motorgeraetecenter: 'raphael.maurer@ernst-moser.ch',
-  kommunalcenter: 'michael.peter@ernst-moser.ch',
+  kommunalcenter: 'adrian.moser@ernst-moser.ch',
   nutzfahrzeugcenter: 'roland.burkhalter@ernst-moser.ch',
 }
 
-interface LeistungSp { firstName: string; lastName: string; title?: string; phone?: string; email?: string; photo?: { _type: 'image'; asset: { _ref: string } }; photoFromAdmin?: boolean }
+interface LeistungSp { _id?: string; firstName: string; lastName: string; title?: string; phone?: string; email?: string; photo?: { _type: 'image'; asset: { _ref: string } }; photoFromAdmin?: boolean }
 
 export default async function LeistungenPageContent({ centerSlug }: { centerSlug: string }) {
   const meta = CENTER_META[centerSlug] ?? CENTER_META.nutzfahrzeugcenter
@@ -104,10 +105,15 @@ export default async function LeistungenPageContent({ centerSlug }: { centerSlug
   const contactEmail = CENTER_CONTACT_EMAIL[centerSlug]
   const sp: LeistungSp | null = contactEmail
     ? await client.fetch(
-        `*[_type == "salesperson" && email == $email][0]{ firstName, lastName, title, phone, email, photo, photoFromAdmin }`,
+        `*[_type == "salesperson" && email == $email][0]{ _id, firstName, lastName, title, phone, email, photo, photoFromAdmin }`,
         { email: contactEmail },
       )
     : null
+  // Kommunalcenter: bisherige Telefonnummer bleibt (siehe CENTER_PRIMARY_CONTACT)
+  if (sp && centerSlug === 'kommunalcenter') {
+    const fixed = withCenterPhone(sp as LeistungSp & { _id?: string }, 'center-kommunal')
+    if (fixed) Object.assign(sp, fixed)
+  }
   const spPhotoUrl =
     salespersonPhotoUrl(sp)
 

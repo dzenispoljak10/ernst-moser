@@ -65,7 +65,7 @@ const rules: Rule[] = [
   },
   {
     keywords: ['kommunal', 'municipal', 'kommunalcenter', 'michael', 'peter', 'kehrmaschine', 'kommunalfahrzeug'],
-    answer: 'Unser Kommunalcenter bietet kommunale Maschinen und Fahrzeuge:\n🔴 Marken: Kubota, Reform, Zaugg, Greentec, Baoli, Alkè u.v.m.\nIhr Ansprechpartner: Michael Peter',
+    answer: 'Unser Kommunalcenter bietet kommunale Maschinen und Fahrzeuge:\n🔴 Marken: Kubota, Reform, Zaugg, Greentec, Baoli, Alkè u.v.m.\nIhr Ansprechpartner: Adrian Moser',
     links: [{ label: 'Zum Kommunalcenter', href: '/kommunalcenter' }],
     chips: ['Kubota', 'Baoli', 'Mieten'],
   },
@@ -107,7 +107,7 @@ const rules: Rule[] = [
   },
   {
     keywords: ['motorgerät', 'motorgeraet', 'garten', 'mäher', 'maher', 'motorgerätecenter', 'motorgeraetecenter', 'gartenpflege', 'rasenmaher', 'rasenmäher'],
-    answer: 'Unser Motorgerätecenter ist Ihr Spezialist für Gartengeräte und Robotertechnik:\n🟢 Marken: Makita, Stihl, Nilfisk, Ambrogio, Segway, Pudu Robotics u.v.m.\nIhr Ansprechpartner: Adrian Moser',
+    answer: 'Unser Motorgerätecenter ist Ihr Spezialist für Gartengeräte und Robotertechnik:\n🟢 Marken: Makita, Stihl, Nilfisk, Ambrogio, Segway Navimow, Pudu Robotics u.v.m.\nIhr Ansprechpartner: Adrian Moser',
     links: [{ label: 'Zum Motorgerätecenter', href: '/motorgeraetecenter' }],
     chips: ['Makita', 'Stihl', 'Roboter'],
   },
@@ -195,7 +195,7 @@ const rules: Rule[] = [
   },
   {
     keywords: ['team', 'mitarbeiter', 'ansprechpartner', 'mitarbeitende', 'kontaktperson'],
-    answer: 'Unser erfahrenes Team steht Ihnen gerne zur Verfügung:\n👤 Adrian Moser – Geschäftsführer\n👤 Roland Burkhalter – Nutzfahrzeuge\n👤 Michael Peter – Kommunal & Leichtnutzfahrzeuge\n👤 Raphael Maurer – Robotertechnik & Motorgeräte',
+    answer: 'Unser erfahrenes Team steht Ihnen gerne zur Verfügung:\n👤 Adrian Moser – Geschäftsführer, Leitung Verkauf & Kommunal\n👤 Roland Burkhalter – Nutzfahrzeuge\n👤 Michael Peter – Leichtnutzfahrzeuge\n👤 Raphael Maurer – Robotertechnik & Motorgeräte',
     links: [{ label: 'Unser Team', href: '/unternehmen#team' }],
     chips: ['Kontakt', 'Über uns', 'Karriere'],
   },

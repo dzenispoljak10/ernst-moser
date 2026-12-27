@@ -424,13 +424,13 @@ a { color: inherit; }
 .center-hero-desc { font-size: 17px; color: rgba(255,255,255,0.6); max-width: 540px; line-height: 1.6; }
 
 .brands-section { background: var(--c-bg); }
-.brands-grid-center { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.brands-grid-center { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
 .brand-card-item { display: flex; flex-direction: column; align-items: center; padding: 28px 20px; border: 1px solid var(--c-border); border-radius: var(--radius-lg); text-decoration: none; background: #fff; transition: box-shadow var(--tr), transform var(--tr), border-color var(--tr); text-align: center; gap: 12px; position: relative; overflow: hidden; }
 .brand-card-item::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; transform: scaleX(0); transition: transform var(--tr); }
 .brand-card-item:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); border-color: transparent; }
 .brand-card-item:hover::after { transform: scaleX(1); }
-.brand-logo-wrap { height: 64px; display: flex; align-items: center; justify-content: center; }
-.brand-logo-img { max-height: 52px; width: auto; max-width: 140px; object-fit: contain; }
+.brand-logo-wrap { height: 96px; width: 100%; display: flex; align-items: center; justify-content: center; }
+.brand-logo-img { max-height: 84px; width: auto; max-width: 190px; height: auto; object-fit: contain; }
 .brand-item-name { font-family: var(--font-heading, Arial, sans-serif); font-size: 15px; font-weight: 600; color: var(--c-text); }
 .brand-item-desc { font-size: 12px; color: var(--c-text-muted); line-height: 1.5; }
 .brand-item-arrow { display: flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; opacity: 0; transform: translateY(4px); transition: opacity var(--tr), transform var(--tr); }
@@ -2254,8 +2254,8 @@ a { color: inherit; }
 .hp-brand-chip {
   display: flex; align-items: center; justify-content: center;
   padding: 14px 22px; background: var(--c-bg-2); border: 1px solid var(--c-border);
-  border-radius: 10px; text-decoration: none; min-width: 110px; min-height: 68px;
-  filter: grayscale(100%); opacity: 0.6;
+  border-radius: 12px; text-decoration: none; min-width: 150px; min-height: 92px;
+  filter: grayscale(100%); opacity: 0.75;
   transition: box-shadow var(--tr), transform var(--tr), filter var(--tr), opacity var(--tr), border-color var(--tr), background var(--tr);
 }
 .hp-brand-chip:hover {
@@ -2263,7 +2263,7 @@ a { color: inherit; }
   filter: grayscale(0%); opacity: 1;
   border-color: rgba(0,0,0,0.1); background: #fff;
 }
-.hp-brand-chip img { max-height: 38px; width: auto; object-fit: contain; }
+.hp-brand-chip img { max-height: 56px !important; max-width: 150px; width: auto; object-fit: contain; }
 .hp-brand-chip-name { font-size: 13px; font-weight: 600; color: var(--c-text-2); }
 
 /* ── 10: KONTAKT SECTION ────────────────────────────────────── */
@@ -4086,6 +4086,13 @@ a { color: inherit; }
 }
 
 /* ═══ Pudu Filter-Leiste (Kategorie-Chips) ═══ */
+.pudu-group { margin-top: 44px; }
+.pudu-group:first-of-type { margin-top: 8px; }
+.pudu-group-head { margin-bottom: 18px; }
+.pudu-group-title { display: flex; align-items: center; gap: 12px; font-family: var(--font-heading); font-size: clamp(20px, 2.2vw, 26px); font-weight: 700; color: var(--c-text); letter-spacing: -0.01em; }
+.pudu-group-bar { width: 6px; height: 26px; border-radius: 3px; flex-shrink: 0; }
+.pudu-group-count { font-size: 14px; font-weight: 700; }
+.pudu-group-sub { margin: 4px 0 0 18px; font-size: 14px; color: var(--c-text-muted); }
 .pudu-filter-bar {
   display: flex;
   flex-wrap: wrap;

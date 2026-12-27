@@ -4,7 +4,7 @@
  *   Alkè · Kubota (nur Aufsitzmäher) · Ligier Professional ·
  *   TIMAN · Matev · Ecotech · Envitec · Reform · Baoli · Mulchy · Springer
  *
- * Anfragen für ALLE Kommunalcenter-Marken → Michael Peter.
+ * Anfragen für ALLE Kommunalcenter-Marken → Adrian Moser (seit Dez. 2026).
  */
 
 import { Truck, Gauge, Zap, Package, Settings, Snowflake, Sparkles, Recycle, Wind, Hammer, Wrench, Mountain, Leaf, Droplets } from 'lucide-react'
@@ -23,6 +23,8 @@ export interface KommunalProduct {
   prospektUrl?: string
   /** Optionale Kategorie für gruppierte Darstellung (z. B. Reform) */
   category?: string
+  /** Zusätzliche Kategorien, in denen das Produkt ebenfalls erscheint (z. B. Pudu KettyBot Pro) */
+  alsoIn?: string[]
 }
 
 export interface KommunalBrand {
@@ -414,7 +416,7 @@ const EXTRA_PRODUCT_URLS: Record<string, { url: string; label: string; prospekt?
 
 const EXTRA_BRAND_HOMEPAGES: Array<{ slug: string; homepage: string; label: string; brandName: string; email?: string }> = [
   { slug: 'stema', homepage: 'https://www.stema.ch/', label: 'Bei Stema ansehen', brandName: 'Stema', email: 'raphael.maurer@ernst-moser.ch' },
-  { slug: 'zaugg', homepage: 'https://www.zaugg.swiss/', label: 'Bei Zaugg ansehen', brandName: 'Zaugg', email: 'michael.peter@ernst-moser.ch' },
+  { slug: 'zaugg', homepage: 'https://www.zaugg.swiss/', label: 'Bei Zaugg ansehen', brandName: 'Zaugg', email: 'adrian.moser@ernst-moser.ch' },
 ]
 
 function findExtraBrandFallback(productSlug: string) {
@@ -447,7 +449,7 @@ export function getKommunalProspektUrl(productSlug: string): string | null {
   )
 }
 
-const KOMMUNAL_CONTACT_EMAIL = 'michael.peter@ernst-moser.ch'
+const KOMMUNAL_CONTACT_EMAIL = 'adrian.moser@ernst-moser.ch'
 
 export function getKommunalAnfrageMailto(
   productSlug: string,

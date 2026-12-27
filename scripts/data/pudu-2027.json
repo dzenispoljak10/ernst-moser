@@ -1,0 +1,946 @@
+{
+ "pudu-et1": {
+  "name": "ET1",
+  "desc": "Der PUDU ET1 ist ein kompakter KI-Scheuersaugroboter, der kehrt, scheuert, saugt und Staub wischt und dabei bis zu 720 m²/h reinigt. Dank 50 cm Mindestdurchfahrtsbreite und 60 cm Höhe erreicht er auch enge Bereiche, sein Walzenmopp reinigt sich während des Scheuerns laufend selbst.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "4-in-1: Kehren, Scheuern, Saugen, Staubwischen"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "300–720 m²/h"
+   },
+   {
+    "label": "Reinigungsbreite",
+    "value": "Scheuern/Staubwischen 30 cm; Kehren/Saugen 39 cm"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "500 × 380 × 580 mm"
+   },
+   {
+    "label": "Gewicht",
+    "value": "ca. 45 kg"
+   },
+   {
+    "label": "Fahrgeschwindigkeit",
+    "value": "max. 1,0 m/s"
+   },
+   {
+    "label": "Wassertanks",
+    "value": "Frischwasser 8 L / Abwasser 7,2 L"
+   },
+   {
+    "label": "Staubbehälter",
+    "value": "2,5 L"
+   },
+   {
+    "label": "Min. Durchfahrt",
+    "value": "50 cm breit / 60 cm hoch"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "2,5–4 h"
+   },
+   {
+    "label": "Akku",
+    "value": "35 Ah"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "ca. 3 h"
+   },
+   {
+    "label": "Weitere Merkmale",
+    "value": "Echtzeit-Selbstreinigung des Walzenmopps; 8-in-1-Selbstreinigungsstation; 21,5-Zoll-Werbedisplay; automatische Kartierung"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/et1"
+ },
+ "pudu-cc1-pro-disc": {
+  "name": "CC1 Pro Disc",
+  "desc": "Der PUDU CC1 Pro Disc ist ein KI-Scheuersaugroboter mit Doppel-Tellerbürsten und 25 kg Anpressdruck zum Scheuern und Polieren. Er reinigt 700–1000 m²/h vollflächig bzw. bis 3000 m²/h im Spot-Modus und lässt sich mit optionaler Workstation automatisch laden, befüllen und entleeren.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "Scheuern, Polieren (Doppel-Tellerbürsten, 25 kg Anpressdruck)"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "700–1000 m²/h (vollflächig) / 1500–3000 m²/h (Spot-Reinigung)"
+   },
+   {
+    "label": "Reinigungsbreite",
+    "value": "380 mm"
+   },
+   {
+    "label": "Akku",
+    "value": "69 Ah"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "ca. 4,5 h"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "Scheuern max. 5,3 h (Standardmodus über 3,8 h)"
+   },
+   {
+    "label": "Gewicht",
+    "value": "80 kg"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "629 × 552 × 695 mm"
+   },
+   {
+    "label": "Display",
+    "value": "10,1-Zoll-LCD"
+   },
+   {
+    "label": "Navigation",
+    "value": "LiDAR- und 3D-VSLAM-Fusionslokalisierung"
+   },
+   {
+    "label": "Fahrgeschwindigkeit",
+    "value": "0,2–1,2 m/s"
+   },
+   {
+    "label": "Min. Durchfahrt",
+    "value": "68 cm"
+   },
+   {
+    "label": "Tanks",
+    "value": "Frischwasser 15 L / Schmutzwasser 15 L"
+   },
+   {
+    "label": "Kommunikation",
+    "value": "4G, WLAN, Bluetooth, LoRa (optional)"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "Automatisches Laden und Befüllen/Entleeren mit optionaler Workstation"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/cc1-pro-disc"
+ },
+ "pudu-cc1-pro": {
+  "name": "CC1 Pro",
+  "desc": "Der PUDU CC1 Pro ist ein 4-in-1-Reinigungsroboter mit KI, der kehrt, scheuert, Teppiche saugt und Staub wischt. Eine KI-Kamera an der Rückseite prüft das Reinigungsergebnis in Echtzeit und löst bei verbliebenen Flecken eine Nachreinigung aus.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "4-in-1: Kehren, Staubsaugen (Teppich), Staubwischen, Scheuern"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "700–1000 m²/h (vollständig) / 1500–3000 m²/h (Spot Cleaning)"
+   },
+   {
+    "label": "Abdeckung",
+    "value": "5000–8000 m² pro Einsatz (laut Seite)"
+   },
+   {
+    "label": "Reinigungsbreite",
+    "value": "500 mm (mit Seitenbürste)"
+   },
+   {
+    "label": "Akku",
+    "value": "50 Ah LiFePO4"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "ca. 3 h"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "Scheuern 5 h; Kehren & Saugen 5 h; Teppich 4 h; leises Wischen 9 h"
+   },
+   {
+    "label": "Gewicht",
+    "value": "75 kg"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "629 × 552 × 695 mm"
+   },
+   {
+    "label": "Navigation",
+    "value": "LiDAR + Visual-Fusion (VSLAM+)"
+   },
+   {
+    "label": "Tanks",
+    "value": "15 L / 15 L"
+   },
+   {
+    "label": "Staubbehälter",
+    "value": "2,5 L (6 L Staubbeutel)"
+   },
+   {
+    "label": "Schutzart",
+    "value": "IPX4"
+   },
+   {
+    "label": "Zertifizierung",
+    "value": "IEC 63327"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/cc1-pro"
+ },
+ "pudu-bg1-pro": {
+  "name": "BG1 Pro",
+  "desc": "Der PUDU BG1 Pro ist ein KI-Grossflächen-Scheuersaugroboter, der in einem Durchgang kehrt und scheuert und mit ausfahrbarem Seitenschrubbdeck auch Kanten reinigt. Er schafft flächendeckend bis 2000 m²/h und arbeitet bis 7,5 Stunden pro Akkuladung.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "Kehren, Scheuern, Staubwischen (optional), Kantenscheuern, Dosierung von zwei Reinigungsmitteln"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "flächendeckend max. 2000 m²/h; punktuell max. 6000 m²/h"
+   },
+   {
+    "label": "Reinigungsbreite",
+    "value": "550 mm / 708 mm (mit Seitenbesen)"
+   },
+   {
+    "label": "Akku",
+    "value": "90 Ah (48 V)"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "Kehren und Scheuern max. 7,5 h"
+   },
+   {
+    "label": "Gewicht",
+    "value": "ca. 344 kg"
+   },
+   {
+    "label": "Navigation",
+    "value": "3D-LiDAR + 3D-VSLAM"
+   },
+   {
+    "label": "Fahrgeschwindigkeit",
+    "value": "0,2–1,2 m/s"
+   },
+   {
+    "label": "Tanks",
+    "value": "Frischwasser 75 L / Schmutzwasser 60 L"
+   },
+   {
+    "label": "Min. Durchfahrt",
+    "value": "85 cm"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/pudu-bg1-series"
+ },
+ "pudu-bg1": {
+  "name": "BG1",
+  "desc": "Der PUDU BG1 ist ein KI-Grossflächen-Scheuersaugroboter für Kehren und Scheuern in einem Durchgang, mit bis zu 2000 m²/h Flächenleistung und 75-Liter-Frischwassertank.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "wie BG1 Pro"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "flächendeckend max. 2000 m²/h; punktuell max. 6000 m²/h"
+   },
+   {
+    "label": "Akku",
+    "value": "90 Ah (48 V)"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "max. 7,5 h"
+   },
+   {
+    "label": "Tanks",
+    "value": "75 L / 60 L"
+   },
+   {
+    "label": "Gewicht",
+    "value": "ca. 344 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/pudu-bg1-series"
+ },
+ "pudu-mt1-max": {
+  "name": "MT1 Max",
+  "desc": "Der PUDU MT1 Max ist ein KI-Kehrroboter mit 3D-Wahrnehmung für grosse Flächen bis 2200 m²/h (Spot bis 7000 m²/h) und einem 35-Liter-Abfallbehälter.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "Kehren"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "Fläche max. 2200 m²/h; Spot max. 7000 m²/h"
+   },
+   {
+    "label": "Reinigungsbreite",
+    "value": "70 cm"
+   },
+   {
+    "label": "Akku",
+    "value": "60 Ah"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "5–10 h (Standard 8 h)"
+   },
+   {
+    "label": "Abfallbehälter",
+    "value": "35 L"
+   },
+   {
+    "label": "Navigation",
+    "value": "VSLAM + Marker + 3D-LiDAR-SLAM"
+   },
+   {
+    "label": "Gewicht",
+    "value": "85 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/mt1-max"
+ },
+ "pudu-mt1-vac": {
+  "name": "MT1 Vac",
+  "desc": "Der PUDU MT1 Vac ist ein KI-Kehr- und Saugroboter mit Staubwischfunktion, H11-Filtration (optional H13) und bis zu 1400 m²/h Reinigungsleistung.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "Kehren, Saugen, Staubwischen"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "max. 1400 m²/h"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "3–6,5 h"
+   },
+   {
+    "label": "Filter",
+    "value": "H11 (optional H13)"
+   },
+   {
+    "label": "Kehrbreite",
+    "value": "70 cm"
+   },
+   {
+    "label": "Saugbreite",
+    "value": "55 cm"
+   },
+   {
+    "label": "Navigation",
+    "value": "VSLAM + Marker + LiDAR-SLAM"
+   },
+   {
+    "label": "Gewicht",
+    "value": "75 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/mt1-vac"
+ },
+ "pudu-mt1": {
+  "name": "MT1",
+  "desc": "Der PUDU MT1 ist ein KI-Kehrroboter mit Abfallerkennung, der bis zu 1800 m²/h reinigt und einen 35-Liter-Abfallbehälter besitzt.",
+  "specs": [
+   {
+    "label": "Funktionen",
+    "value": "Kehren"
+   },
+   {
+    "label": "Reinigungsleistung",
+    "value": "max. 1800 m²/h (Standard), max. 6000 m²/h (Punktreinigung)"
+   },
+   {
+    "label": "Abfallbehälter",
+    "value": "35 L"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "4–8 h"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "< 3 h"
+   },
+   {
+    "label": "Navigation",
+    "value": "VSLAM + Markierung + LiDAR-SLAM"
+   },
+   {
+    "label": "Gewicht",
+    "value": "65 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/mt1"
+ },
+ "pudu-sh1": {
+  "name": "SH1",
+  "desc": "Der PUDU SH1 ist ein handgeführter, intelligenter Scheuersauger mit Touchscreen und messbarer Reinigung; er schafft 1100–1600 m²/h bei 44 cm Arbeitsbreite.",
+  "specs": [
+   {
+    "label": "Reinigungsleistung",
+    "value": "1100–1600 m²/h"
+   },
+   {
+    "label": "Arbeitsbreite",
+    "value": "44 cm"
+   },
+   {
+    "label": "Tanks",
+    "value": "4 L / 4 L"
+   },
+   {
+    "label": "Akku",
+    "value": "18 Ah"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "Standard 70 min, ECO 100 min"
+   },
+   {
+    "label": "Gewicht",
+    "value": "17 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/sh"
+ },
+ "pudu-flashbot": {
+  "name": "FlashBot Max",
+  "desc": "Der FlashBot Max ist Pudus Lieferroboter für Gebäude: Er unterstützt die Aufzugssteuerung, liefert dank VSLAM+ auch halb im Freien und bietet 2–4 einstellbare Fächer mit 10 kg Nutzlast pro Ebene sowie 9 Stunden Laufzeit.",
+  "specs": [
+   {
+    "label": "Abmessungen",
+    "value": "538 × 534 × 1052 mm"
+   },
+   {
+    "label": "Gewicht",
+    "value": "60 kg"
+   },
+   {
+    "label": "Nutzlast",
+    "value": "10 kg pro Ebene"
+   },
+   {
+    "label": "Fächer",
+    "value": "2–4 Fächer (einstellbar)"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "9 h"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "4 h"
+   },
+   {
+    "label": "Navigation",
+    "value": "VSLAM + LiDAR-SLAM"
+   },
+   {
+    "label": "Fahrgeschwindigkeit",
+    "value": "0,5–1,2 m/s"
+   },
+   {
+    "label": "Weitere Merkmale",
+    "value": "Halb-Outdoor-Lieferung; Aufzugssteuerung (Cloud/Hardware); KI-Sprachsteuerung; IoT-Integration"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/flashbot-new"
+ },
+ "pudu-bellabot-pro": {
+  "name": "BellaBot Pro",
+  "desc": "Der BellaBot Pro ist Pudus Premium-Liefer- und Werberoboter mit KI-Sprachsteuerung, bis 40 kg Nutzlast und einem 18,5-Zoll-Display für individuelle Werbung.",
+  "specs": [
+   {
+    "label": "Nutzlast",
+    "value": "40 kg (10 kg/Tablett)"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "11 h (ohne Last)"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "4,5 h"
+   },
+   {
+    "label": "Display",
+    "value": "10,1\" + 18,5\" LCD"
+   },
+   {
+    "label": "Navigation",
+    "value": "VSLAM + Markierung + LiDAR-SLAM"
+   },
+   {
+    "label": "Min. Durchfahrtsbreite",
+    "value": "65 cm"
+   },
+   {
+    "label": "Gewicht",
+    "value": "55 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/bellabotpro"
+ },
+ "pudu-kettybot-pro": {
+  "name": "KettyBot Pro",
+  "desc": "Der KettyBot Pro verbindet Lieferung und Werbung: Mit 18,5-Zoll-Werbedisplay, mehreren Liefermodi und intelligenter Tabletterkennung kommt er schon durch 52 cm schmale Durchgänge.",
+  "specs": [
+   {
+    "label": "Werbedisplay",
+    "value": "18,5\""
+   },
+   {
+    "label": "Tragfähigkeit",
+    "value": "10 kg pro Etage"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "9 h (Leerlauf)"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "3,5 h"
+   },
+   {
+    "label": "Min. Durchgangsbreite",
+    "value": "≥ 52 cm"
+   },
+   {
+    "label": "Gewicht",
+    "value": "38 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/kettybot_pro"
+ },
+ "pudu-pudubot2": {
+  "name": "PuduBot 2",
+  "desc": "Der PuduBot 2 ist ein universeller Lieferroboter mit markerloser Inbetriebnahme, 3 bis 7 Tabletts und bis 40 kg Traglast.",
+  "specs": [
+   {
+    "label": "Tabletts",
+    "value": "Standard 3 / maximal 7"
+   },
+   {
+    "label": "Max. Traglast",
+    "value": "40 kg"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "12 h (ohne Last) / 15 h (volle Last)"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "4 h"
+   },
+   {
+    "label": "Min. Pfadbreite",
+    "value": "80 cm"
+   },
+   {
+    "label": "Gewicht",
+    "value": "39 kg"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/pudubot2"
+ },
+ "pudu-mp2000": {
+  "name": "MP2000",
+  "desc": "Der PUDU MP2000 ist ein KI-gesteuerter Palettenroboter mit bis zu 2000 kg Traglast und 200 mm Hubhöhe. Er navigiert per 3D-LiDAR und VSLAM und arbeitet bis 12 Stunden (unbeladen) pro Ladung.",
+  "specs": [
+   {
+    "label": "Varianten",
+    "value": "MP2000 Standard (MPID01-M, Gabelaussenbreite 620 mm) / MP2000 Narrow Fork (MPID01-N, 550 mm)"
+   },
+   {
+    "label": "Max. Traglast",
+    "value": "2000 kg"
+   },
+   {
+    "label": "Max. Hubhöhe",
+    "value": "200 ± 5 mm"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "1585 × 910 × 1870 mm"
+   },
+   {
+    "label": "Navigation",
+    "value": "3D-LiDAR-SLAM, VSLAM"
+   },
+   {
+    "label": "Steigfähigkeit",
+    "value": "3° beladen / 8° unbeladen"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "12 h unbeladen / 6 h voll beladen"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "ca. 2 h (200–240 V)"
+   },
+   {
+    "label": "Weitere Merkmale",
+    "value": "Plug-and-Play; Flottenorchestrierung; Gabeleinfahrt innerhalb 20 Sekunden"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/mp2000"
+ },
+ "pudu-t600": {
+  "name": "T600",
+  "desc": "Der PUDU T600 ist ein Industrie-Lieferroboter für bis 600 kg Last mit VSLAM- und LiDAR-Navigation, 12 Stunden Laufzeit und Unterstützung des VDA5050-Protokolls.",
+  "specs": [
+   {
+    "label": "Max. Last",
+    "value": "600 kg"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "960 × 500 × 1350 mm"
+   },
+   {
+    "label": "Gewicht",
+    "value": "112 kg"
+   },
+   {
+    "label": "Akku",
+    "value": "30 Ah"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "2 h (0→90 %)"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "12 h (ohne Last)"
+   },
+   {
+    "label": "Navigation",
+    "value": "VSLAM + LiDAR-SLAM"
+   },
+   {
+    "label": "Min. Durchfahrt",
+    "value": "70 cm"
+   },
+   {
+    "label": "Hubhöhe",
+    "value": "60 mm"
+   },
+   {
+    "label": "Weitere Merkmale",
+    "value": "VDA5050-Protokoll; Regalgruppen-Erkennung; On-Premises-Bereitstellung"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/pudut600"
+ },
+ "pudu-t600-underride": {
+  "name": "T600 Underride",
+  "desc": "Der PUDU T600 Underride ist eine flache, nur 255 mm hohe Unterfahr-Lieferplattform mit 60 mm Hubhöhe und bis 600 kg Traglast. Laufzeit bis 12 Stunden, Laden auf 90 % in 2 Stunden.",
+  "specs": [
+   {
+    "label": "Max. Last",
+    "value": "600 kg"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "845 × 500 × 255 mm"
+   },
+   {
+    "label": "Gewicht",
+    "value": "94 kg"
+   },
+   {
+    "label": "Akku",
+    "value": "30 Ah"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "2 h (0→90 %)"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "12 h (ohne Last)"
+   },
+   {
+    "label": "Navigation",
+    "value": "nur LiDAR-SLAM"
+   },
+   {
+    "label": "Min. Durchfahrt",
+    "value": "65 cm"
+   },
+   {
+    "label": "Hubhöhe",
+    "value": "60 mm"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/pudut600"
+ },
+ "pudu-t300": {
+  "name": "T300",
+  "desc": "Der PUDU T300 ist ein Industrie-Lieferroboter für bis 300 kg Last, der schon durch 60 cm schmale Gänge fährt. Er entspricht der Norm ISO 3691-4 und läuft bis 12 Stunden (ohne Last).",
+  "specs": [
+   {
+    "label": "Varianten",
+    "value": "T300 Standard (WTID01, 65 kg) / T300 Hebeversion (WTIDL1, 81 kg, Hubhöhe 60 mm)"
+   },
+   {
+    "label": "Max. Traglast",
+    "value": "300 kg"
+   },
+   {
+    "label": "Min. Durchfahrt",
+    "value": "≥ 60 cm"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "12 h (ohne Last) / 8 h (voll beladen)"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "2 h (0→90 %)"
+   },
+   {
+    "label": "Navigation",
+    "value": "VSLAM + LiDAR-SLAM"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "835 × 500 × 1350 mm"
+   },
+   {
+    "label": "Norm",
+    "value": "ISO 3691-4"
+   }
+  ],
+  "new": false,
+  "url": "https://www.pudurobotics.com/de/products/pudut300"
+ },
+ "pudu-gt3": {
+  "name": "GT3",
+  "desc": "Der PUDU GT3 ist ein kompakter, autonomer Mähroboter für Gewerbeflächen, der in einem Durchgang mäht und Schnittgut, Laub und leichte Abfälle aufsammelt; im Strassenmodus kehrt er befestigte Flächen. Mit 914 mm Schnittbreite schafft er bis 20'000 m² pro Akkuladung.",
+  "specs": [
+   {
+    "label": "Schnittbreite",
+    "value": "914,4 mm (36 in)"
+   },
+   {
+    "label": "Schnitthöhe",
+    "value": "26–114 mm"
+   },
+   {
+    "label": "Max. Mähgeschwindigkeit",
+    "value": "10 km/h"
+   },
+   {
+    "label": "Akku",
+    "value": "13 kWh"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "4–6 h"
+   },
+   {
+    "label": "Fläche pro Akkuladung",
+    "value": "20'000 m² (2 ha)"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "4 h (3 kW) / optional 2 h (6 kW)"
+   },
+   {
+    "label": "Gewicht",
+    "value": "500 kg"
+   },
+   {
+    "label": "Abmessungen",
+    "value": "1598 × 947 × 1144 mm"
+   },
+   {
+    "label": "Schutzart",
+    "value": "IPX6"
+   },
+   {
+    "label": "Weitere Merkmale",
+    "value": "Mähen + Auffangen in einem Durchgang; Rasen- und Strassenmodus (Kehren mit Seitenbesen, Messer aus); automatische Entleerung; Mehrzonenbetrieb"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/pudu-gt3"
+ },
+ "pudu-gt5": {
+  "name": "GT5",
+  "desc": "Der PUDU GT5 ist ein autonomer gewerblicher Mähroboter mit 1,52 m breitem Rotationsmähwerk und Grasaufnahme, der bis 8000 m²/h mäht. Er entleert seinen Behälter selbstständig und deckt bis 65'000 m² pro Akkuladung ab.",
+  "specs": [
+   {
+    "label": "Schnittbreite",
+    "value": "1,52 m (60 in)"
+   },
+   {
+    "label": "Schnitthöhe",
+    "value": "26–152 mm"
+   },
+   {
+    "label": "Mähleistung",
+    "value": "8000 m²/h"
+   },
+   {
+    "label": "Max. Mähgeschwindigkeit",
+    "value": "11 km/h"
+   },
+   {
+    "label": "Max. Steigung",
+    "value": "20°"
+   },
+   {
+    "label": "Akku",
+    "value": "26 kWh"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "8–10 h"
+   },
+   {
+    "label": "Fläche pro Akkuladung",
+    "value": "65'000 m² (6,5 ha)"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "8 h (3 kW) / optional 4 h (6 kW)"
+   },
+   {
+    "label": "Gewicht",
+    "value": "850 kg"
+   },
+   {
+    "label": "Schutzart",
+    "value": "IPX6"
+   },
+   {
+    "label": "Sensorik",
+    "value": "Rundumsicht-RGB, RGB-D, LiDAR; Randmähen auf 5 cm"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/pudu-gt5"
+ },
+ "pudu-gt7": {
+  "name": "GT7",
+  "desc": "Der PUDU GT7 ist ein autonomer Präzisions-Spindelmäher mit 1575 mm breitem Dreifach-Mähwerk und Schnitthöhen von 8–50 mm, ideal für Sportrasen. Dank RTK-Positionierung (±2,5 cm) mäht er exakte Streifenmuster und deckt bis 70'000 m² pro Akkuladung ab.",
+  "specs": [
+   {
+    "label": "Schnittbreite",
+    "value": "1575 mm (62 in), Dreifach-Spindelmähwerk"
+   },
+   {
+    "label": "Messer pro Spindel",
+    "value": "8 oder 11"
+   },
+   {
+    "label": "Schnitthöhe",
+    "value": "8–50 mm"
+   },
+   {
+    "label": "Mähleistung",
+    "value": "8000 m²/h"
+   },
+   {
+    "label": "Max. Mähgeschwindigkeit",
+    "value": "11 km/h"
+   },
+   {
+    "label": "Max. Steigung",
+    "value": "30°"
+   },
+   {
+    "label": "Antrieb",
+    "value": "Allrad (4WD), rein elektrisch"
+   },
+   {
+    "label": "Akku",
+    "value": "26 kWh"
+   },
+   {
+    "label": "Laufzeit",
+    "value": "8–12 h"
+   },
+   {
+    "label": "Fläche pro Akkuladung",
+    "value": "70'000 m² (7 ha)"
+   },
+   {
+    "label": "Positionierung",
+    "value": "RTK ±2,5 cm + LiDAR + Bildverarbeitung"
+   },
+   {
+    "label": "Ladezeit",
+    "value": "8 h (3 kW) / optional 4 h (6 kW)"
+   },
+   {
+    "label": "Gewicht",
+    "value": "1105 kg"
+   }
+  ],
+  "new": true,
+  "url": "https://www.pudurobotics.com/de/products/pudu-gt7"
+ },
+ "pudu-tomo-s": {
+  "name": "TOMO S-Serie",
+  "desc": "Die PUDU TOMO S-Serie umfasst Mähroboter für Privatgärten von 1500 bis 5000 m², die ihre Rotationsmesser an der Ladestation selbst schärfen. Allradantrieb meistert Steigungen bis 45°, die Navigation mit LiDAR, KI-Kamera und Netzwerk-RTK kommt ohne Begrenzungsdraht aus; Marktstart ist für Frühjahr 2027 angekündigt.",
+  "specs": [
+   {
+    "label": "Versionen",
+    "value": "3 Versionen für Rasenflächen von 1500 m² bis 5000 m²"
+   },
+   {
+    "label": "Verfügbarkeit",
+    "value": "Verkaufsstart erwartet Frühjahr 2027"
+   },
+   {
+    "label": "Messer",
+    "value": "Selbstschärfende Rotationsmesser an der Ladestation"
+   },
+   {
+    "label": "Schneidwerk",
+    "value": "2 × 636 W, bis 6000 U/min, Heckauswurf"
+   },
+   {
+    "label": "Navigation",
+    "value": "360°-LiDAR + Solid-State-LiDAR, KI-Kamera, Netzwerk-RTK (ohne eigene RTK-Basisstation), keine Begrenzungsdrähte"
+   },
+   {
+    "label": "Antrieb",
+    "value": "Allrad, 4 Radnabenmotoren; Steigung bis 45°; Hindernisse bis 6 cm"
+   },
+   {
+    "label": "Akku",
+    "value": "bis 15 Ah; 315 W Schnellladen; 10–90 % in 2 h"
+   }
+  ],
+  "new": true,
+  "url": "https://www.puduhome.com/en-eu"
+ }
+}

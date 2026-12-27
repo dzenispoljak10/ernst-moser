@@ -1,11 +1,7 @@
-import type { Metadata } from 'next'
-import VarianteA from './VarianteA'
+import { permanentRedirect } from 'next/navigation'
 
-export const metadata: Metadata = {
-  title: 'Roboter – Variante A (Entwurf)',
-  robots: { index: false, follow: false },
-}
-
+// Entwurfs-Link (Dez. 2026) – der Kunde hat sich für Variante A entschieden,
+// sie ist jetzt die offizielle Roboter-Seite.
 export default function Page() {
-  return <VarianteA />
+  permanentRedirect('/motorgeraetecenter/roboter')
 }

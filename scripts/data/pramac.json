@@ -1,0 +1,566 @@
+{
+ "pramac-p-inverter": {
+  "name": "Pramac P Inverter-Stromerzeuger",
+  "desc": "Leichte und leise Inverter-Stromerzeuger, die stabilen Strom für empfindliche, elektronisch geregelte Geräte liefern. Benzinbetrieben, Abgasstufe Stage V, von 2100 W (P2200i) bis 13 000 W Maximalleistung (P13000i).",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Inverter-Stromerzeuger"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Max. Leistung",
+    "value": "2100–13 000 W"
+   },
+   {
+    "label": "Dauerleistung",
+    "value": "1900–12 000 W"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V (P13000i: 400/230 V)"
+   },
+   {
+    "label": "Abgasstufe",
+    "value": "Stage V"
+   },
+   {
+    "label": "Start",
+    "value": "Handstart bzw. Elektrostart (+Handstart)"
+   },
+   {
+    "label": "Regelung",
+    "value": "Inverter"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=69",
+  "category": "Professionelle Stromerzeuger"
+ },
+ "pramac-e-serie": {
+  "name": "Pramac E-Serie Stromerzeuger",
+  "desc": "Leistungsstarke, robuste Stromerzeuger mit Hochleistungskomponenten zum Einstiegspreis – einfach zu bedienen und jederzeit schnell einsatzbereit. Erhältlich mit Benzin- (Honda) oder Dieselmotor (Yanmar) von 2,9 bis 8,3 kVA.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Synchron-Stromerzeuger (offener Rahmen)"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin (Honda-Motor) / Diesel (Yanmar-Motor)"
+   },
+   {
+    "label": "Notstromleistung ESP (50 Hz)",
+    "value": "2,9–8,3 kVA"
+   },
+   {
+    "label": "Dauerleistung COP (50 Hz)",
+    "value": "2,5–7,0 kVA"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V, 400/230 V, 230/115 V u. a."
+   },
+   {
+    "label": "Start",
+    "value": "Handstart (einzelne Modelle Elektrostart)"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=66",
+  "category": "Professionelle Stromerzeuger"
+ },
+ "pramac-es-serie": {
+  "name": "Pramac ES-Serie Stromerzeuger",
+  "desc": "Kompakte Benzin-Stromerzeuger mit Grosstank für lange Laufzeiten – für anspruchsvolle Gelegenheitsnutzer ebenso wie für den gewerblichen Dauereinsatz. Mit Honda-Motor, 2,9 bis 8,3 kVA.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Benzin-Stromerzeuger mit Grosstank"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Motor",
+    "value": "Honda"
+   },
+   {
+    "label": "Notstromleistung ESP (50 Hz)",
+    "value": "2,9–8,3 kVA"
+   },
+   {
+    "label": "Dauerleistung COP (50 Hz)",
+    "value": "2,5–7,0 kVA"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V, 400/230 V, 230/115 V"
+   },
+   {
+    "label": "Start",
+    "value": "Handstart"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=67",
+  "category": "Professionelle Stromerzeuger"
+ },
+ "pramac-dx-serie": {
+  "name": "Pramac DX8500 Diesel-Stromerzeuger",
+  "desc": "Dieselbetriebener Stromerzeuger für anspruchsvolle Einsätze, ausgelegt auf Zuverlässigkeit und hohe Leistung. Der DX8500 liefert bis 8500 W (8000 W Dauerleistung) an 400/230 V, mit Elektrostart und Abgasstufe Stage V.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Diesel-Stromerzeuger"
+   },
+   {
+    "label": "Modell",
+    "value": "DX8500"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Diesel"
+   },
+   {
+    "label": "Max. Leistung",
+    "value": "8500 W"
+   },
+   {
+    "label": "Dauerleistung",
+    "value": "8000 W"
+   },
+   {
+    "label": "Spannung",
+    "value": "400/230 V (3/1-phasig)"
+   },
+   {
+    "label": "Abgasstufe",
+    "value": "Stage V"
+   },
+   {
+    "label": "Start",
+    "value": "Elektrisch"
+   },
+   {
+    "label": "Motor",
+    "value": "Pramac (laut Website)"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=4189",
+  "category": "Professionelle Stromerzeuger"
+ },
+ "pramac-px-serie": {
+  "name": "Pramac PX-Serie Stromerzeuger",
+  "desc": "Funktionell, kompakt und effizient: die mobile Stromquelle für anspruchsvolle Heimwerker und Gartenbesitzer. Benzinbetrieben, meist mit elektronischem Spannungsregler (AVR), von 3,0 bis 10,3 kVA.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Benzin-Stromerzeuger mit AVR"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Notstromleistung ESP (50 Hz)",
+    "value": "3,0–10,3 kVA"
+   },
+   {
+    "label": "Dauerleistung COP (50 Hz)",
+    "value": "2,4–9,4 kVA"
+   },
+   {
+    "label": "Spannungsregler",
+    "value": "AVR (meiste Modelle)"
+   },
+   {
+    "label": "Start",
+    "value": "Handstart / Elektrostart"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=72",
+  "category": "Professionelle Stromerzeuger"
+ },
+ "pramac-s-serie": {
+  "name": "Pramac S-Serie Stromerzeuger",
+  "desc": "Premium-Stromerzeuger für professionelle Anwender, komplett überarbeitet und in Europa mit hochwertigen Komponenten gefertigt. Mit Benzin- oder Dieselmotor von 5,3 bis 13,9 kVA, in zahlreichen Ausstattungsvarianten.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Premium-Profi-Stromerzeuger"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin (Honda) / Diesel (Yanmar, Lombardini)"
+   },
+   {
+    "label": "Notstromleistung ESP (50 Hz)",
+    "value": "5,3–13,9 kVA"
+   },
+   {
+    "label": "Dauerleistung COP (50 Hz)",
+    "value": "4,2–11,8 kVA"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V, 400/230 V, 230/115 V"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=74",
+  "category": "Professionelle Stromerzeuger"
+ },
+ "pramac-sp-serie": {
+  "name": "Pramac SP-Serie Stromerzeuger",
+  "desc": "Premium-Synchron-Stromerzeuger für Profis in Schutzart IP54: schieflasttauglich, mit vierfachem Nenn-Anlaufstrom und Personenschutz durch Isolationsüberwachung. Benzin (Honda), 8,8 bis 13,8 kVA.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Premium-Synchron-Stromerzeuger"
+   },
+   {
+    "label": "Modelle",
+    "value": "SP8000 IP54, SP12000 400V IP54"
+   },
+   {
+    "label": "Schutzart",
+    "value": "IP54"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Motor",
+    "value": "Honda"
+   },
+   {
+    "label": "Notstromleistung ESP (50 Hz)",
+    "value": "8,8–13,8 kVA"
+   },
+   {
+    "label": "Dauerleistung COP (50 Hz)",
+    "value": "6,8–11,8 kVA"
+   },
+   {
+    "label": "Spannung",
+    "value": "400/230 V"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=73",
+  "category": "Professionelle Stromerzeuger"
+ },
+ "pramac-wx-serie": {
+  "name": "Pramac WX-Serie Stromerzeuger",
+  "desc": "Der ideale Helfer für den Betrieb von Elektrowerkzeugen im Freien und zur Vorsorge gegen Stromausfälle zu Hause. Benzinbetrieben mit AVR-Spannungsregelung, Abgasstufe Stage V.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Benzin-Stromerzeuger mit AVR"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Max. Leistung (50 Hz)",
+    "value": "2850–6100 W"
+   },
+   {
+    "label": "Dauerleistung (50 Hz)",
+    "value": "2450–5800 W"
+   },
+   {
+    "label": "Abgasstufe",
+    "value": "Stage V"
+   },
+   {
+    "label": "Regelung",
+    "value": "AVR"
+   },
+   {
+    "label": "Start",
+    "value": "Handstart / Elektrostart"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=253",
+  "category": "Stromerzeuger für Hobby und Freizeit"
+ },
+ "pramac-pmd-serie": {
+  "name": "Pramac PMD Diesel-Notstromaggregate",
+  "desc": "Mobile Diesel-Notstromaggregate, die Ihr Haus bei einem Netzausfall schützen: Sie starten automatisch und liefern Strom, bis das Netz zurück ist. Bis 5000 W, mit Elektrostart und AVR.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Mobiles Diesel-Notstromaggregat (schallgedämmt)"
+   },
+   {
+    "label": "Modelle",
+    "value": "PMD 5000S, PMD 6000S, PMD 5050S"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Diesel"
+   },
+   {
+    "label": "Max. Leistung (50 Hz)",
+    "value": "4000–5000 W"
+   },
+   {
+    "label": "Dauerleistung (50 Hz)",
+    "value": "3600–4500 W"
+   },
+   {
+    "label": "Regelung",
+    "value": "AVR"
+   },
+   {
+    "label": "Start",
+    "value": "Elektrisch"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=254",
+  "category": "Stromerzeuger für Hobby und Freizeit"
+ },
+ "pramac-pmi-inverter": {
+  "name": "Pramac PMi Inverter-Stromerzeuger",
+  "desc": "Leise und leichte Inverter-Stromerzeuger mit stabilem Strom für draussen – im Garten, beim Camping und in der Freizeit. Von 950 W (PMi 1000) bis 6500 W (PMi 6500), Abgasstufe Stage V.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Inverter-Stromerzeuger"
+   },
+   {
+    "label": "Modelle",
+    "value": "PMi 1000, 2000, 2500, 3000, 4500, 6500"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Max. Leistung",
+    "value": "950–6500 W"
+   },
+   {
+    "label": "Dauerleistung",
+    "value": "850–6000 W"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V"
+   },
+   {
+    "label": "Abgasstufe",
+    "value": "Stage V"
+   },
+   {
+    "label": "Regelung",
+    "value": "Inverter"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=251",
+  "category": "Stromerzeuger für Hobby und Freizeit"
+ },
+ "pramac-esy-serie": {
+  "name": "Pramac ESY 2800 Stromerzeuger",
+  "desc": "Bestes Preis-Leistungs-Verhältnis für Elektrowerkzeuge bei Heimwerk, Freizeit und Renovierung: Der ESY 2800 mit praktischem Seilzugstarter liefert 2800 W (2500 W Dauerleistung), mit AVR und Abgasstufe Stage V.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Benzin-Stromerzeuger"
+   },
+   {
+    "label": "Modell",
+    "value": "ESY 2800 (Seilzugstart)"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Max. Leistung",
+    "value": "2800 W"
+   },
+   {
+    "label": "Dauerleistung",
+    "value": "2500 W"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V"
+   },
+   {
+    "label": "Abgasstufe",
+    "value": "Stage V"
+   },
+   {
+    "label": "Regelung",
+    "value": "AVR"
+   },
+   {
+    "label": "Start",
+    "value": "Handstart (Seilzug)"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=3910",
+  "category": "Stromerzeuger für Hobby und Freizeit"
+ },
+ "pramac-epw-serie": {
+  "name": "Pramac EPW-Serie Stromerzeuger",
+  "desc": "Tragbare Generatoren, die Strom liefern, wann und wo er gebraucht wird – für Werkzeuge, als Notstromaggregat sowie für Baustellen- und Grundstücksarbeiten. Mit Elektrostart, AVR und Stage V, 2900 bis 6500 W.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Tragbarer Benzin-Stromerzeuger"
+   },
+   {
+    "label": "Modelle",
+    "value": "EPW 3000, EPW 5000, EPW 7000 (Elektrostart)"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Max. Leistung",
+    "value": "2900–6500 W"
+   },
+   {
+    "label": "Dauerleistung",
+    "value": "2700–6000 W"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V"
+   },
+   {
+    "label": "Abgasstufe",
+    "value": "Stage V"
+   },
+   {
+    "label": "Regelung",
+    "value": "AVR"
+   },
+   {
+    "label": "Start",
+    "value": "Elektrostart (+Handstart)"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=401",
+  "category": "Stromerzeuger für Hobby und Freizeit"
+ },
+ "pramac-zapfwellen-tg": {
+  "name": "Pramac TG Zapfwellen-Stromerzeuger",
+  "desc": "Zapfwellen-Stromerzeuger nutzen vorhandene Traktoren und Zugmaschinen und bieten so eine Stromversorgung zu geringen Anschaffungskosten – laut Pramac in Deutschland zertifiziert. Baureihe TG von rund 11 bis 72 kVA, wahlweise IP23 oder IP44.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Zapfwellen-Generator für Traktoren"
+   },
+   {
+    "label": "Dauerleistung COP (3-phasig)",
+    "value": "10,8–72 kVA"
+   },
+   {
+    "label": "Spannung",
+    "value": "400/230 V, 50 Hz"
+   },
+   {
+    "label": "Schutzart",
+    "value": "IP23 oder IP44"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=58",
+  "category": "Gewerbliche Aggregate und weitere Geräte"
+ },
+ "pramac-schweissstromerzeuger": {
+  "name": "Pramac Schweissstromerzeuger",
+  "desc": "Zuverlässige Stromquelle für Werkzeuge und anspruchsvolle Schweissarbeiten: Bei bis zu 220 A Schweissstrom lassen sich Rutil-, basische oder Zellulose-Elektroden bis 5 mm verwenden.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Schweiss-Stromerzeuger"
+   },
+   {
+    "label": "Modelle",
+    "value": "W200, W 220"
+   },
+   {
+    "label": "Schweissstrom",
+    "value": "bis 220 A (W200 DC UK: 40–200 A, 170 A bei 60 % ED)"
+   },
+   {
+    "label": "Elektroden",
+    "value": "Rutil, basisch, Zellulose bis 5 mm"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin"
+   },
+   {
+    "label": "Motor",
+    "value": "Honda"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=59",
+  "category": "Gewerbliche Aggregate und weitere Geräte"
+ },
+ "pramac-hochdruckreiniger": {
+  "name": "Pramac Hochdruckreiniger",
+  "desc": "Kaltwasser-Hochdruckreiniger mit Benzin- oder Dieselmotor, geeignet für Freizeit und gewerblichen Einsatz.",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Kaltwasser-Hochdruckreiniger"
+   },
+   {
+    "label": "Modelle",
+    "value": "PW240, PW3000"
+   },
+   {
+    "label": "Kraftstoff",
+    "value": "Benzin / Diesel"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=60",
+  "category": "Gewerbliche Aggregate und weitere Geräte"
+ },
+ "pramac-p-serie-vermietung": {
+  "name": "Pramac P-Serie Diesel mit Schallschutz",
+  "desc": "Schallgedämmte Diesel-Stromerzeuger für den wirtschaftlichen Dauereinsatz – mit bewährtem Dieselmotor, Hochleistungskomponenten und Anzeigen für die wichtigsten Parameter. Von P4000 bis P18000 (rund 3 bis 15 kW).",
+  "specs": [
+   {
+    "label": "Typ",
+    "value": "Schallgedämmter Diesel-Stromerzeuger"
+   },
+   {
+    "label": "Motor",
+    "value": "Yanmar (Diesel); einzelne Benzinvarianten mit Honda"
+   },
+   {
+    "label": "Max. Leistung",
+    "value": "3,1–14,8 kW"
+   },
+   {
+    "label": "Dauerleistung (COP)",
+    "value": "2,9–13,0 kW"
+   },
+   {
+    "label": "Spannung",
+    "value": "230 V, 400/230 V, 230/115 V"
+   },
+   {
+    "label": "Abgasstufe",
+    "value": "Stage V (z. B. P4000)"
+   },
+   {
+    "label": "Start",
+    "value": "Elektrisch"
+   }
+  ],
+  "url": "https://www.pramac.com/de_DE/product-category?folder=291",
+  "category": "Mobile Stromerzeuger für Bau und Vermietung"
+ }
+}

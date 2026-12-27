@@ -59,11 +59,7 @@ export const BRAND_VIDEOS: Record<string, BrandVideo> = {
     heading: 'Ambrogio AI – Smart Mowing',
     caption: 'Die neue KI-Generation italienischer Mähroboter.',
   },
-  stiga: {
-    youtubeId: 'ujUNX5hOUNk',
-    heading: 'Stiga Estate 798e – Voll elektrisch',
-    caption: 'Aufsitzmäher der Zukunft: leise, emissionsfrei, kraftvoll.',
-  },
+  // stiga: Video «Mower Magic» (ujUNX5hOUNk) auf Kundenwunsch entfernt (Dez. 2026)
   alk: {
     youtubeId: 'EZDPncAXUys',
     heading: 'Alkè ATX340EH – Müllmodul & Hochdruckreiniger',

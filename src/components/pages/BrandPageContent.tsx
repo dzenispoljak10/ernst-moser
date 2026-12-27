@@ -152,9 +152,44 @@ const BRAND_PRODUCT_ORDER: Record<string, string[]> = {
     'stema-vertikutiergeraete',
   ],
   stiga: [
+    'stiga-pro-epark-pro',
+    'stiga-pro-apx-pro',
+    'stiga-pro-epower-pro-akku',
     'stiga-park',
     'stiga-aufsitzmaeher',
     'stiga-rasenmaeher',
+  ],
+  erco: [
+    'erco-es-643p',
+    'erco-es-622',
+    'erco-es-641pia',
+    'erco-es-650pia',
+    'erco-es-660pia',
+    'erco-lg-900ho',
+    'erco-eb-9043p',
+    'erco-eb-9060',
+    'erco-eb-9013',
+    'erco-eb-9013a',
+    'erco-ewb-35p',
+  ],
+  mowrator: ['mowrator-s1-2wd', 'mowrator-s1-4wd-breitrad'],
+  pramac: [
+    'pramac-p-inverter',
+    'pramac-e-serie',
+    'pramac-es-serie',
+    'pramac-dx-serie',
+    'pramac-px-serie',
+    'pramac-s-serie',
+    'pramac-sp-serie',
+    'pramac-wx-serie',
+    'pramac-pmd-serie',
+    'pramac-pmi-inverter',
+    'pramac-esy-serie',
+    'pramac-epw-serie',
+    'pramac-zapfwellen-tg',
+    'pramac-schweissstromerzeuger',
+    'pramac-hochdruckreiniger',
+    'pramac-p-serie-vermietung',
   ],
   swardman: [
     'swardman-edwin',
@@ -200,7 +235,7 @@ export default async function BrandPageContent({
   const [spFromSanity, sanityProducts, flaggedProducts] = await Promise.all([
     getSalespersonByBrand(brand._id, center._id),
     client.fetch<Product[]>(
-      `*[_type == "product" && brand._ref == $brandId] | order(_createdAt desc)[0..8] {
+      `*[_type == "product" && brand._ref == $brandId] | order(_createdAt desc)[0..23] {
         _id, name, slug, mainImage, priceLabel,
         "description": description[0..1]
       }`,
@@ -293,7 +328,7 @@ export default async function BrandPageContent({
     matev: '/images/brands/matev/hero.webp',
     ecotech: '/images/brands/ecotech/hero.webp',
     zaugg: '/images/brands/zaugg/hero.webp',
-    segway: '/images/brands/segway/hero.webp',
+    segway: '/images/roboter/h5pro-keyvisual.webp', // Navimow H5 Pro – Highlight 2027
   }
   const heroImgUrl =
     LOCAL_HERO_OVERRIDES[brandSlug] ?? (heroImgRaw ? imageUrl(heroImgRaw) : null)
@@ -315,8 +350,9 @@ export default async function BrandPageContent({
         centerSlug={centerSlug}
         centerColor={center.color}
         logoUrl={logoUrl}
-        secondLogoUrl={brandSlug === 'segway' ? '/images/brands/segway/navimow-logo.webp' : null}
-        secondLogoAlt={brandSlug === 'segway' ? 'Navimow Logo' : null}
+        // Segway: Sanity-Logo enthält bereits «Segway» + «Navimow» (kombiniertes Logo)
+        secondLogoUrl={null}
+        secondLogoAlt={null}
         primaryHref={brandSlug === 'segway' ? 'https://shop.ernst-moser.ch/?s=segway&post_type=product' : null}
         tagline={brand.tagline}
         heroImgUrl={heroImgUrl}
@@ -554,6 +590,7 @@ export default async function BrandPageContent({
               slug: p.slug,
               title: p.title,
               category: p.category ?? 'Weitere',
+              alsoIn: p.alsoIn,
               image: p.image,
               shortDescription: p.shortDescription,
             }))}

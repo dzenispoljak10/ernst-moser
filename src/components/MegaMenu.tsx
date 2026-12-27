@@ -229,7 +229,7 @@ export default function MegaMenu({ centers, brandsByCenter, logoUrl }: Props) {
                                   const items = [{
                                     key: brand._id,
                                     href: base,
-                                    name: brand.slug.current === 'segway' ? 'Segway-Navimow' : brand.name,
+                                    name: brand.slug.current === 'segway' ? 'Segway Navimow' : brand.name,
                                     logo: brand.logo ? imageUrl(brand.logo) : null,
                                   }]
                                   return items.map(item => (
@@ -426,7 +426,7 @@ export default function MegaMenu({ centers, brandsByCenter, logoUrl }: Props) {
                                 <div className="mobile-sub-label">{group.label}</div>
                                 {group.brands.flatMap(b => {
                                   const base = `/${b.center.slug.current}/${b.slug.current}`
-                                  const names = b.slug.current === 'segway' ? ['Segway-Navimow'] : [b.name]
+                                  const names = b.slug.current === 'segway' ? ['Segway Navimow'] : [b.name]
                                   return names.map(name => (
                                     <Link
                                       key={`${b._id}-${name}`}
