@@ -22,7 +22,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `*[_type == "brand" && slug.current == $s && center->slug.current == "nutzfahrzeugcenter"][0]{ name }`,
     { s: brandSlug }
   )
-  return brand ? { title: brand.name } : {}
+  if (!brand) return {}
+  return {
+    title: `${brand.name} – Nutzfahrzeugcenter`,
+    description: `${brand.name} bei Ernst Moser GmbH in Gerlafingen (SO): Beratung, Verkauf und Service im Nutzfahrzeugcenter.`,
+  }
 }
 
 export default async function NutzfahrzeugBrandPage({ params }: Props) {

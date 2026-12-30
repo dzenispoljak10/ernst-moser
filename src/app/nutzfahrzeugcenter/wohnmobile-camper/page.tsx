@@ -21,7 +21,7 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Wohnmobile & Camper – Nutzfahrzeugcenter Ernst Moser',
+  title: 'Wohnmobile & Camper – Nutzfahrzeugcenter',
   description:
     'Reparaturen, Service, Wartungen und MFK-Bereitstellung für Camper und Wohnmobile – Ernst Moser GmbH, Gerlafingen Solothurn.',
 }

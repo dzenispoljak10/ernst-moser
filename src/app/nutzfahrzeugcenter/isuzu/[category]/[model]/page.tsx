@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const match = getIsuzuModel(category, model)
   if (!match) return {}
   return {
-    title: `Isuzu ${match.model.title} – ${match.category.label} | Ernst Moser GmbH`,
+    title: `Isuzu ${match.model.title} – ${match.category.label}`,
     description: match.model.shortDescription,
   }
 }

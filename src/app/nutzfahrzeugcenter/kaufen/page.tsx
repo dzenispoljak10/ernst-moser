@@ -13,7 +13,7 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Kaufen – Nutzfahrzeugcenter Ernst Moser',
+  title: 'Kaufen – Nutzfahrzeugcenter',
   description:
     'Kaufberatung, Finanzierung & Leasing und E-Mobilität bei Ernst Moser GmbH – Ihr Partner für Nutzfahrzeuge in der Region Solothurn.',
 }

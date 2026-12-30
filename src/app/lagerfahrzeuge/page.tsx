@@ -5,7 +5,7 @@ import AnimatedSection from '@/components/ui/AnimatedSection'
 import LoadoEmbed from '@/components/pages/LoadoEmbed'
 
 export const metadata: Metadata = {
-  title: 'Lagerfahrzeuge – Ernst Moser GmbH',
+  title: 'Lagerfahrzeuge – sofort verfügbar',
   description:
     'Sofort verfügbare Lagerfahrzeuge bei Ernst Moser GmbH – aktuelle Bestände direkt aus unserem Lager in Gerlafingen.',
 }

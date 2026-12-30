@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Adresse der alten Website, wird noch in Suchmaschinen angezeigt
+      { source: '/team-1715.html', destination: '/unternehmen#team', permanent: true },
       {
         source: '/nutzfahrzeugcenter/ut-aufbauten',
         destination: '/nutzfahrzeugcenter/ut',

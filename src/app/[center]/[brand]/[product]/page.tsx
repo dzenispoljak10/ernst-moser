@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   )
   if (!product) return {}
   return {
-    title: `${product.name} – ${product.brandName} | Ernst Moser GmbH`,
+    title: `${product.name} – ${product.brandName}`,
     description: `${product.name} von ${product.brandName} beim ${product.centerName} Ernst Moser GmbH, Gerlafingen.`,
   }
 }

@@ -14,7 +14,7 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Anhänger – Nutzfahrzeugcenter Ernst Moser',
+  title: 'Anhänger – Nutzfahrzeugcenter',
   description:
     'Anhänger-Beratung, Verkauf und Service bei Ernst Moser GmbH in Gerlafingen – PKW-, Nutz- und Spezialanhänger für jede Anforderung.',
 }

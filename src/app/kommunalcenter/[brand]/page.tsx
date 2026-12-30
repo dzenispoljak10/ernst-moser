@@ -22,7 +22,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `*[_type == "brand" && slug.current == $s && center->slug.current == "kommunalcenter"][0]{ name }`,
     { s: brandSlug }
   )
-  return brand ? { title: brand.name } : {}
+  if (!brand) return {}
+  return {
+    title: `${brand.name} – Kommunalcenter`,
+    description: `${brand.name} bei Ernst Moser GmbH in Gerlafingen (SO): Beratung, Verkauf und Service im Kommunalcenter.`,
+  }
 }
 
 export default async function KommunalBrandPage({ params }: Props) {

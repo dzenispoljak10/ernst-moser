@@ -156,7 +156,7 @@ export default function BrandHeroContent({
         <ChevronRight size={12} className="breadcrumb-sep" />
         <Link href={`/${centerSlug}`} className="breadcrumb-link">{centerName}</Link>
         <ChevronRight size={12} className="breadcrumb-sep" />
-        <span className="brand-hero-breadcrumb-active">{brandName}</span>
+        <h1 className="brand-hero-breadcrumb-active" style={{ display: 'inline', font: 'inherit', fontWeight: 500, margin: 0 }}>{brandName}</h1>
       </motion.nav>
 
       {/* ── Center badge – absolute top right ────────────────── */}
