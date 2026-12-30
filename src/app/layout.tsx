@@ -7,7 +7,6 @@ import FontLoader from '@/components/layout/FontLoader'
 import ChatBot from '@/components/ChatBot'
 import PopupManager from '@/components/PopupManager'
 import { getLogoAsset } from '@/lib/queries'
-import AnalyticsTracker from '@/components/AnalyticsTracker'
 import CompanyJsonLd from '@/components/seo/CompanyJsonLd'
 import { SITE_URL } from '@/lib/site'
 import TextOverrideProvider from '@/lib/text-ov/TextOverrideProvider'
@@ -70,7 +69,6 @@ export default async function RootLayout({
           <PopupManager />
         </TextOverrideProvider>
         <CompanyJsonLd />
-        <AnalyticsTracker />
       </body>
     </html>
   )

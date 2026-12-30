@@ -21,7 +21,7 @@ export default function DatenschutzPage() {
 
         <h1 className="legal-h1">Datenschutzerklärung</h1>
         <p className="legal-intro">
-          Letzte Aktualisierung: Dezember 2026 · Gemäss Schweizer Datenschutzgesetz (DSG)
+          Letzte Aktualisierung: Januar 2024 · Gemäss Schweizer Datenschutzgesetz (DSG)
         </p>
 
         {/* 1 */}
@@ -78,11 +78,6 @@ export default function DatenschutzPage() {
           <p className="legal-p">
             Sie können Cookies in Ihrem Browser jederzeit löschen oder die Speicherung von Cookies deaktivieren. Beachten Sie, dass in diesem Fall möglicherweise nicht alle Funktionen unserer Website vollständig genutzt werden können.
           </p>
-
-          <h3 className="legal-h3">3.3 Besucherzählung</h3>
-          <p className="legal-p">
-            Um zu verstehen, wie unsere Website genutzt wird, verwenden wir Vercel Web Analytics der Vercel Inc. (USA). Der Dienst setzt keine Cookies. Erfasst werden die aufgerufene Seite, die verweisende Website, der ungefähre Standort (Land, Region, Ort), Gerätetyp, Browser und Betriebssystem. Besucher werden nur über einen Hashwert aus der Anfrage unterschieden, der nach spätestens 24 Stunden verworfen wird. Wir erhalten ausschliesslich zusammengefasste Statistiken. Die Daten können in den USA bearbeitet werden.
-          </p>
         </section>
 
         {/* 4 */}
@@ -127,7 +122,7 @@ export default function DatenschutzPage() {
             <li>die Weitergabe zur Wahrung unserer berechtigten Interessen oder der Interessen Dritter erforderlich ist.</li>
           </ul>
           <p className="legal-p">
-            Eine Weitergabe an Dritte zu Werbezwecken findet nicht statt. Wir setzen keine Social-Media-Tracking-Tools ein. Zur cookielosen Besucherzählung siehe Ziffer 3.3.
+            Eine Weitergabe an Dritte zu Werbezwecken findet nicht statt. Wir setzen keine externen Webanalyse-Dienste oder Social-Media-Tracking-Tools ein.
           </p>
         </section>
 
