@@ -1,5 +1,6 @@
 import { readClient as client } from '@/lib/sanity'
 import type { Metadata } from 'next'
+import { isBrandRemoved } from '@/lib/brand-flags'
 import ProductPageContent from '@/components/pages/ProductPageContent'
 
 // Seiten werden bei jeder Admin-Speicherung sofort neu aufgebaut (revalidatePath).
@@ -32,7 +33,7 @@ export async function generateStaticParams() {
       "product": slug.current
     }`
   )
-  return products.filter(p => p.brand && p.product)
+  return products.filter(p => p.brand && p.product && !isBrandRemoved(p.brand))
 }
 
 export default async function NutzfahrzeugProductPage({ params }: Props) {

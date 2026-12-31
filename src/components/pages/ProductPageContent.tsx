@@ -2,6 +2,7 @@ import { readClient as client, imageUrl } from '@/lib/sanity'
 import { productImageBySlug, salespersonPhotoUrl } from '@/lib/serverImages'
 import { getSalespersonByBrand } from '@/lib/queries'
 import { notFound } from 'next/navigation'
+import { isBrandRemoved } from '@/lib/brand-flags'
 import ProductHeroClient from '@/components/ui/ProductHeroClient'
 import HilltipCategoryDetail from '@/components/pages/HilltipCategoryDetail'
 import { getHilltipCategory } from '@/lib/hilltip-catalog'
@@ -55,7 +56,7 @@ export default async function ProductPageContent({
     { centerSlug, brandSlug, productSlug }
   )
 
-  if (!product) notFound()
+  if (!product || isBrandRemoved(brandSlug)) notFound()
 
   const center = product.center
   const sp = await getSalespersonByBrand(product.brandId, center._id)

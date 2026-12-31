@@ -14,7 +14,7 @@ export interface ExtraProduct {
 
 /**
  * Zusätzliche, im Admin gepflegte Produkte für Marken, deren Hauptbereich sonst
- * aus fest hinterlegten Katalogen kommt (Scania, Isuzu, Hilltip …).
+ * aus fest hinterlegten Katalogen kommt (Isuzu, Hilltip …).
  * Rendert NICHTS, wenn keine Sanity-Produkte vorhanden sind – die Seite bleibt
  * damit exakt wie bisher, solange der Kunde nichts hinzufügt.
  */

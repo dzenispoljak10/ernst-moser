@@ -20,7 +20,6 @@ export const MENU_CONFIG: CenterMenuConfig[] = [
       {
         label: 'Entdecken',
         links: [
-          { label: 'UT Aufbauten & Mulden', href: '/nutzfahrzeugcenter/ut' },
           { label: 'Anhänger', href: '/nutzfahrzeugcenter/anhaenger' },
           { label: 'Wohnmobile', href: '/nutzfahrzeugcenter/wohnmobile-camper' },
         ],
@@ -39,9 +38,6 @@ export const MENU_CONFIG: CenterMenuConfig[] = [
           { label: 'Kaufberatung', href: '/nutzfahrzeugcenter/kaufen#kaufberatung' },
           { label: 'Finanzierung', href: '/nutzfahrzeugcenter/kaufen#finanzierung' },
           { label: 'E-Mobilität', href: '/nutzfahrzeugcenter/kaufen#e-mobilitaet' },
-          // TODO: Webshop Scania – on hold. Sobald der Link da ist, hier die echte URL
-          // einsetzen und diese Zeile einkommentieren:
-          // { label: 'Webshop Scania', href: 'HIER_SCANIA_WEBSHOP_URL' },
         ],
       },
     ],

@@ -15,11 +15,6 @@ import IsuzuVideoSection from '@/components/brand/IsuzuVideoSection'
 import PiaggioProductSections from '@/components/brand/PiaggioProductSections'
 import PiaggioFleetCarousel from '@/components/brand/PiaggioFleetCarousel'
 import FiatFleetCarousel from '@/components/brand/FiatFleetCarousel'
-import DhollandiaProductSections from '@/components/brand/DhollandiaProductSections'
-import ScaniaProductSections from '@/components/brand/ScaniaProductSections'
-import ScaniaFleetCarousel from '@/components/brand/ScaniaFleetCarousel'
-import UTProductSections from '@/components/brand/UTProductSections'
-import UTFleetCarousel from '@/components/brand/UTFleetCarousel'
 import HilltipCategorySections from '@/components/brand/HilltipCategorySections'
 import HilltipSnowplowsSection from '@/components/brand/HilltipSnowplowsSection'
 import HilltipFleetCarousel from '@/components/brand/HilltipFleetCarousel'
@@ -34,9 +29,8 @@ import { KOMMUNAL_BRANDS, KOMMUNAL_CAROUSEL_SLIDES } from '@/lib/kommunal-catalo
 import { MOTORGERAETE_BRANDS, MOTORGERAETE_CAROUSEL_SLIDES } from '@/lib/motorgeraete-catalogs'
 import { getBrandVideo } from '@/lib/brand-videos'
 import CountUp from '@/components/ui/CountUp'
-import { ArrowRight, ExternalLink, Package, Phone } from 'lucide-react'
+import { ArrowRight, ExternalLink, Package } from 'lucide-react'
 import { isBrandDisabled } from '@/lib/brand-flags'
-import { SCANIA_EMERGENCY } from '@/lib/scania-emergency'
 import BrandExtraProducts, { type ExtraProduct } from '@/components/pages/BrandExtraProducts'
 
 // Segway: Einzelprodukte „on hold" – statt der gepflegten Produktkarten wird nur
@@ -106,18 +100,8 @@ function ptText(blocks?: PortableBlock[]): string {
 }
 
 // Zusätzliche Features pro Marke, die den Sanity-Features vorangestellt werden
-// (Duplikate per Titel werden übersprungen). Macht z. B. bei Dhollandia sichtbar,
-// dass wir die Hubladebühnen auch reparieren.
-const BRAND_EXTRA_FEATURES: Record<string, SanityFeature[]> = {
-  dhollandia: [
-    {
-      _key: 'dh-reparatur',
-      icon: 'Wrench',
-      title: 'Reparatur & Service',
-      desc: 'Wir reparieren, warten und unterhalten Dhollandia-Hubladebühnen aller Typen – fachgerecht in unserer Werkstatt in Gerlafingen.',
-    },
-  ],
-}
+// (Duplikate per Titel werden übersprungen).
+const BRAND_EXTRA_FEATURES: Record<string, SanityFeature[]> = {}
 
 // Feste Produkt-Reihenfolge pro Marke (Slug-Liste). Produkte in dieser Liste
 // werden in genau dieser Reihenfolge zuerst gezeigt, der Rest danach.
@@ -270,8 +254,8 @@ export default async function BrandPageContent({
   // Sektion angehängt. Ohne solche Produkte rendert die Sektion nichts – die
   // Seite bleibt damit exakt wie bisher.
   const isCatalogBrand =
-    brandSlug === 'isuzu' || brandSlug === 'piaggio' || brandSlug === 'dhollandia' ||
-    brandSlug === 'scania' || brandSlug === 'ut' || brandSlug === 'hilltip' ||
+    brandSlug === 'isuzu' || brandSlug === 'piaggio' ||
+    brandSlug === 'hilltip' ||
     !!KOMMUNAL_BRANDS[brandSlug] || !!MOTORGERAETE_BRANDS[brandSlug]
 
   const extraCatalogProducts: ExtraProduct[] = isCatalogBrand
@@ -319,7 +303,6 @@ export default async function BrandPageContent({
   const LOCAL_HERO_OVERRIDES: Record<string, string> = {
     fiat: '/images/fiat/hero-natural-born-workers.webp',
     isuzu: '/images/isuzu/hero-isuzu-truck.webp',
-    ut: '/images/brands/ut/hero.webp',
     hilltip: '/images/brands/hilltip/hero.webp',
     alk: '/images/brands/alk/hero.webp',
     kubota: '/images/brands/kubota/hero.webp',
@@ -371,59 +354,6 @@ export default async function BrandPageContent({
             : stats
         }
       />
-
-      {/* ═══ Scania: 24/7 Pannendienst-Banner (nur Scania-Seite) ═════════ */}
-      {brandSlug === 'scania' && (
-        <section className="section" style={{ paddingTop: 36, paddingBottom: 0 }}>
-          <div className="container">
-            <a
-              href={SCANIA_EMERGENCY.phoneHref}
-              className="scania-emergency-banner"
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                gap: 20,
-                flexWrap: 'wrap',
-                padding: '20px 26px',
-                borderRadius: 14,
-                background: '#1B2D5B',
-                color: '#fff',
-                textDecoration: 'none',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.12)',
-              }}
-            >
-              <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                <span
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    width: 44,
-                    height: 44,
-                    borderRadius: '50%',
-                    background: '#E30613',
-                    flexShrink: 0,
-                  }}
-                >
-                  <Phone size={20} color="#fff" />
-                </span>
-                <span>
-                  <span style={{ display: 'block', fontSize: 13, letterSpacing: '0.06em', textTransform: 'uppercase', opacity: 0.75 }}>
-                    Rund um die Uhr erreichbar
-                  </span>
-                  <span style={{ display: 'block', fontSize: 20, fontWeight: 800 }}>
-                    {SCANIA_EMERGENCY.label}
-                  </span>
-                </span>
-              </div>
-              <span style={{ fontSize: 22, fontWeight: 800, whiteSpace: 'nowrap' }}>
-                {SCANIA_EMERGENCY.phoneDisplay}
-              </span>
-            </a>
-          </div>
-        </section>
-      )}
 
       {/* ═══ 2: Leistungen / Features – direkt unter dem Hero ════════════ */}
       {hasFeatures && (
@@ -530,15 +460,6 @@ export default async function BrandPageContent({
 
       {/* ═══ 5a: Piaggio – zwei Sections (NP6 Chassis + NPE Elektro) ═════ */}
       {brandSlug === 'piaggio' && <PiaggioProductSections accent={center.color} />}
-
-      {/* ═══ 5a: Dhollandia – sechs Hebebühnen-Kategorien ════════════════ */}
-      {brandSlug === 'dhollandia' && <DhollandiaProductSections accent={center.color} />}
-
-      {/* ═══ 5a: Scania – 10 Lkw-Baureihen ══════════════════════════════ */}
-      {brandSlug === 'scania' && <ScaniaProductSections accent={center.color} />}
-
-      {/* ═══ 5a: UT – Aufbauten-Katalog ═════════════════════════════════ */}
-      {brandSlug === 'ut' && <UTProductSections accent={center.color} />}
 
       {/* ═══ 5a: Hilltip – 3 Fahrzeugklassen Winterdienst ═══════════════ */}
       {brandSlug === 'hilltip' && <HilltipCategorySections accent={center.color} />}
@@ -690,7 +611,7 @@ export default async function BrandPageContent({
       {isCatalogBrand && <BrandExtraProducts products={extraCatalogProducts} accent={center.color} />}
 
       {/* ═══ 5: Produkte ══════════════════════════════════════════════════ */}
-      {brandSlug !== 'isuzu' && brandSlug !== 'piaggio' && brandSlug !== 'dhollandia' && brandSlug !== 'scania' && brandSlug !== 'ut' && brandSlug !== 'hilltip' && !KOMMUNAL_BRANDS[brandSlug] && !MOTORGERAETE_BRANDS[brandSlug] && hasProducts && (
+      {brandSlug !== 'isuzu' && brandSlug !== 'piaggio' && brandSlug !== 'hilltip' && !KOMMUNAL_BRANDS[brandSlug] && !MOTORGERAETE_BRANDS[brandSlug] && hasProducts && (
         <section className="section brand-products-section">
           <div className="container">
             <AnimatedSection className="section-header" style={{ marginBottom: 40 }}>
@@ -838,12 +759,6 @@ export default async function BrandPageContent({
       {/* ═══ 5b: Fiat – Flotten-Carousel (direkt nach Produkt-Grid) ═════ */}
       {brandSlug === 'fiat' && <FiatFleetCarousel accent={center.color} />}
 
-      {/* ═══ 5b: Scania – Flotten-Carousel (direkt nach Produkt-Grid) ═══ */}
-      {brandSlug === 'scania' && <ScaniaFleetCarousel accent={center.color} />}
-
-      {/* ═══ 5b: UT – Aufbauten-Carousel (direkt nach Produkt-Grid) ═════ */}
-      {brandSlug === 'ut' && <UTFleetCarousel accent={center.color} />}
-
       {/* ═══ 5b: Hilltip – Carousel (direkt nach Kategorien-Grid) ═══════ */}
       {brandSlug === 'hilltip' && <HilltipFleetCarousel accent={center.color} />}
 
@@ -870,7 +785,7 @@ export default async function BrandPageContent({
       )}
 
       {/* ═══ 5b: Generisches Sanity-getriebenes Karussell (Fallback) ════ */}
-      {!['isuzu', 'piaggio', 'fiat', 'scania', 'ut', 'hilltip'].includes(brandSlug) &&
+      {!['isuzu', 'piaggio', 'fiat', 'hilltip'].includes(brandSlug) &&
         !KOMMUNAL_BRANDS[brandSlug] &&
         !MOTORGERAETE_BRANDS[brandSlug] &&
         sanityProducts.length > 0 && (

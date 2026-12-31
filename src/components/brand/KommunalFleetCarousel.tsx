@@ -20,7 +20,7 @@ interface Props {
 
 /**
  * Generisches Auto-Play-Karussell für Kommunalcenter-Brands.
- * Identisch zu ScaniaFleetCarousel, parametrisiert mit slides.
+ * Flotten-Carousel, parametrisiert mit slides.
  */
 export default function KommunalFleetCarousel({
   brandSlug,

@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next'
+import { REMOVED_BRANDS } from './src/lib/brand-flags'
 
 const nextConfig: NextConfig = {
   images: {
@@ -9,12 +10,18 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Entfernte Marken inkl. aller Produktseiten → Nutzfahrzeugcenter
+      ...REMOVED_BRANDS.map((slug) => ({
+        source: `/nutzfahrzeugcenter/${slug}/:path*`,
+        destination: '/nutzfahrzeugcenter',
+        permanent: true,
+      })),
       // Adresse der alten Website, wird noch in Suchmaschinen angezeigt
       { source: '/team-1715.html', destination: '/unternehmen#team', permanent: true },
       {
         source: '/nutzfahrzeugcenter/ut-aufbauten',
-        destination: '/nutzfahrzeugcenter/ut',
-        permanent: false,
+        destination: '/nutzfahrzeugcenter',
+        permanent: true,
       },
       {
         source: '/nutzfahrzeugcenter/wohnmobile-wohnwagen-camper',

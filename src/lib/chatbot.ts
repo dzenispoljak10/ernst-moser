@@ -41,27 +41,21 @@ const rules: Rule[] = [
   },
   {
     keywords: ['nutzfahrzeug', 'lkw', 'truck', 'lastwagen', 'transporter', 'nutzfahrzeugcenter', 'burkhalter', 'roland'],
-    answer: 'Unser Nutzfahrzeugcenter bietet Ihnen:\n🚛 Marken: Scania, Fiat, Isuzu, Piaggio, UT, Dhollandia, Wabco, Hilltip\nIhr Ansprechpartner: Roland Burkhalter',
+    answer: 'Unser Nutzfahrzeugcenter bietet Ihnen:\n🚛 Marken: Fiat, Isuzu, Piaggio, Wabco, Hilltip\nIhr Ansprechpartner: Roland Burkhalter',
     links: [{ label: 'Zum Nutzfahrzeugcenter', href: '/nutzfahrzeugcenter' }],
-    chips: ['Scania', 'Fiat Professional', 'Reparatur'],
-  },
-  {
-    keywords: ['scania', 'g-serie', 'r-serie', 's-serie', 'sattelzug', 'sattelzugmaschine'],
-    answer: 'Scania ist ein führender Hersteller von schweren Nutzfahrzeugen. Ernst Moser ist offizieller Scania Partner für die Region Solothurn.\nModelle: G-Serie, R-Serie, S-Serie, Sattelzugmaschinen, Kipper.\nTechnologien: Super-Motor, Hybridantrieb, LNG.\nAnsprechpartner: Roland Burkhalter',
-    links: [{ label: 'Zum Nutzfahrzeugcenter', href: '/nutzfahrzeugcenter' }],
-    chips: ['Fiat Professional', 'Isuzu', 'Reparatur'],
+    chips: ['Isuzu', 'Fiat Professional', 'Reparatur'],
   },
   {
     keywords: ['fiat', 'fiat professional', 'ducato', 'doblo', 'scudo'],
     answer: 'Fiat Professional bietet leichte Nutzfahrzeuge.\nModelle: Ducato, E-Ducato, Doblo, E-Doblo, Scudo, E-Scudo.\nIdeal für Handwerker und Transportunternehmen.',
     links: [{ label: 'Zum Nutzfahrzeugcenter', href: '/nutzfahrzeugcenter' }],
-    chips: ['Scania', 'Isuzu', 'Reparatur'],
+    chips: ['Isuzu', 'Nutzfahrzeuge', 'Reparatur'],
   },
   {
     keywords: ['isuzu', 'd-max', 'n-serie', 'f-serie', 'm-serie', 'pickup'],
     answer: 'Isuzu ist bekannt für zuverlässige Trucks.\nModelle: D-Max Pickup, N-Serie, F-Serie, M-Serie.\nBesonders beliebt: D-Max 4x4 für Bergregionen.',
     links: [{ label: 'Zum Nutzfahrzeugcenter', href: '/nutzfahrzeugcenter' }],
-    chips: ['Scania', 'Fiat Professional', 'Reparatur'],
+    chips: ['Fiat Professional', 'Nutzfahrzeuge', 'Reparatur'],
   },
   {
     keywords: ['kommunal', 'municipal', 'kommunalcenter', 'kehrmaschine', 'kommunalfahrzeug'],
@@ -154,10 +148,10 @@ const rules: Rule[] = [
     chips: ['Ambrogio', 'Pudu Robotics', 'Roboter'],
   },
   {
-    keywords: ['piaggio', 'dhollandia', 'wabco', 'hilltip', 'ladebrücke', 'ladebucke', 'aufbau'],
-    answer: 'Für Nutzfahrzeug-Aufbauten und Zubehör bieten wir:\n🚛 Piaggio – Kleintransporter\n🔩 Dhollandia – Hebebühnen und Ladebrücken\n🔩 Wabco – Fahrzeugsysteme\n❄️ Hilltip – Winterdienstaufbauten',
+    keywords: ['piaggio', 'wabco', 'hilltip'],
+    answer: 'Für Kleintransporter und Nutzfahrzeug-Zubehör bieten wir:\n🚛 Piaggio – Kleintransporter\n🔩 Wabco – Fahrzeugsysteme\n❄️ Hilltip – Winterdienstaufbauten',
     links: [{ label: 'Zum Nutzfahrzeugcenter', href: '/nutzfahrzeugcenter' }],
-    chips: ['Scania', 'Nutzfahrzeuge', 'Reparatur'],
+    chips: ['Isuzu', 'Nutzfahrzeuge', 'Reparatur'],
   },
   {
     keywords: ['winter', 'schnee', 'winterdienst', 'streuer', 'schneeräumung', 'schneeraumung', 'envitec', 'springer'],

@@ -26,6 +26,9 @@ export const FALLBACK_POSTS: InstagramPost[] = [
   'https://www.instagram.com/p/DUoZ8NFD-Hs/',
 ].map((permalink) => ({ permalink, image: null, alt: ALT_DEFAULT }))
 
+// Posts zu Marken, die nicht mehr im Sortiment sind, nicht anzeigen.
+const REMOVED_BRAND_CAPTION = /scania|dhollandia/i
+
 function toAlt(caption?: string) {
   return (caption || ALT_DEFAULT).replace(/\s+/g, ' ').trim().slice(0, 120)
 }
@@ -59,7 +62,7 @@ async function fromBehold(url: string): Promise<InstagramPost[]> {
   if (!Array.isArray(raw)) return []
 
   return (raw as BeholdPost[])
-    .filter((p) => p?.permalink)
+    .filter((p) => p?.permalink && !REMOVED_BRAND_CAPTION.test(p.caption ?? p.prunedCaption ?? ''))
     .slice(0, 6)
     .map((p) => ({
       permalink: p.permalink as string,
@@ -80,7 +83,7 @@ async function fromGraphApi(token: string, userId: string): Promise<InstagramPos
   }
 
   return (data.data ?? [])
-    .filter((m) => m.permalink)
+    .filter((m) => m.permalink && !REMOVED_BRAND_CAPTION.test(m.caption ?? ''))
     .slice(0, 6)
     .map((m) => ({
       permalink: m.permalink as string,

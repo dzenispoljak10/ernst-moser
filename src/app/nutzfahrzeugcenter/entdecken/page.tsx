@@ -5,7 +5,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Entdecken – Nutzfahrzeugcenter',
-  description: 'UT Aufbauten, Anhänger und Wohnmobile – Nutzfahrzeugcenter Ernst Moser GmbH, Gerlafingen.',
+  description: 'Anhänger und Wohnmobile – Nutzfahrzeugcenter Ernst Moser GmbH, Gerlafingen.',
 }
 
 const COLOR = '#1B2D5B'
@@ -13,16 +13,10 @@ const ALPHA = `${COLOR}1a`
 
 const CATEGORIES = [
   {
-    title: 'UT Aufbauten & Mulden',
-    desc: 'Qualitativ hochwertige Fahrzeugaufbauten von UT – Absetzkipper, Mulden, Plateaus und Spezialaufbauten für jede Anforderung.',
-    href: '/nutzfahrzeugcenter/ut',
-    bullets: ['Absetzkipper & Absetzcontainer', 'Kippmulden & Plateaus', 'Massanfertigungen', 'Zubehör & Ersatzteile'],
-  },
-  {
     title: 'Anhänger & Zubehör',
-    desc: 'Von Kleinanhängern bis zu Schwerlastanhängern – wir führen eine grosse Auswahl an Dhollandia-Ladebrücken und Anhängern.',
-    href: '/nutzfahrzeugcenter/dhollandia',
-    bullets: ['Leicht- und Schwerlastanhänger', 'Dhollandia Ladebrücken', 'Spezialanhänger', 'Ersatzteile & Reparatur'],
+    desc: 'Von Kleinanhängern bis zu Schwerlastanhängern – wir führen eine grosse Auswahl an Anhängern.',
+    href: '/nutzfahrzeugcenter/anhaenger',
+    bullets: ['Leicht- und Schwerlastanhänger', 'Spezialanhänger', 'Ersatzteile & Reparatur'],
   },
   {
     title: 'Wohnmobile',
@@ -53,7 +47,7 @@ export default function NfzEntdeckenPage() {
           </div>
           <h1 className="center-hero-title">Unser Sortiment entdecken</h1>
           <p className="center-hero-desc">
-            Aufbauten, Anhänger und Wohnmobile – breites Angebot im Nutzfahrzeugcenter.
+            Anhänger und Wohnmobile – breites Angebot im Nutzfahrzeugcenter.
           </p>
         </div>
       </div>
@@ -64,7 +58,7 @@ export default function NfzEntdeckenPage() {
           <AnimatedSection className="section-header" style={{ marginBottom: 48 }}>
             <div>
               <div className="section-divider" style={{ background: COLOR }} />
-              <div className="section-label">Fahrzeuge & Aufbauten</div>
+              <div className="section-label">Fahrzeuge & Anhänger</div>
               <h2 className="section-title">Was uns auszeichnet</h2>
             </div>
           </AnimatedSection>

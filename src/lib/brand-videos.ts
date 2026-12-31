@@ -19,11 +19,6 @@ export interface BrandVideo {
 }
 
 export const BRAND_VIDEOS: Record<string, BrandVideo> = {
-  scania: {
-    youtubeId: 'J-p_dK1h-iQ',
-    heading: 'Scania – Driving the shift',
-    caption: 'Solar-powered Scania: ein Blick auf die Zukunft des Schwerverkehrs.',
-  },
   fiat: {
     youtubeId: 'pfCIqAG60pU',
     heading: 'Fiat Professional – The Ant',

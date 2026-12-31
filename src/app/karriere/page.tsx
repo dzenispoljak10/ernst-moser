@@ -72,7 +72,7 @@ export default async function KarrierePage() {
       {/* ══ HERO ══════════════════════════════════════════════════ */}
       <section className="karriere-hero">
         <Image
-          src="/images/unternehmen/jubilaeum-hero.webp"
+          src="/images/unternehmen/jubilaeum-hero-v2.webp"
           alt="Ernst Moser GmbH Team – 50-Jahre-Jubiläum"
           fill
           style={{ objectFit: 'cover' }}

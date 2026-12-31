@@ -22,9 +22,8 @@ export const metadata: Metadata = {
 const MILESTONES = [
   { year: '1976', text: 'Ernst Moser gründet das Unternehmen in Biberist. Erste Partnerschaft mit Kubota.' },
   { year: '1992', text: 'Umzug an den heutigen Standort in Gerlafingen SO.' },
-  { year: '1996', text: 'Beginn der Scania-Vertragspartnerschaft – bis heute eine tragende Säule.' },
   { year: '2000', text: 'Reform wird als Markenpartner aufgenommen.' },
-  { year: '2016', text: 'Neues Gebäude mit dedizierter Scania-Werkstatt. 40-Jahr-Jubiläum.' },
+  { year: '2016', text: 'Neues Gebäude mit eigener Nutzfahrzeug-Werkstatt. 40-Jahr-Jubiläum.' },
   { year: '2018', text: 'Ernst Moser übergibt das Unternehmen an seine Söhne Stefan und Adrian.' },
   { year: '2021', text: 'Adrian Moser übernimmt als alleiniger Inhaber. 45 Jahre Erfolgsgeschichte.' },
 ]
@@ -58,7 +57,7 @@ const VALUES = [
 
 const STATS = [
   { value: 50, suffix: '', label: 'Jahre Erfahrung' },
-  { value: 30, suffix: '+', label: 'Markenpartner' },
+  { value: 30, suffix: '', label: 'Markenpartner' },
   { value: 16, suffix: '', label: 'Mitarbeitende' },
   { value: 3, suffix: '', label: 'Spezialbereiche' },
 ]
@@ -76,7 +75,7 @@ export default async function UnternehmenPage() {
       {/* ══ HERO ══════════════════════════════════════════════════ */}
       <section className="unternehmen-hero">
         <Image
-          src="/images/unternehmen/jubilaeum-hero.webp"
+          src="/images/unternehmen/jubilaeum-hero-v2.webp"
           alt="Ernst Moser GmbH Team – 50-Jahre-Jubiläum"
           fill
           style={{ objectFit: 'cover' }}

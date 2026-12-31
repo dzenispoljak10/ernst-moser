@@ -20,7 +20,7 @@ const VALUES = [
   },
   {
     title: 'Zertifizierte Markenpartnerschaften',
-    desc: 'Scania seit 1996, Kubota seit 1976 – Kompetenz mit Tradition',
+    desc: 'Kubota seit 1976, Isuzu seit 2005 – Kompetenz mit Tradition',
   },
   {
     title: 'Fest in der Region Solothurn',

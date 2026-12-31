@@ -8,18 +8,6 @@ import { ChevronRight, Package, Send, ExternalLink, FileText } from 'lucide-reac
 import { getFiatQuoteUrlForProduct, getFiatPricelistUrlForProduct } from '@/lib/fiat-models'
 import { getPiaggioExternalUrl, getPiaggioDatenblattUrl } from '@/lib/piaggio-external'
 import {
-  getDhollandiaExternalUrl,
-  getDhollandiaAnfrageMailto,
-} from '@/lib/dhollandia-catalog'
-import {
-  getScaniaExternalUrl,
-  getScaniaAnfrageMailto,
-} from '@/lib/scania-catalog'
-import {
-  getUTExternalUrl,
-  getUTAnfrageMailto,
-} from '@/lib/ut-catalog'
-import {
   getKommunalExternalUrl,
   getKommunalExternalLabel,
   getKommunalAnfrageMailto,
@@ -82,12 +70,6 @@ export default function ProductHeroClient({
   const fiatPricelistUrl = getFiatPricelistUrlForProduct(productSlug)
   const piaggioExternalUrl = getPiaggioExternalUrl(productSlug)
   const piaggioDatenblattUrl = getPiaggioDatenblattUrl(productSlug)
-  const dhollandiaExternalUrl = getDhollandiaExternalUrl(productSlug)
-  const dhollandiaMailto = getDhollandiaAnfrageMailto(productSlug, productName)
-  const scaniaExternalUrl = getScaniaExternalUrl(productSlug)
-  const scaniaMailto = getScaniaAnfrageMailto(productSlug, productName)
-  const utExternalUrl = getUTExternalUrl(productSlug)
-  const utMailto = getUTAnfrageMailto(productSlug, productName)
   const kommunalExternalUrl = getKommunalExternalUrl(productSlug)
   const kommunalExternalLabel = getKommunalExternalLabel(productSlug)
   const kommunalMailto = getKommunalAnfrageMailto(productSlug, productName)
@@ -101,9 +83,6 @@ export default function ProductHeroClient({
   const hilltipSnowplowExternalUrl = getHilltipSnowplowExternalUrl(productSlug)
   const hilltipSnowplowMailto = getHilltipSnowplowAnfrageMailto(productSlug, productName)
   const mailtoHref =
-    dhollandiaMailto ??
-    scaniaMailto ??
-    utMailto ??
     kommunalMailto ??
     motorgeraeteMailto ??
     wabcoMailto ??
@@ -570,117 +549,6 @@ export default function ProductHeroClient({
                   }}
                 >
                   Bei Hilltip ansehen
-                  <ExternalLink size={14} />
-                </a>
-              )}
-              {dhollandiaExternalUrl && (
-                <a
-                  href={dhollandiaExternalUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: 9,
-                    padding: '12px 24px',
-                    borderRadius: 10,
-                    fontSize: 14,
-                    fontWeight: 600,
-                    textDecoration: 'none',
-                    color: centerColor,
-                    background: 'transparent',
-                    border: `1.5px solid ${centerColor}`,
-                    transition: 'transform 0.2s, background 0.2s, color 0.2s',
-                    whiteSpace: 'nowrap',
-                  }}
-                  onMouseEnter={(e) => {
-                    const el = e.currentTarget as HTMLElement
-                    el.style.transform = 'translateY(-2px)'
-                    el.style.background = centerColor
-                    el.style.color = '#fff'
-                  }}
-                  onMouseLeave={(e) => {
-                    const el = e.currentTarget as HTMLElement
-                    el.style.transform = 'none'
-                    el.style.background = 'transparent'
-                    el.style.color = centerColor
-                  }}
-                >
-                  Bei Dhollandia ansehen
-                  <ExternalLink size={14} />
-                </a>
-              )}
-              {scaniaExternalUrl && (
-                <a
-                  href={scaniaExternalUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: 9,
-                    padding: '12px 24px',
-                    borderRadius: 10,
-                    fontSize: 14,
-                    fontWeight: 600,
-                    textDecoration: 'none',
-                    color: centerColor,
-                    background: 'transparent',
-                    border: `1.5px solid ${centerColor}`,
-                    transition: 'transform 0.2s, background 0.2s, color 0.2s',
-                    whiteSpace: 'nowrap',
-                  }}
-                  onMouseEnter={(e) => {
-                    const el = e.currentTarget as HTMLElement
-                    el.style.transform = 'translateY(-2px)'
-                    el.style.background = centerColor
-                    el.style.color = '#fff'
-                  }}
-                  onMouseLeave={(e) => {
-                    const el = e.currentTarget as HTMLElement
-                    el.style.transform = 'none'
-                    el.style.background = 'transparent'
-                    el.style.color = centerColor
-                  }}
-                >
-                  Bei Scania ansehen
-                  <ExternalLink size={14} />
-                </a>
-              )}
-              {utExternalUrl && (
-                <a
-                  href={utExternalUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: 9,
-                    padding: '12px 24px',
-                    borderRadius: 10,
-                    fontSize: 14,
-                    fontWeight: 600,
-                    textDecoration: 'none',
-                    color: centerColor,
-                    background: 'transparent',
-                    border: `1.5px solid ${centerColor}`,
-                    transition: 'transform 0.2s, background 0.2s, color 0.2s',
-                    whiteSpace: 'nowrap',
-                  }}
-                  onMouseEnter={(e) => {
-                    const el = e.currentTarget as HTMLElement
-                    el.style.transform = 'translateY(-2px)'
-                    el.style.background = centerColor
-                    el.style.color = '#fff'
-                  }}
-                  onMouseLeave={(e) => {
-                    const el = e.currentTarget as HTMLElement
-                    el.style.transform = 'none'
-                    el.style.background = 'transparent'
-                    el.style.color = centerColor
-                  }}
-                >
-                  Bei UT ansehen
                   <ExternalLink size={14} />
                 </a>
               )}

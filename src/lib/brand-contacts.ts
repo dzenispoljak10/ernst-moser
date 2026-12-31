@@ -12,9 +12,6 @@ export type BrandContactKey = 'roland' | 'adrian'
 
 export const BRAND_CONTACTS: Record<string, BrandContactKey> = {
   // Roland Burkhalter – Betriebsleiter Nutzfahrzeuge
-  'scania': 'roland',
-  'dhollandia': 'roland',
-  'ut': 'roland',
   'wabco': 'roland',
 
   // Adrian Moser – Geschäftsführer / Leitung Verkauf

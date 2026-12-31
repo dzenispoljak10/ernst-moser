@@ -9,10 +9,9 @@ const MILESTONES = [
   { year: '1976', text: 'Ernst Moser gründet das Unternehmen in Biberist. Erste Partnerschaft mit Kubota für Kommunalgeräte.' },
   { year: '1992', text: 'Umzug an den heutigen Standort an der Derendingenstrasse 25 in Gerlafingen SO.' },
   { year: '1993', text: 'Stefan Moser tritt als Partner in das Familienunternehmen ein.' },
-  { year: '1996', text: 'Beginn der Scania-Vertragspartnerschaft – bis heute eine tragende Säule des Nutzfahrzeugcenters.' },
   { year: '2000', text: 'Reform wird als neuer Markenpartner für Kommunalgeräte aufgenommen.' },
   { year: '2005', text: 'Isuzu ergänzt das Portfolio als offizieller Vertragspartner.' },
-  { year: '2016', text: 'Neues Gebäude mit dedizierter Scania-Werkstatt. Das Unternehmen feiert stolze 40 Jahre.' },
+  { year: '2016', text: 'Neues Gebäude mit eigener Nutzfahrzeug-Werkstatt. Das Unternehmen feiert stolze 40 Jahre.' },
   { year: '2018', text: 'Ernst Moser übergibt das Unternehmen an seine Söhne Stefan und Adrian Moser.' },
   { year: '2021', text: 'Adrian Moser übernimmt als alleiniger Inhaber. 45 Jahre Erfolgsgeschichte – und die Reise geht weiter.' },
 ]

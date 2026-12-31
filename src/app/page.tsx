@@ -23,7 +23,7 @@ export const revalidate = 86400
 
 const STATS = [
   { value: 50, suffix: '', label: 'Jahre Erfahrung' },
-  { value: 30, suffix: '+', label: 'Markenpartner' },
+  { value: 30, suffix: '', label: 'Markenpartner' },
   { value: 3, suffix: '', label: 'Spezialbereiche' },
   { value: 20, suffix: '+', label: 'Fachleute im Team' },
 ]
@@ -68,18 +68,18 @@ export default async function HomePage() {
             preload="auto"
             poster="/video/hero-dji-poster.webp"
           >
-            <source src="/video/hero-dji.mp4" type="video/mp4" />
+            <source src="/video/hero-dji-v2.mp4" type="video/mp4" />
           </video>
         </div>
         <div className="hero-overlay" />
         <div className="hero-overlay-left" />
         <div className="hero-overlay-bottom" />
-        {/* Jubiläums-Badge: 50 Jahre Ernst Moser · 30 Jahre Scania Servicepartner */}
+        {/* Jubiläums-Badge: 50 Jahre Ernst Moser */}
         <Image
-          src="/images/badge-50-jahre-scania.webp"
-          alt="50 Jahre Ernst Moser GmbH · 30 Jahre Scania Servicepartner"
-          width={380}
-          height={301}
+          src="/images/badge-50-jahre.webp"
+          alt="50 Jahre Ernst Moser GmbH"
+          width={300}
+          height={268}
           priority
           unoptimized
           style={{
@@ -87,7 +87,7 @@ export default async function HomePage() {
             top: 'clamp(84px, 11vh, 120px)',
             right: 'clamp(14px, 4vw, 52px)',
             zIndex: 6,
-            width: 'clamp(104px, 13vw, 182px)',
+            width: 'clamp(82px, 10.3vw, 144px)',
             height: 'auto',
             filter: 'drop-shadow(0 6px 18px rgba(0,0,0,0.45))',
             pointerEvents: 'none',

@@ -7,13 +7,10 @@ import type { SanityBrand } from './queries'
  */
 export const BRAND_CATEGORY: Record<string, 'fahrzeuge' | 'zubehoer'> = {
   // ── Nutzfahrzeugcenter ──────────────────────────────────────────
-  scania: 'fahrzeuge',
   isuzu: 'fahrzeuge',
   fiat: 'fahrzeuge',
   piaggio: 'fahrzeuge',
-  ut: 'zubehoer',          // Aufbauten & Mulden
   wabco: 'zubehoer',       // Bremssysteme / Teile
-  dhollandia: 'zubehoer',  // Hubladebühnen
   hilltip: 'zubehoer',     // Streu- & Winterdienstgeräte
 
   // ── Kommunalcenter ──────────────────────────────────────────────
@@ -42,7 +39,7 @@ export const SPLIT_CENTERS = new Set(['nutzfahrzeugcenter', 'kommunalcenter'])
  * dieser Reihenfolge zuerst gezeigt; alle übrigen folgen alphabetisch danach.
  * Gilt überall, wo Marken gruppiert/aufgelistet werden (Megamenü, Center-Seite).
  */
-export const BRAND_ORDER: string[] = ['scania', 'fiat', 'isuzu', 'piaggio']
+export const BRAND_ORDER: string[] = ['fiat', 'isuzu', 'piaggio']
 
 /**
  * Externe „Zubehör"-Einträge pro Center, die zusätzlich zu den Sanity-Marken im

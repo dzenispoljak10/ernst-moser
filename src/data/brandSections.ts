@@ -108,41 +108,6 @@ export const BRAND_EXTRA_SECTIONS: Record<string, BrandSection[]> = {
   // NUTZFAHRZEUGCENTER
   // ════════════════════════════════════════════════════════════════
 
-  scania: [
-    {
-      type: 'innovation',
-      badge: 'Scania Super',
-      headline: 'Die effizienteste Scania aller Zeiten',
-      subline: 'Scania Super — Neu definiert',
-      body: 'Der Scania Super Antriebsstrang setzt neue Massstäbe in Sachen Effizienz und Leistung. Mit einem überarbeiteten 13-Liter-Motor, optimierter Aerodynamik und dem neuen Super-Getriebe erreicht Scania Kraftstoffeinsparungen von bis zu 8 % im Vergleich zur Vorgängergeneration — und das bei gleichzeitig gesteigerter Fahrleistung.',
-      image: '/images/brand-sections/scania/hero1.jpg',
-      imageAlt: 'Scania S500 Sattelzugmaschine',
-      imageRight: false,
-      features: [
-        { icon: 'Zap', title: 'Bis zu 8% weniger Verbrauch', text: 'Optimierter Antriebsstrang spart signifikant Kraftstoff im Vergleich zur Vorgängergeneration.' },
-        { icon: 'Settings', title: 'Super-Getriebe', text: 'Neues Overdrive-Getriebe mit optimierter Übersetzung für maximale Effizienz im Fernverkehr.' },
-        { icon: 'Wind', title: 'Verbesserte Aerodynamik', text: 'Neue Fahrerhaus-Verkleidungen und optimierter Luftwiderstand für weniger Verbrauch auf der Autobahn.' },
-      ],
-    },
-    {
-      type: 'sustainability',
-      badge: 'Nachhaltigkeit',
-      headline: 'Auf dem Weg zur fossilen Emission-Null',
-      body: 'Scania verfolgt eine klare Strategie zur Dekarbonisierung des Transports. Mit elektrischen, LNG- und HVO-kompatiblen Fahrzeugen sowie einem umfassenden Nachhaltigkeitsprogramm arbeitet Scania konsequent an einer saubereren Transportzukunft — auch hier in der Schweiz.',
-      image: '/images/brand-sections/scania/sustainability.jpg',
-      imageAlt: 'Neue Generation Scania R & S',
-      stats: [
-        { value: '50', label: 'CO₂-Reduktion', suffix: '%' },
-        { value: '350', label: 'Reichweite elektrisch', suffix: ' km' },
-        { value: '2030', label: 'Ziel: Majoritär elektrisch', suffix: '' },
-      ],
-      features: [
-        { icon: 'Leaf', title: 'HVO-kompatibel', text: 'Alle Scania Diesel-Motoren können mit HVO-Kraftstoff (Hydrotreated Vegetable Oil) betrieben werden — sofort, ohne Umrüstung.' },
-        { icon: 'Zap', title: 'Scania BEV', text: 'Elektrische Scania-Trucks mit bis zu 350 km Reichweite für emissionsfreie Transporte in der Schweiz.' },
-      ],
-    },
-  ],
-
   fiat: [
     {
       type: 'innovation',
@@ -219,8 +184,6 @@ export const BRAND_EXTRA_SECTIONS: Record<string, BrandSection[]> = {
       ],
     },
   ],
-
-  dhollandia: [],
 
   hilltip: [],
 

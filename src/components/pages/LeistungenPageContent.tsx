@@ -18,7 +18,7 @@ const LEISTUNGEN: Record<string, ServiceItem[]> = {
   nutzfahrzeugcenter: [
     {
       icon: Truck, title: 'Fahrzeugverkauf',
-      desc: 'Wir verkaufen Nutzfahrzeuge, Aufbauten, Anhänger und Wohnmobile führender Marken.',
+      desc: 'Wir verkaufen Nutzfahrzeuge, Anhänger und Wohnmobile führender Marken.',
       bullets: ['Neuwagen mit Herstellergarantie', 'Probefahrten möglich', 'Finanzierungs- & Leasingangebote'],
     },
     {
@@ -32,7 +32,7 @@ const LEISTUNGEN: Record<string, ServiceItem[]> = {
       bullets: ['Herstellerkonforme Inspektionen', 'Reifenservice', 'Klimaanlagenwartung', 'HU/AU Vorbereitung'],
     },
     {
-      icon: Clock, title: '24/7 Pannendienst Scania',
+      icon: Clock, title: '24/7 Pannendienst',
       desc: 'Bei einer Panne sind wir rund um die Uhr für Sie da – auch ausserhalb der Öffnungszeiten.',
       bullets: ['Telefonische Sofortberatung', 'Pannenhilfe vor Ort', 'Abschleppdienst', 'Ersatzfahrzeug auf Anfrage'],
     },

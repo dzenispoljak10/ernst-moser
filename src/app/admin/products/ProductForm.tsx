@@ -290,7 +290,7 @@ export default function ProductForm({ brands, defaultValues, productId }: Props)
         <p className="text-[12px] text-gray-400 mt-2 leading-relaxed">
           Die Produkt-Detailseite ist immer erreichbar. Dieser Schalter blendet das Produkt zusätzlich im
           Abschnitt „Weitere Produkte“ der Markenseite ein – wichtig für Marken mit eigenem Katalog
-          (z. B. Scania, Isuzu, Hilltip). Bestehende Produkte bleiben ohne diesen Schalter unverändert.
+          (z. B. Isuzu, Hilltip). Bestehende Produkte bleiben ohne diesen Schalter unverändert.
         </p>
       </div>
 

@@ -22,10 +22,10 @@ type WhyItem = { icon: LucideIcon; title: string; desc: string }
 
 const CENTER_SERVICES: Record<string, ServiceItem[]> = {
   nutzfahrzeugcenter: [
-    { icon: Truck,       title: 'Fahrzeugverkauf',   desc: 'Nutzfahrzeuge, Aufbauten und Anhänger mit kompetenter Beratung und Probefahrt.' },
+    { icon: Truck,       title: 'Fahrzeugverkauf',   desc: 'Nutzfahrzeuge und Anhänger mit kompetenter Beratung und Probefahrt.' },
     { icon: Wrench,      title: 'Werkstatt & Service', desc: 'Unsere zertifizierten Techniker übernehmen alle Wartungs- und Reparaturarbeiten.' },
     { icon: ShieldCheck, title: 'Garantie & Schutz',  desc: 'Herstellergarantien und Garantieverlängerungen für maximale Sicherheit.' },
-    { icon: Clock,       title: '24/7 Pannendienst Scania', desc: 'Rund um die Uhr für Sie da – schnelle Pannenhilfe und Notreparaturen für minimale Ausfallzeiten.' },
+    { icon: Clock,       title: '24/7 Pannendienst', desc: 'Rund um die Uhr für Sie da – schnelle Pannenhilfe und Notreparaturen für minimale Ausfallzeiten.' },
   ],
   kommunalcenter: [
     { icon: Leaf,     title: 'Grünflächenpflege',  desc: 'Professionelle Geräte und Maschinen für Kommunen, Gärtner und Profis.' },
@@ -43,7 +43,7 @@ const CENTER_SERVICES: Record<string, ServiceItem[]> = {
 
 const CENTER_WHY: Record<string, WhyItem[]> = {
   nutzfahrzeugcenter: [
-    { icon: Truck,       title: 'Komplettanbieter',     desc: 'Fahrzeuge, Aufbauten, Anhänger und Zubehör – alles aus einer Hand.' },
+    { icon: Truck,       title: 'Komplettanbieter',     desc: 'Fahrzeuge, Anhänger und Zubehör – alles aus einer Hand.' },
     { icon: Wrench,      title: 'Eigene Werkstatt',     desc: 'Zertifizierte Techniker mit modernstem Werkzeug.' },
     { icon: ShieldCheck, title: 'Herstellervertretung', desc: 'Offizielle Vertretung führender Nutzfahrzeugmarken.' },
   ],
@@ -61,7 +61,7 @@ const CENTER_WHY: Record<string, WhyItem[]> = {
 
 const STATS = [
   { value: 50, suffix: '', label: 'Jahre Erfahrung' },
-  { value: 33, suffix: '',  label: 'Marken im Sortiment' },
+  { value: 30, suffix: '',  label: 'Marken im Sortiment' },
   { value: 3,  suffix: '',  label: 'Spezialbereiche' },
   { value: 500, suffix: '+', label: 'Zufriedene Kunden' },
 ]
